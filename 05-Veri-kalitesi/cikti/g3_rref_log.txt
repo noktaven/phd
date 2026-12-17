@@ -1,0 +1,27 @@
+Kayitli sutun ile en iyi eslesen ham ornek zamani (ilk iki):
+     alt_kume     kayitli  ornek_t_s akim      n     kor  oran_ortanca  fark_ortanca  mutlak_fark_ortanca  mutlak_fark_p95  mutlak_fark_max  pay_fark_le_0_15
+134  RT_SOC50    r_ref_1s       0.10   dI   3989  1.0000        0.9999       -0.0017               0.0287           0.0813           0.1249            1.0000
+112  RT_SOC50  r_ref_10ms       0.01   dI   3989  0.9999        0.9999       -0.0019               0.0297           0.0790           0.1076            1.0000
+62         RT    r_ref_1s       0.10   dI  20175  1.0000        1.0000       -0.0010               0.0298           0.0801           0.1270            1.0000
+40         RT  r_ref_10ms       0.01   dI  20175  0.9999        1.0000       -0.0000               0.0300           0.0791           0.1151            1.0000
+26        tum    r_ref_1s       0.10   dI  40583  1.0000        1.0000       -0.0005               0.0301           0.0812           0.1411            1.0000
+4         tum  r_ref_10ms       0.01   dI  40583  1.0000        1.0000       -0.0001               0.0301           0.0800           0.1329            1.0000
+76         OT  r_ref_10ms       0.01   dI  20408  1.0000        1.0000       -0.0001               0.0303           0.0810           0.1329            1.0000
+98         OT    r_ref_1s       0.10   dI  20408  1.0000        1.0000        0.0001               0.0305           0.0822           0.1411            1.0000
+132  RT_SOC50    r_ref_1s       0.03   dI   3989  0.9849        1.0316        0.6599               0.6624           2.9010           7.5120            0.1028
+114  RT_SOC50  r_ref_10ms       0.03   dI   3989  0.9836        0.9624       -0.7709               0.7718           2.6821           4.7500            0.1018
+60         RT    r_ref_1s       0.03   dI  20175  0.9771        1.0389        0.8397               0.8403           3.7357          11.6194            0.0806
+28        tum    r_ref_1s       0.30   dI  40583  0.9951        0.9617       -0.9363               0.9364           5.0279          18.1517            0.0440
+100        OT    r_ref_1s       0.30   dI  20408  0.9954        0.9589       -1.0759               1.0759           6.6492          18.1517            0.0406
+42         RT  r_ref_10ms       0.03   dI  20175  0.9811        0.9485       -1.1260               1.1265           2.9042          13.6726            0.0626
+6         tum  r_ref_10ms       0.03   dI  40583  0.9949        0.9383       -1.3801               1.3801           5.8560          15.9887            0.0555
+78         OT  r_ref_10ms       0.03   dI  20408  0.9969        0.9224       -1.8475               1.8475           7.5418          15.9887            0.0484
+r_ref_10ms: olcum basina en yakin ornek zamani dagilimi (10 ms-1 s arasi): {0.01: 39993, 0.03: 483, 0.1: 104, 0.3: 3}
+r_ref_1s: olcum basina en yakin ornek zamani dagilimi (10 ms-1 s arasi): {0.01: 146, 0.03: 656, 0.1: 39449, 0.3: 332}
+RT SOC50: r_ref_1s / R_1s(ham): ortanca=0.9026 p5=0.8726 p95=0.9301 n=3989
+RT SOC50: R_100ms / R_1s (ham): ortanca=0.9024 p5=0.8727 p95=0.9306
+RT SOC10: oran r_ref_1s/R_1s ortanca=0.8907; kor(r_ref_1s,R_100ms)=0.99995; kor(r_ref_1s,R_1s)=0.98032
+RT SOC30: oran r_ref_1s/R_1s ortanca=0.9172; kor(r_ref_1s,R_100ms)=0.99996; kor(r_ref_1s,R_1s)=0.98973
+RT SOC50: oran r_ref_1s/R_1s ortanca=0.9026; kor(r_ref_1s,R_100ms)=0.99996; kor(r_ref_1s,R_1s)=0.98561
+RT SOC70: oran r_ref_1s/R_1s ortanca=0.9074; kor(r_ref_1s,R_100ms)=0.99996; kor(r_ref_1s,R_1s)=0.98248
+RT SOC90: oran r_ref_1s/R_1s ortanca=0.9118; kor(r_ref_1s,R_100ms)=0.99997; kor(r_ref_1s,R_1s)=0.96524

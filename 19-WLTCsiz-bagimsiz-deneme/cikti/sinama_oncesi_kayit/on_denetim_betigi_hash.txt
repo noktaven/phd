@@ -1,0 +1,6 @@
+# Biçim ön denetim betiği, WLTC sınama dosyası üretilmeden önce sabitlendi: 2026-11-20 07:37:16 +0300
+# Sahte dosyalarla sınama: cikti/on_deneme/bicim_on_denetim_sahte.txt (7/7 sina.py ile uyumlu)
+08dccac3bdf658d4d43966ea55676d4cd70f86cb9fecd6be9ced03eb3730ae52 *betik/bicim_on_denetim.py
+# Tek sınamayı çalıştıran betik, WLTC sınama dosyası üretilmeden önce sabitlendi: 2026-11-20 07:41:06 +0300
+# Sahte dosyayla geçici klasörde denendi: cikti/on_deneme/sinama_calistir_deneme.txt (25/27 bayt bayt aynı; ikinci çalıştırma reddedildi)
+5ff2b93f9fec6ba3b612bd226a8588adfe9b6fc501b135854c81d1fc24db9730 *betik/sinama_calistir.sh

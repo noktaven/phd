@@ -1,0 +1,120 @@
+=== 3a: b2_test_karsilastirma.csv ve b2_z_karsilastirma.csv'den yeniden hesap ===
+test 265; cift 264; cift sutunu toplami 264; bizimki tanimsiz 1; sakli tanimsiz 0
+R_bizim / R_sakli, hepsi: n=264 ortanca=1.0253 [%2.5 1.0148; %97.5 1.1200] enk=1.0126 enb=1.1995
+   gecis=0: n=49 ortanca=1.0182 [%2.5 1.0130; %97.5 1.0377] enk=1.0126 enb=1.0408
+   gecis=1: n=215 ortanca=1.0268 [%2.5 1.0153; %97.5 1.1576] enk=1.0144 enb=1.1995
+   ortancalarin orani (kayitli / kayitsiz) - 1 = +0.0084
+   sicaklik 10: n=92 ortanca=1.0264 [%2.5 1.0160; %97.5 1.0957] enk=1.0153 enb=1.1049
+   sicaklik 25: n=81 ortanca=1.0244 [%2.5 1.0154; %97.5 1.0844] enk=1.0144 enb=1.0957
+   sicaklik 40: n=91 ortanca=1.0245 [%2.5 1.0141; %97.5 1.1879] enk=1.0126 enb=1.1995
+   deney 1: n=63 ortanca=1.0271 [%2.5 1.0153; %97.5 1.0817] enk=1.0145 enb=1.0957
+   deney 2,2: n=42 ortanca=1.0211 [%2.5 1.0146; %97.5 1.0280] enk=1.0144 enb=1.0282
+   deney 3: n=56 ortanca=1.0201 [%2.5 1.0138; %97.5 1.0506] enk=1.0126 enb=1.0578
+   deney 4: n=40 ortanca=1.0268 [%2.5 1.0157; %97.5 1.1002] enk=1.0150 enb=1.1168
+   deney 5: n=63 ortanca=1.0534 [%2.5 1.0161; %97.5 1.1904] enk=1.0139 enb=1.1995
+dz (test dosyasindan kendi kurdugum): n=224; z dosyasinda n=224; eslesen 224; en buyuk |fark| 0.00e+00
+dz ortanca +0.0096; |dz - ortanca| %95 yuzdeligi 0.0709; en buyuk |dz| 0.1646; korelasyon 0.9781
+   set 0 gecis=0 -> test gecis=0: n=19 dz ortanca +0.0076 [%2.5 -0.0039; %97.5 +0.0227]
+   set 0 gecis=0 -> test gecis=1: n=149 dz ortanca +0.0126 [%2.5 -0.0006; %97.5 +0.1492]
+   set 0 gecis=1 -> test gecis=1: n=56 dz ortanca +0.0042 [%2.5 -0.0065; %97.5 +0.0149]
+   |dz| > 0.05 olan testlerin dagilimi (deney, sicaklik): {('1', 25): 3, ('4', 40): 3, ('5', 10): 8, ('5', 25): 4, ('5', 40): 12}; toplam 30
+   deney 5 / 40 C disinda: n=203 ortanca +0.0078; |dz - ortanca| %95 0.0537; en buyuk |dz| 0.0956
+A, L=0.20 (kendi 4.1-4.2 kodum; x b2_test dosyasindan):
+   sakli direncle: K=7 N=18 sigma_w=0.0115 sigma_b=0.0408 r=3.562 F=30.084 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   bizim 12. darbe 0,1 s: K=7 N=18 sigma_w=0.0140 sigma_b=0.0802 r=5.725 F=92.608 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   kosul ortalamalari (sakli | bizim): 1/10 0.220 | 0.238; 1/25 0.190 | 0.201; 1/40 0.174 | 0.184; 3/10 0.271 | 0.291; 4/10 0.161 | 0.181; 5/10 0.197 | 0.252; 5/40 0.254 | 0.409
+   sakli direncle, bozuk test (5/A set 4) cikarilirsa: K=7 N=18 sigma_w=0.0115 sigma_b=0.0408 r=3.562 F=30.084
+
+=== 3b: nokta_tablosu.csv (olcu = ana), plan 4.1-4.2 kendi kodumla ===
+hucre 40; set 0 disi nokta 224
+tam veri L=0.20: K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 F=131.637 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K1 (1/10 cikarildi): K=6 N=16 sigma_w=0.0152 sigma_b=0.1081 r=7.127 F=144.024 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K2 (1/25 cikarildi): K=6 N=15 sigma_w=0.0160 sigma_b=0.1049 r=6.562 F=120.470 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K3 (1/40 cikarildi): K=6 N=15 sigma_w=0.0155 sigma_b=0.1010 r=6.515 F=117.362 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K4 (3/10 cikarildi): K=6 N=16 sigma_w=0.0104 sigma_b=0.1058 r=10.203 F=300.760 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K5 (4/10 cikarildi): K=6 N=16 sigma_w=0.0150 sigma_b=0.1005 r=6.702 F=133.025 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K6 (5/10 cikarildi): K=6 N=15 sigma_w=0.0152 sigma_b=0.1082 r=7.138 F=144.225 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+   K7 (5/40 cikarildi): K=6 N=15 sigma_w=0.0139 sigma_b=0.0507 r=3.639 F=29.761 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+V1 (5/40 cikarildi) L=0.10: K=12 N=33 sigma_w=0.0372 sigma_b=0.0253 r=0.679 F=1.242 p=0.2830 (asan permutasyon 2829/10000; kendi tohumum)
+V1 (5/40 cikarildi) L=0.15: K=9 N=23 sigma_w=0.0313 sigma_b=0.0367 r=1.172 F=3.816 p=0.0113 (asan permutasyon 112/10000; kendi tohumum)
+V1 (5/40 cikarildi) L=0.20: K=6 N=15 sigma_w=0.0139 sigma_b=0.0507 r=3.639 F=29.761 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+V3 (4/C set 4 cikarildi) L=0.10: K=13 N=36 sigma_w=0.0132 sigma_b=0.0195 r=1.481 F=5.870 p=0.0002 (asan permutasyon 1/10000; kendi tohumum)
+V3 (4/C set 4 cikarildi) L=0.15: K=10 N=26 sigma_w=0.0296 sigma_b=0.0439 r=1.486 F=6.148 p=0.0016 (asan permutasyon 15/10000; kendi tohumum)
+V3 (4/C set 4 cikarildi) L=0.20: K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 F=131.637 p=0.0001 (asan permutasyon 0/10000; kendi tohumum)
+tam veri L=0.10: K=13 N=36 sigma_w=0.0355 sigma_b=0.0245 r=0.688 F=1.267 p=0.2657 (asan permutasyon 2656/10000; kendi tohumum)
+   L=0.10, kosul ici kareler toplami (tam | V3): 1/10 0.00001 | 0.00001; 1/25 0.00003 | 0.00003; 1/40 0.00007 | 0.00007; 2,2/40 0.00007 | 0.00007; 3/10 0.00017 | 0.00017; 3/25 0.00115 | 0.00115; 3/40 0.00039 | 0.00039; 4/10 0.02699 | 0.00193; 4/25 0.00008 | 0.00008; 4/40 0.00001 | 0.00001; 5/10 0.00009 | 0.00009; 5/25 0.00001 | 0.00001; 5/40 0.00000 | 0.00000
+   deney 4 / 10 C, ana olcu z (set: x, z): hucre A: 0: 0.000, +0.000, 2: 0.057, +0.007, 4: 0.079, +0.026, 6: 0.097, +0.107, 8: 0.111, +0.127 | hucre B: 0: 0.000, +0.000, 2: 0.055, +0.009, 4: 0.082, +0.035, 6: 0.153, +0.108, 8: 0.266, +0.261 | hucre C: 0: 0.000, +0.000, 2: 0.059, +0.023, 4: 0.085, +0.338, 6: 0.144, +0.104, 8: 0.303, +0.330
+
+=== 2: ham veriden kendi kodumla butun testler (d1_ham_hepsi.csv) ===
+test 265; 25 darbeli 265; sonlu olmayan satiri olan test 0; cok parcali 0
+teshis_ani.csv ile eslesen 265; en buyuk bagil fark: R_ilk 0.00e+00, R_01 0.00e+00, R_1 0.00e+00, sakli 0.00e+00
+b2_test (dondurulmus katmanin 12. darbe 0,1 s direnci) ile: n=264; en buyuk bagil fark 0.00e+00
+test_tablosu R12_1s_ohm ile: n=264; en buyuk bagil fark 0.00e+00
+R_ilk / sakli (bozuk test haric): n=264 ortanca=0.9986 [%2.5 0.9880; %97.5 1.0047] enk=0.9748 enb=1.0117
+R(t0+0,1 s) / sakli (bozuk test haric): n=264 ortanca=1.0253 [%2.5 1.0148; %97.5 1.1200] enk=1.0126 enb=1.1995
+R(t0+1 s) / sakli (bozuk test haric): n=264 ortanca=1.0802 [%2.5 1.0630; %97.5 1.1967] enk=1.0535 enb=1.3477
+   |R_ilk/sakli - 1| <= 0.005: 225; <= 0.01: 254; <= 0.02: 263 / 264
+   saklı degere en yakin olan: R_ilk 264 testte, R(t0+0,1 s) 0 testte
+   saklı degerin tam olarak hangi hesaba esit oldugu (oranin ortancasi ve ln oranin standart sapmasi; kucuk sapma = daha iyi aday):
+      ilk ornek, dinlenme = >= 0,05 s onceki son ornek, I = ilk ornegin akimi: n=264 ortanca oran 0.9986; ln oran ss 0.0040; enb |ln oran| 0.0255
+      ayni, I = darbe akimi ortancasi: n=264 ortanca oran 0.9986; ln oran ss 0.0040; enb |ln oran| 0.0255
+      ayni, I = 2500 mA: n=264 ortanca oran 0.9982; ln oran ss 0.0041; enb |ln oran| 0.0266
+      dinlenme = son bes dinlenme orneginin ortalamasi: n=264 ortanca oran 0.9986; ln oran ss 0.0040; enb |ln oran| 0.0253
+      dinlenme = bir onceki dinlenme ornegi: n=264 ortanca oran 0.9986; ln oran ss 0.0041; enb |ln oran| 0.0255
+      yuk gerilimi = ara kaydin gerilimi (yalniz ara kayitli testler): n=215 ortanca oran 0.9950; ln oran ss 0.0063; enb |ln oran| 0.0377
+      t0 + 0,1 s: n=264 ortanca oran 1.0253; ln oran ss 0.0292; enb |ln oran| 0.1819
+   bozuk test (5/A set 4): R_ilk 166.29, R(t0+0,1 s) 161.11, R(t0+1 s) 158.67, sakli 158.13 mOhm
+   deney 1: R_ilk/sakli n=63 ortanca=0.9989 [%2.5 0.9927; %97.5 1.0042] enk=0.9909 enb=1.0079
+   deney 2,2: R_ilk/sakli n=42 ortanca=0.9987 [%2.5 0.9960; %97.5 1.0021] enk=0.9952 enb=1.0022
+   deney 3: R_ilk/sakli n=56 ortanca=0.9992 [%2.5 0.9955; %97.5 1.0024] enk=0.9946 enb=1.0027
+   deney 4: R_ilk/sakli n=40 ortanca=0.9988 [%2.5 0.9923; %97.5 1.0035] enk=0.9874 enb=1.0037
+   deney 5: R_ilk/sakli n=63 ortanca=0.9970 [%2.5 0.9840; %97.5 1.0102] enk=0.9748 enb=1.0117
+   ara kayitsiz (12. darbede): R_ilk/sakli n=49 ortanca=0.9994 [%2.5 0.9964; %97.5 1.0021] enk=0.9962 enb=1.0025
+   ara kayitli (12. darbede): R_ilk/sakli n=215 ortanca=0.9982 [%2.5 0.9871; %97.5 1.0054] enk=0.9748 enb=1.0117
+-- zamanlama (12. darbe) --
+12. darbede ara kayit sayisi dagilimi: {0: 49, 1: 216}; b2 dosyasindaki 'gecis' (testte herhangi bir darbede) ile ayni olan test: 265 / 265
+son dinlenme ornegi -> ilk yuk altindaki ornek (s): n=265 ortanca=0.2060 [%2.5 0.1300; %97.5 0.2636] enk=0.1240 enb=0.2940
+ara kayit -> ilk yuk altindaki ornek (s), ara kayitli testler: n=216 ortanca=0.0020 [%2.5 0.0020; %97.5 0.0020] enk=0.0020 enb=0.0020; ara kaydin akimi (mA): n=216 ortanca=0.000 [%2.5 0.000; %97.5 0.000] enk=0.000 enb=0.000
+ara kayitta gerilim dususunun ilk yuk altindaki ornekteki dususe orani (V_din - V_ara) / (V_din - V_ilk): n=216 ortanca=0.9962 [%2.5 0.9870; %97.5 1.0000] enk=0.9814 enb=1.0026
+ilk yuk altindaki ornegin akimi / darbe akimi ortancasi: n=265 ortanca=0.99992 [%2.5 0.99957; %97.5 1.00032] enk=0.99929 enb=1.00063; darbe akimi ortancasi (mA): n=265 ortanca=-2499.0 [%2.5 -2501.2; %97.5 -2496.9] enk=-2537.8 enb=-2496.3
+ilk iki yuk ornegi arasi (s): n=265 ortanca=0.1000 [%2.5 0.1000; %97.5 0.1000] enk=0.1000 enb=0.1000; '0,1 s' ornegi t - t0: n=265 ortanca=0.1000 [%2.5 0.1000; %97.5 0.1000] enk=0.1000 enb=0.1000; '1 s' ornegi t - t0: n=265 ortanca=1.0000 [%2.5 1.0000; %97.5 1.0000] enk=1.0000 enb=1.0000
+dinlenmede ornekleme araligi (ortanca, s): n=265 ortanca=0.1000 [%2.5 0.1000; %97.5 0.1000] enk=0.1000 enb=0.1000
+   deney 5 / 40 C set 0: R_ilk (mOhm) 26.21, 25.61, 25.82; son dinlenme->t0 (s) 0.236, 0.256, 0.270
+   deney 5 / 40 C set 2: R_ilk (mOhm) 27.65, 27.03, 27.31; son dinlenme->t0 (s) 0.138, 0.132, 0.130
+   deney 5 / 40 C set 4: R_ilk (mOhm) 29.18, 28.48, 28.84; son dinlenme->t0 (s) 0.248, 0.254, 0.270
+   deney 5 / 40 C set 6: R_ilk (mOhm) 29.99, 29.61, 29.36; son dinlenme->t0 (s) 0.194, 0.198, 0.160
+   deney 5 / 40 C set 8: R_ilk (mOhm) 31.09, 31.11, 30.87; son dinlenme->t0 (s) 0.250, 0.240, 0.246
+   deney 5 / 40 C set 10: R_ilk (mOhm) 31.96, 31.60, 31.61; son dinlenme->t0 (s) 0.194, 0.198, 0.198
+   deney 5 / 40 C set 12: R_ilk (mOhm) 32.20, 32.12, 32.07; son dinlenme->t0 (s) 0.128, 0.130, 0.130
+   deney 5 / 40 C set 14: R_ilk (mOhm) 35.00, 34.80, 34.36; son dinlenme->t0 (s) 0.232, 0.224, 0.234
+son dinlenme->t0 araligi ile ln(R_ilk/sakli) korelasyonu (bozuk haric): +0.061
+-- z farklari (kuralin Bolum 1 istatistigi: ortanca, |dz - ortanca| %95, en buyuk |dz|) --
+   butun testler, z(R_ilk) - z(sakli): n=225 ortanca -0.0015; |dz - ortanca| %95 0.0106; en buyuk |dz| 0.0540 -> kuralin iki olcutu: True, True
+   butun testler, z(R_01) - z(sakli): n=225 ortanca +0.0095; |dz - ortanca| %95 0.0709; en buyuk |dz| 0.1646 -> kuralin iki olcutu: True, False
+   butun testler, z(R_1) - z(sakli): n=225 ortanca +0.0098; |dz - ortanca| %95 0.0836; en buyuk |dz| 0.2294 -> kuralin iki olcutu: True, False
+   bozuk test haric, z(R_ilk) - z(sakli): n=224 ortanca -0.0015; |dz - ortanca| %95 0.0102; en buyuk |dz| 0.0219 -> kuralin iki olcutu: True, True
+   bozuk test haric, z(R_01) - z(sakli): n=224 ortanca +0.0096; |dz - ortanca| %95 0.0709; en buyuk |dz| 0.1646 -> kuralin iki olcutu: True, False
+   bozuk test haric, z(R_1) - z(sakli): n=224 ortanca +0.0099; |dz - ortanca| %95 0.0836; en buyuk |dz| 0.2294 -> kuralin iki olcutu: True, False
+   ayristirma: z(R_01) - z(sakli) = [z(R_01) - z(R_ilk)] + [z(R_ilk) - z(sakli)]; ilk terimin toplamla korelasyonu 0.9899; |dz| > 0.05 olan 30 testte ilk terimin payi (ortanca) 1.037
+A, L=0.20, uc zaman noktasi ve sakli deger (kendi ham hesabim + kendi 4.1-4.2 kodum; bozuk test haric):
+   sakli deger: K=7 N=18 sigma_w=0.0115 sigma_b=0.0408 r=3.562 F=30.084
+      kosul ortalamalari: 1/10 0.220; 1/25 0.190; 1/40 0.174; 3/10 0.271; 4/10 0.161; 5/10 0.197; 5/40 0.254
+   R_ilk (ilk yuk altindaki ornek): K=7 N=18 sigma_w=0.0125 sigma_b=0.0402 r=3.228 F=24.621
+      kosul ortalamalari: 1/10 0.218; 1/25 0.189; 1/40 0.175; 3/10 0.269; 4/10 0.160; 5/10 0.195; 5/40 0.252
+   R(t0+0,1 s), 12. darbe: K=7 N=18 sigma_w=0.0140 sigma_b=0.0802 r=5.725 F=92.608
+      kosul ortalamalari: 1/10 0.238; 1/25 0.201; 1/40 0.184; 3/10 0.291; 4/10 0.181; 5/10 0.252; 5/40 0.409
+   R(t0+1 s), 12. darbe: K=7 N=18 sigma_w=0.0140 sigma_b=0.0983 r=7.015 F=139.236
+      kosul ortalamalari: 1/10 0.248; 1/25 0.204; 1/40 0.182; 3/10 0.311; 4/10 0.177; 5/10 0.252; 5/40 0.458
+   5/40 C cikarilinca, sakli deger: K=6 N=15 sigma_w=0.0120 sigma_b=0.0393 r=3.276 F=22.592
+   5/40 C cikarilinca, R_ilk: K=6 N=15 sigma_w=0.0131 sigma_b=0.0387 r=2.965 F=18.437
+   5/40 C cikarilinca, R(t0+0,1 s): K=6 N=15 sigma_w=0.0141 sigma_b=0.0436 r=3.084 F=21.940
+   5/40 C cikarilinca, R(t0+1 s): K=6 N=15 sigma_w=0.0131 sigma_b=0.0510 r=3.892 F=33.950
+R(t0+0,1 s) / R_ilk ve R(t0+1 s) / R_ilk, kosula gore: set 0 ortancasi -> x >= 0,18 olan testlerin ortancasi (n)
+   1/10: 0,1 s: 1.020 -> 1.044; 1 s: 1.075 -> 1.132 (n=6)
+   1/25: 0,1 s: 1.018 -> 1.040; 1 s: 1.072 -> 1.101 (n=13)
+   1/40: 0,1 s: 1.017 -> 1.028; 1 s: 1.072 -> 1.081 (n=9)
+   3/10: 0,1 s: 1.019 -> 1.053; 1 s: 1.076 -> 1.147 (n=3)
+   4/10: 0,1 s: 1.017 -> 1.049; 1 s: 1.073 -> 1.108 (n=2)
+   5/10: 0,1 s: 1.016 -> 1.092; 1 s: 1.075 -> 1.154 (n=11)
+   5/25: 0,1 s: 1.018 -> 1.091; 1 s: 1.072 -> 1.147 (n=1)
+   5/40: 0,1 s: 1.017 -> 1.187; 1 s: 1.074 -> 1.321 (n=6)

@@ -1,0 +1,27 @@
+TUTTU: test sayisi -- bulunan 265, beklenen 265
+TUTTU: test basina x (en buyuk mutlak fark, 265 test) -- 0.00e+00
+TUTTU: test basina R50_1s (en buyuk goreli fark, 265 test) -- 3.49e-15
+TUTTU: test basina R50_10s (en buyuk goreli fark, 265 test) -- 2.74e-15
+TUTTU: test basina R50_01s (en buyuk goreli fark, 265 test) -- 4.23e-15
+TUTTU: test basina R12_1s (en buyuk goreli fark, 265 test) -- 3.51e-15
+TUTTU: R50'yi kusatan darbe numarasi k -- yanlis 0
+TUTTU: tanimsizlik nedenleri (beklenen tanimsiz testler tanimsiz, obur testler tanimli)
+TUTTU: A, L=0.05 -- K 15/15, N 40/40; sigma_w 0.0029856/0.0029856; sigma_b 0.00965176/0.00965176; r 3.23277/3.23277; F 28.9916/28.9916
+TUTTU: A, L=0.10 -- K 13/13, N 36/36; sigma_w 0.00398386/0.00398386; sigma_b 0.00842877/0.00842877; r 2.11573/2.11573; F 13.1297/13.1297
+TUTTU: A, L=0.15 -- K 7/7, N 21/21; sigma_w 0.00544186/0.00544186; sigma_b 0.0135749/0.0135749; r 2.49453/2.49453; F 18.668/18.668
+TUTTU: A, L=0.20 -- K 7/7, N 21/21; sigma_w 0.00786072/0.00786072; sigma_b 0.0219078/0.0219078; r 2.787/2.787; F 23.3021/23.3021
+TUTTU: A, L=0.25 -- K 4/4, N 11/11; sigma_w 0.0115591/0.0115591; sigma_b 0.0305477/0.0305477; r 2.64274/2.64274; F 20.9083/20.9083
+TUTTU: A, L=0.30 -- K 3/3, N 8/8; sigma_w 0.00952991/0.00952991; sigma_b 0.0441071/0.0441071; r 4.62828/4.62828; F 48.4851/48.4851
+TUTTU: D, 1.25 R0: hucre basina esige ulasilan kayip (40 hucre) -- yanlis 0
+TUTTU: D, 1.5 R0: hucre basina esige ulasilan kayip (40 hucre) -- yanlis 0
+TUTTU: on denetim sonucu -- GECTI
+TUTTU: on denetim: 'gecen hucre 40/40'
+TUTTU: on denetim: 'toplam 265'
+TUTTU: on denetim: 'gecen test 265/265'
+TUTTU: on denetim: '6625/6625'
+TUTTU: on denetim: 'O5 GECTI'
+TUTTU: on denetim: 'O6 GECTI'
+TUTTU: on denetim: 'O7 GECTI'
+TUTTU: on denetim: 'O8 GECTI'
+
+SONUC: HEPSI TUTTU

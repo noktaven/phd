@@ -1,0 +1,58 @@
+BEKLENDIGI GIBI | 1. t* secimi 01s: 25 darbede R = tam o ornegin direnci (rampa) | en buyuk goreli fark 7.8e-15
+BEKLENDIGI GIBI | 1. t* secimi 1s: 25 darbede R = tam o ornegin direnci (rampa) | en buyuk goreli fark 4.4e-15
+BEKLENDIGI GIBI | 1. t* secimi 10s: 25 darbede R = tam o ornegin direnci (rampa) | en buyuk goreli fark 1.4e-15
+BEKLENDIGI GIBI | 1. R50 (1 s), elle | kod 0.029253299 elle 0.029253299
+BEKLENDIGI GIBI | 1. darbe ici yuk ~200 mAh, hepsi tam | q_1 = 200.0000
+BEKLENDIGI GIBI | 2. esitlikte onceki ornek (0,95 s ile 1,05 s esit uzaklikta; beklenen 0,95 s) | secilen: 0,95 s
+BEKLENDIGI GIBI | 2. tolerans siniri: yalniz 1,05 s ornegi var -> kabul
+BEKLENDIGI GIBI | 2. tolerans disi: en yakin 1,0501 s -> nokta_yok
+BEKLENDIGI GIBI | 2b. ondalik olarak esit uzaklikta iki ornek, 200 farkli t0: hep onceki seciliyor mu | {"onceki": 200, "sonraki": 0}
+BEKLENDIGI GIBI | 3. dinlenme orneginde gerilim sonlu degil -> 'gerilim' (uc sure)
+BEKLENDIGI GIBI | 3. t* disindaki orneklerde gerilim sonlu degil -> R tanimli
+BEKLENDIGI GIBI | 3. dinlenme ornegi |I| = C/100 (48,65 mA) -> akimsiz sayilir
+BEKLENDIGI GIBI | 3. dinlenme ornegi |I| = 48,7 mA -> 'dinlenme_ornegi'
+BEKLENDIGI GIBI | 3. dinlenme ornegi ile darbe arasinda eksi adim -> R 'eksi_adim', sure tanimli | 9. ve 10. darbeler arasinda
+BEKLENDIGI GIBI | 3. 25. darbe dosyanin son satirinda bitiyor -> gecerli, 25. darbe tam
+BEKLENDIGI GIBI | 3. dosya 1. darbenin ilk ornegiyle basliyor (a = 0) -> 1. darbe 'dinlenme_ornegi', R50 tanimli
+BEKLENDIGI GIBI | 3. 25 darbe 1C -> 'baskin_grup'
+BEKLENDIGI GIBI | 3. 26 darbe -> 'darbe_sayisi'
+BEKLENDIGI GIBI | 4. (i) sarj yok, 20,0 mAh eksi kesim -> (i) | (True, True, False, 'soc_bozuk')
+BEKLENDIGI GIBI | 4. (i) sarj yok, 19,8 mAh eksi kesim -> yok
+BEKLENDIGI GIBI | 4. (i) eksi 100 mAh, sonra sarj -> yok
+BEKLENDIGI GIBI | 4. (i) sarj, sonra eksi 100 mAh -> (i)
+BEKLENDIGI GIBI | 4. (i) 1. darbeden once arti 40 mAh kesim -> yok
+BEKLENDIGI GIBI | 4. (ii) 5. darbeden sonra arti 20,0 mAh -> (ii)
+BEKLENDIGI GIBI | 4. (ii) 5. darbeden sonra eksi 20,0 mAh (0,12C) -> (ii)
+BEKLENDIGI GIBI | 4. (ii) 13. darbeden (k) sonra, 14.'den (k+1) once -> (ii)
+BEKLENDIGI GIBI | 4. (ii) 14. darbeden (k+1) sonra -> yok, R50 tanimli
+BEKLENDIGI GIBI | 4. (ii) 5. darbeden sonra 19,8 mAh -> yok
+BEKLENDIGI GIBI | 5. parcalar parca numarasiyla (1, 2, 3, 10) birlesiyor; zamani/akimi sonlu olmayan 3 satir atiliyor; bos gerilimli satir kaliyor | t = [1.0, 2.0, 4.0, 20.0, 30.0, 100.0]
+BEKLENDIGI GIBI | 5. ad sirasiyla (AP 2'nin sozu) siralansaydi sira farkli olurdu | ad sirasi: rge data (part 10).csv < arge data (part 2).csv < part 3, after fix).csv < .5C discharge data.csv
+BEKLENDIGI GIBI | 5. ozet: seti bos satir atilir, 0,1,2 gecerli
+BEKLENDIGI GIBI | 5. ozet: set 1'den basliyor -> gecersiz
+BEKLENDIGI GIBI | 5. ozet: C_0 bos, C_2 inf -> gecerli ama C nan (x tanimsiz)
+BEKLENDIGI GIBI | 6. egri: x = lambda_2 -> f_2, m_p = min(5,3) | (0.2, 3.0, None)
+BEKLENDIGI GIBI | 6. egri: x = lambda_2 + 1e-7 -> egri_otesi
+BEKLENDIGI GIBI | 6. egri: x = lambda_1 -> f_1, m_1 | (0.10000000000000002, 5.0, None)
+BEKLENDIGI GIBI | 6. egri: x <= 0 -> 0
+BEKLENDIGI GIBI | 6. egri: M = 0 -> egri_yok
+BEKLENDIGI GIBI | 6. egri: M = 1, x = lambda_1 + 5e-13 (1e-12 pay icinde) -> tahmin verilmeli (not 8) | (0.10000000000200002, 5.0, None)
+BEKLENDIGI GIBI | 6. z(L): x_{j+1} = L tam esit -> w = 1
+BEKLENDIGI GIBI | 6. z(L): ilk cift (x geri gitse de)
+BEKLENDIGI GIBI | 6. es hucre tabani elle: 1/A set 2: k = 2, delta = 0,10 - 0,12 = -0,02
+BEKLENDIGI GIBI | 6. iki kosullu veri: her katta egri tek kosuldan -> M = 0, butun tahminler tanimsiz, hata yok
+BEKLENDIGI GIBI | 7. butun baslangiclar atiliyor: cozumle_C, JSON ve metin ozeti hatasiz | C1 sinanamadi; beta_T sinanamadi; tani M2 {'uydurma': 129, 'tanimsiz': 129, 'atilan_baslangic': 516, 'max_nfev': 0, 'maliyet_orani_1001': 0}
+BEKLENDIGI GIBI | 7. her 7. cagri LinAlgError: cozumle_C, JSON ve metin ozeti hatasiz | C1 karar yok; beta_T sifirdan ayrilamadi; tani M2 {'uydurma': 129, 'tanimsiz': 0, 'atilan_baslangic': 71, 'max_nfev': 0, 'maliyet_orani_1001': 0}
+BEKLENDIGI GIBI | 7. es hucreleri ozdes iki kosul: F sonsuz, p tanimli (not 4) | F inf, p 0.3294
+BEKLENDIGI GIBI | 7. sonsuz F'nin metin ozetine yazilmasi (g(temizle(inf)))
+BEKLENDIGI GIBI | 8a. A_ETIKET = AP 9 tablosu (8 hucre) ve A1 sinanamadi -> sinanamadi
+BEKLENDIGI GIBI | 8a. iki kosullu veri (K < 4): A1, A2, A_etiket = sinanamadi; D1 sinanamadi -> kararsiz
+BEKLENDIGI GIBI | 8b. karar_sil: degisen alanlar yalniz karar/etiket dizgeleri (17) ve Holm; yeni deger 'karar verilmez'; eski degerlerin hepsi dizge | degisen alan 17, silinen Holm p'si 4; izinli kume disinda: []
+BEKLENDIGI GIBI | 8b. metin ozeti: ana olcude karar dizgeleri duruyor, S bloklarinda karar/Holm yok
+BEKLENDIGI GIBI | 8b. saklanan sonuc.json: ana olcude kararlar var, S1-S3'te 'karar verilmez' ve Holm bos
+BEKLENDIGI GIBI | 8c. gitt_oku (cagrilabilir usecols) = liste usecols ile okuma; 6 dosya (fazla alanli, iki parcali, bos gerilimli dahil), bit bit | 61374 satir
+BEKLENDIGI GIBI | 8c. sicaklik sutunu olmayan dosya: test okunur, R50 ayni, sicaklik nan
+BEKLENDIGI GIBI | 8c. gerilim sutunu olmayan dosya: okuma_hatasi, tur KeyError | {'gecerli': False, 'neden': 'okuma_hatasi', 'hata_turu': 'KeyError'}
+BEKLENDIGI GIBI | 8d. O1: bir hucrenin dosya adindaki sicaklik yanlis -> O1 KALDI, 39/40, tutmayan 1; obur maddeler gecer | SONUC: KALDI (O1)
+
+toplam 56; beklenmeyen 0

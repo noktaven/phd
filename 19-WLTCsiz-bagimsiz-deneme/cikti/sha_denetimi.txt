@@ -1,0 +1,41 @@
+# Sınama öncesi SHA-256 denetimi: 2026-11-20 06:54:44 +0300; çalışma klasörü C:\WLTCsiz-bagimsiz-deneme
+
+## 1. Kurulum (kurulum_hash.txt, kör klasöre ait 6 satır: 3-8)
+CLAUDE.md: OK
+GOREV.md: OK
+.claude/settings.json: OK
+veri/kit_cu_R_egitim.csv: OK
+veri/kit_kosul_egitim.csv: OK
+veri/sinama_tasarimi.csv: OK
+çıkış kodu: 0
+
+## 2. Dondurma listesi (dondurma/LISTE.sha256; ilk satır saat)
+# Fri, Nov 20, 2026 12:50:09 AM
+dondurma/ikiz_esleme.csv: OK
+dondurma/olcutler.md: OK
+dondurma/olcutler_egitim.md: OK
+dondurma/ortak.py: OK
+dondurma/parametreler.json: OK
+dondurma/secim_kurali.md: OK
+dondurma/sina.py: OK
+dondurma/SINAMA_KOMUTU.txt: OK
+dondurma/sinanacaklar.md: OK
+dondurma/uret_parametreler.py: OK
+GOREV.md: OK
+CLAUDE.md: OK
+veri/kit_cu_R_egitim.csv: OK
+veri/kit_kosul_egitim.csv: OK
+veri/sinama_tasarimi.csv: OK
+çıkış kodu: 0
+
+## 3. Listenin kendi SHA-256'sı
+f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17 *dondurma/LISTE.sha256
+kör oturumun son iletisindeki değer (Ajan-kayitlari/19-WLTCsiz-bagimsiz-deneme/gorev-metinleri/kor-oturum-donus.md): f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17
+kör oturumun özetindeki değer (cikti/ozet.md): f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17
+
+## 4. Döküm denetim betiği (denetim_betigi_hash.txt)
+betik/dokum_denetle.py: OK
+betik/dokum_denetle_yapay.py: OK
+cikti/yapay_dokum.jsonl: OK
+cikti/yapay_dokum_denetimi.txt: OK
+çıkış kodu: 0

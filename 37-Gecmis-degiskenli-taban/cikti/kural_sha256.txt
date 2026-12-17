@@ -1,0 +1,2 @@
+kural.md SHA-256: c8c77d331fecf2f17dcd7405604ad0e22bb510bdaeb08c0b5bf3ab45ba68d937
+zaman: 2026-11-26 20:50:29 +03:00

@@ -1,0 +1,17 @@
+BICIM ON DENETIMI (ana plan 8.3), SAPMA 1 ile: calistirmadan sonra duzeltilen dinlenme ornegi kurali.
+Yalniz GECTI/KALDI, sayim ve yer; direnc hesaplanip yazilmaz.
+hucre (ozet dosyasi bulunan): 40; 25 darbeli GITT testi: 264
+
+  O1 KALDI: 40 hucrenin ozet dosyasi okunuyor; set numaralari 0'dan birer artiyor, yinelenmiyor; set sayisi C/10 dosya sayisini tutuyor; dosya adindaki sicaklik plandaki kosul tablosunu tutuyor -- gecen hucre 39/40; beklenmeyen hucre 0; sicakligi tabloyu tutmayan hucre 0
+  O2 KALDI: Her cift sette 25 darbeli GITT dosyasi var (deney basina 63, 42, 56, 40, 64; toplam 265); her uzun testin C/10 kapasitesi sonlu -- test sayisi 1: 63, 2,2: 41, 3: 56, 4: 40, 5: 64; toplam 264; cift sette eksik dosya 1; ozette karsiligi olmayan ya da tek setteki dosya 8; C/10'u sonlu olmayan test 9
+  O3 KALDI: Her testte baskin grup (eksi, 0,5C, sinif ici) ve 25 darbe -- gecen test 263/264; darbe_sayisi: 1; birden cok parcali test 1
+  O4 KALDI: Her darbede dinlenme ornegi (SAPMA 1: t0'dan en az 0,05 s onceki son ornek) ve atlanan gecis kayitlari akimsiz, 1 s noktasinda (+-0,05 s) darbe ornegi var ve gerilim bu iki ornekte sonlu -- 6555/6575 (bilgi: 10 s noktasinda ornegi olan darbe 6575/6575; gecis kaydi atlanan darbe 5350, bunlarin bulundugu test 214, bir darbede atlanan en cok kayit 1)
+  O5 KALDI: Eksi zaman adimi bulunan test sayisi 2 -- bulunan 3
+      deney 2,2, hucre C, RPT4: 1 adim; yer: 3. ve 4. darbeler arasinda
+      deney 3, hucre E, RPT6: 1 adim; yer: 20. darbenin icinde
+      deney 5, hucre E, RPT2: 1 adim; yer: 5. darbenin icinde
+  O6 KALDI: AP 3.5'teki (i) ya da (ii) durumu bulunan test yok -- bulunan 2 ((i): 1, (ii): 1)
+  O7 KALDI: O5'teki testler disinda, R50'yi kusatan ikinci darbeden once tam olmayan darbesi bulunan test yok -- bulunan 1; kusatan darbesi belirlenemeyen (C/10 sonlu degil ya da %50 25 darbe icinde degil) test 9
+  O8 GECTI: O5'teki testler disinda, R50'yi kusatan ikinci darbeden onceki darbelerin darbe ici yukunun ortancasi 190-210 mAh icinde -- darbe 2829; en kucuk 68.8, ortanca 199.3, en buyuk 221.5 mAh; 190-210 disinda 13
+
+SONUC: KALDI (O1, O2, O3, O4, O5, O6, O7)

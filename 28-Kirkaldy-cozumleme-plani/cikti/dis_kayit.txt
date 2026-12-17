@@ -1,0 +1,12 @@
+# İkinci çalışmanın çözümleme planının dış kaydı: 2026-11-22 09:59 +0300
+depo: https://github.com/noktaven/doktorasha (herkese açık; yazarın deposu; birinci makalenin dış kaydıyla aynı depo)
+içerik: ikinci-calisma/LISTE.sha256 (cikti\dondurma\LISTE.sha256 ile bayt bayt aynı) ve README.md'ye "İkinci çalışma: çözümleme planı" bölümü
+listenin yazıldığı saat (betik\dondur.py): 2026-11-22 09:59:23 +0300
+listedeki dosyalar (notr adlarla; kopyaları cikti\dondurma\ altında): 01-cozumleme-plani.md, 02-plan-denetimi.md, 03-plan-denetimi-yaniti.md, 04-okuma-notlari.md, 05-alinti-denetle.py, 06-alinti-denetimi.txt, 07-guc-hesabi.py, 08-guc-hesabi.txt, 09-on-denetim-betigi.py, 10-on-denetim-sonucu.txt, 11-veri-yapisi.md, 12-kararlar.md
+commit (liste): a148bd9544ce17299fbc792b34830e30a3948327  (GitHub API ile oluşturuldu; commit saati GitHub'ın: 2026-11-22T06:59:32Z)
+commit (README): 92af95caa7a517051aad51eb756abce071603892  (2026-11-22T06:59:56Z)
+GitHub'ın itme kaydı (pushedAt, UTC): 2026-11-22T06:59:57Z
+GitHub'daki LISTE.sha256'nın SHA-256'sı: 21ae94adeda6edbe230a1c2182c6b76b5e49a52d856f88e6da1f452c06b52811
+yereldeki: 21ae94adeda6edbe230a1c2182c6b76b5e49a52d856f88e6da1f452c06b52811
+bu kayıt yazılırken çözümleme kodu yazılmamıştı ve verinin direnç değerleri hesaplanmamıştı
+depoda verinin ve çalışmanın adı geçmez (Kararlar 36: makale, veri ve kod depoya konmaz; dosya adları nötr)

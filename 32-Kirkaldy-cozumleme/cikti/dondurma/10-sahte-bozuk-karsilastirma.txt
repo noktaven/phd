@@ -1,0 +1,21 @@
+TUTTU: test sayisi -- bulunan 264, beklenen 264
+TUTTU: test basina x (en buyuk mutlak fark, 255 test) -- 0.00e+00
+TUTTU: test basina R50_1s (en buyuk goreli fark, 247 test) -- 3.49e-15
+TUTTU: test basina R50_10s (en buyuk goreli fark, 247 test) -- 2.74e-15
+TUTTU: test basina R50_01s (en buyuk goreli fark, 247 test) -- 4.23e-15
+TUTTU: test basina R12_1s (en buyuk goreli fark, 247 test) -- 3.51e-15
+TUTTU: R50'yi kusatan darbe numarasi k -- yanlis 0
+TUTTU: tanimsizlik nedenleri (beklenen tanimsiz testler tanimsiz, obur testler tanimli)
+TUTTU: gecersiz ozetli hucrenin ve inf C/10'lu testin x'i tanimsiz -- tanimli kalan 0
+TUTTU: on denetim sonucu -- KALDI
+TUTTU: on denetim: 'gecen hucre 39/40'
+TUTTU: on denetim: 'cift sette eksik dosya 1'
+TUTTU: on denetim: 'toplam 264'
+TUTTU: on denetim: 'gecen test 263/264'
+TUTTU: on denetim: '6555/6575'
+TUTTU: on denetim: 'sayisi 2 -- bulunan 3'
+TUTTU: on denetim: 'bulunan 2 ((i): 1, (ii): 1)'
+TUTTU: on denetim: 'yok -- bulunan 1;'
+TUTTU: on denetim: 'SONUC: KALDI (O1, O2, O3, O4, O5, O6, O7)'
+
+SONUC: HEPSI TUTTU

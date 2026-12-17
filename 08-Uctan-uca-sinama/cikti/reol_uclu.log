@@ -1,0 +1,124 @@
+
+== T25, R/R0 = 1.25: aynı hücrelerde tek eğri / ANA_B2 / İKİZ (KOPYA bilgi için) ==
+alan               model  n_hucre  n_kosul      yan      mae         mae_GA         fark_GA  P_ikinci_iyi                         kosullar
+ efc        TEK_EGRI_fED       32     11.0 -61.7494 108.4638         72–146             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ efc              ANA_B2       32     11.0  -6.3784  76.0424       49.9–104             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ efc                IKIZ       32     11.0 -20.2972  61.8458        39.8–85             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ efc               KOPYA       32     11.0  -1.9144  60.8645      29.8–96.8             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ efc TEK_EGRI_fED-ANA_B2       32      NaN      NaN  32.4214            NaN         5.73–62        0.9937                              NaN
+ efc   TEK_EGRI_fED-IKIZ       32      NaN      NaN  46.6181            NaN       14.2–84.4        0.9989                              NaN
+ efc         ANA_B2-IKIZ       32      NaN      NaN  14.1967            NaN      -2.83–31.5        0.9487                              NaN
+ gun        TEK_EGRI_fED       32     11.0 -24.2959  44.4554      27.7–62.3             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ gun              ANA_B2       32     11.0  -4.0036  32.0231      19.8–45.1             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ gun                IKIZ       32     11.0  -8.9267  25.0748      15.2–35.7             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ gun               KOPYA       32     11.0  -0.6468  24.4384      11.5–39.9             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ gun TEK_EGRI_fED-ANA_B2       32      NaN      NaN  12.4323            NaN       1.14–25.5        0.9876                              NaN
+ gun   TEK_EGRI_fED-IKIZ       32      NaN      NaN  19.3806            NaN       5.05–36.6        0.9979                              NaN
+ gun         ANA_B2-IKIZ       32      NaN      NaN   6.9483            NaN    -0.0154–14.2        0.9746                              NaN
+ pct        TEK_EGRI_fED       32     11.0 -15.0119  22.5105      15.8–29.4             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ pct              ANA_B2       32     11.0  -1.3126  15.8817      10.7–21.6             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ pct                IKIZ       32     11.0  -5.5848  13.6051      9.01–18.8             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ pct               KOPYA       32     11.0   1.0524  11.3279      6.24–16.8             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+ pct TEK_EGRI_fED-ANA_B2       32      NaN      NaN   6.6287            NaN       1.57–11.9        0.9956                              NaN
+ pct   TEK_EGRI_fED-IKIZ       32      NaN      NaN   8.9054            NaN       2.64–15.6        0.9976                              NaN
+ pct         ANA_B2-IKIZ       32      NaN      NaN   2.2767            NaN       -1.4–5.98        0.8884                              NaN
+   x        TEK_EGRI_fED       33     11.0  -0.0199   0.0248  0.0171–0.0336             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+   x              ANA_B2       33     11.0  -0.0016   0.0150   0.0109–0.019             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+   x                IKIZ       33     11.0  -0.0113   0.0169  0.0102–0.0238             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+   x               KOPYA       33     11.0   0.0000   0.0098 0.00634–0.0133             NaN           NaN 65;66;67;68;69;70;71;73;74;75;76
+   x TEK_EGRI_fED-ANA_B2       33      NaN      NaN   0.0099            NaN  0.00146–0.0192        0.9894                              NaN
+   x   TEK_EGRI_fED-IKIZ       33      NaN      NaN   0.0079            NaN 0.000353–0.0145        0.9792                              NaN
+   x         ANA_B2-IKIZ       33      NaN      NaN  -0.0019            NaN -0.00777–0.0028        0.2591                              NaN
+
+== T25, R/R0 = 1.5: aynı hücrelerde tek eğri / ANA_B2 / İKİZ (KOPYA bilgi için) ==
+alan               model  n_hucre  n_kosul      yan     mae         mae_GA         fark_GA  P_ikinci_iyi                      kosullar
+ efc        TEK_EGRI_fED       16      6.0   4.2915 80.3443         44–118             NaN           NaN             65;66;68;73;74;76
+ efc              ANA_B2       16      6.0  46.7087 71.9751       19.4–123             NaN           NaN             65;66;68;73;74;76
+ efc                IKIZ       16      6.0 -19.9436 42.8889        15.1–71             NaN           NaN             65;66;68;73;74;76
+ efc               KOPYA       16      6.0  -0.5941 48.9828       15.8–100             NaN           NaN             65;66;68;73;74;76
+ efc TEK_EGRI_fED-ANA_B2       16      NaN      NaN  8.3693            NaN      -16.5–26.7        0.7615                           NaN
+ efc   TEK_EGRI_fED-IKIZ       16      NaN      NaN 37.4554            NaN       21.4–62.3        1.0000                           NaN
+ efc         ANA_B2-IKIZ       16      NaN      NaN 29.0862            NaN       1.29–58.4        0.9854                           NaN
+ gun        TEK_EGRI_fED       16      6.0   6.0246 31.6917      16.8–49.4             NaN           NaN             65;66;68;73;74;76
+ gun              ANA_B2       16      6.0  16.7431 27.4247      8.49–47.6             NaN           NaN             65;66;68;73;74;76
+ gun                IKIZ       16      6.0  -8.9640 16.2126      6.52–24.7             NaN           NaN             65;66;68;73;74;76
+ gun               KOPYA       16      6.0  -0.8883 17.0484      6.76–31.1             NaN           NaN             65;66;68;73;74;76
+ gun TEK_EGRI_fED-ANA_B2       16      NaN      NaN  4.2670            NaN      -4.22–10.7        0.8572                           NaN
+ gun   TEK_EGRI_fED-IKIZ       16      NaN      NaN 15.4792            NaN       7.53–27.3        1.0000                           NaN
+ gun         ANA_B2-IKIZ       16      NaN      NaN 11.2122            NaN        0.556–24        0.9854                           NaN
+ pct        TEK_EGRI_fED       16      6.0   2.7664  9.8007       5.3–14.7             NaN           NaN             65;66;68;73;74;76
+ pct              ANA_B2       16      6.0   3.8927  7.7788      2.77–13.3             NaN           NaN             65;66;68;73;74;76
+ pct                IKIZ       16      6.0  -3.0487  4.8329       2.06–7.3             NaN           NaN             65;66;68;73;74;76
+ pct               KOPYA       16      6.0  -0.0864  4.5777      2.25–7.47             NaN           NaN             65;66;68;73;74;76
+ pct TEK_EGRI_fED-ANA_B2       16      NaN      NaN  2.0219            NaN     -0.717–4.57        0.9167                           NaN
+ pct   TEK_EGRI_fED-IKIZ       16      NaN      NaN  4.9678            NaN       2.37–8.26        1.0000                           NaN
+ pct         ANA_B2-IKIZ       16      NaN      NaN  2.9459            NaN    -0.0283–6.74        0.9645                           NaN
+   x        TEK_EGRI_fED       28     10.0  -0.0120  0.0374  0.0251–0.0513             NaN           NaN 65;66;67;68;69;70;71;73;74;76
+   x              ANA_B2       28     10.0   0.0176  0.0272  0.0191–0.0355             NaN           NaN 65;66;67;68;69;70;71;73;74;76
+   x                IKIZ       28     10.0  -0.0047  0.0151 0.00973–0.0218             NaN           NaN 65;66;67;68;69;70;71;73;74;76
+   x               KOPYA       27      9.0   0.0000  0.0129 0.00715–0.0185             NaN           NaN    65;66;67;68;69;71;73;74;76
+   x TEK_EGRI_fED-ANA_B2       28      NaN      NaN  0.0102            NaN -0.00511–0.0261        0.9028                           NaN
+   x   TEK_EGRI_fED-IKIZ       28      NaN      NaN  0.0223            NaN   0.0109–0.0348        1.0000                           NaN
+   x         ANA_B2-IKIZ       28      NaN      NaN  0.0121            NaN  0.00355–0.0207        0.9980                           NaN
+
+== ham, R/R0 = 1.25: aynı hücrelerde tek eğri / ANA_B2 / İKİZ (KOPYA bilgi için) ==
+alan               model  n_hucre  n_kosul      yan     mae         mae_GA          fark_GA  P_ikinci_iyi                            kosullar
+ efc        TEK_EGRI_fED       33     12.0 -66.4404 98.7161         67–131              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ efc              ANA_B2       33     12.0 -12.3282 68.2707        41–96.3              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ efc                IKIZ       33     12.0 -22.6710 62.9560      44.3–81.7              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ efc               KOPYA       33     12.0  -1.4307 57.6374      29.1–90.8              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ efc TEK_EGRI_fED-ANA_B2       33      NaN      NaN 30.4454            NaN        5.56–56.3        0.9928                                 NaN
+ efc   TEK_EGRI_fED-IKIZ       33      NaN      NaN 35.7602            NaN        11.7–61.2        0.9987                                 NaN
+ efc         ANA_B2-IKIZ       33      NaN      NaN  5.3148            NaN         -10.2–22        0.7366                                 NaN
+ gun        TEK_EGRI_fED       33     12.0 -26.3738 40.2009      25.5–55.6              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ gun              ANA_B2       33     12.0  -6.5029 28.6507      16.4–41.4              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ gun                IKIZ       33     12.0 -10.1773 25.6622      17.2–34.5              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ gun               KOPYA       33     12.0  -0.4269 23.1514      11.3–37.3              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ gun TEK_EGRI_fED-ANA_B2       33      NaN      NaN 11.5502            NaN        1.17–23.1        0.9869                                 NaN
+ gun   TEK_EGRI_fED-IKIZ       33      NaN      NaN 14.5387            NaN        3.94–26.1        0.9978                                 NaN
+ gun         ANA_B2-IKIZ       33      NaN      NaN  2.9885            NaN         -3.52–10        0.8020                                 NaN
+ pct        TEK_EGRI_fED       33     12.0 -15.8822 20.8128      14.6–27.4              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ pct              ANA_B2       33     12.0  -2.3565 14.4431      8.98–20.1              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ pct                IKIZ       33     12.0  -5.7529 13.6019      9.78–18.3              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ pct               KOPYA       33     12.0   1.1279 10.4301      5.83–15.3              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+ pct TEK_EGRI_fED-ANA_B2       33      NaN      NaN  6.3697            NaN        1.49–11.1        0.9957                                 NaN
+ pct   TEK_EGRI_fED-IKIZ       33      NaN      NaN  7.2109            NaN           2–12.4        0.9970                                 NaN
+ pct         ANA_B2-IKIZ       33      NaN      NaN  0.8412            NaN       -2.46–4.39        0.6767                                 NaN
+   x        TEK_EGRI_fED       36     12.0  -0.0207  0.0241  0.0163–0.0332              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+   x              ANA_B2       36     12.0  -0.0035  0.0141  0.0104–0.0178              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+   x                IKIZ       36     12.0  -0.0120  0.0174  0.0115–0.0236              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+   x               KOPYA       36     12.0   0.0000  0.0094 0.00645–0.0125              NaN           NaN 65;66;67;68;69;70;71;72;73;74;75;76
+   x TEK_EGRI_fED-ANA_B2       36      NaN      NaN  0.0100            NaN   0.00162–0.0194        0.9921                                 NaN
+   x   TEK_EGRI_fED-IKIZ       36      NaN      NaN  0.0067            NaN -0.000698–0.0135        0.9635                                 NaN
+   x         ANA_B2-IKIZ       36      NaN      NaN -0.0034            NaN -0.00837–0.00121        0.0816                                 NaN
+
+== ham, R/R0 = 1.5: aynı hücrelerde tek eğri / ANA_B2 / İKİZ (KOPYA bilgi için) ==
+alan               model  n_hucre  n_kosul      yan     mae         mae_GA         fark_GA  P_ikinci_iyi                      kosullar
+ efc        TEK_EGRI_fED       16      6.0   2.8554 79.6176       44.8–115             NaN           NaN             65;66;68;73;74;76
+ efc              ANA_B2       16      6.0  45.2725 72.2680       20.3–123             NaN           NaN             65;66;68;73;74;76
+ efc                IKIZ       16      6.0 -18.4313 44.3733        16–74.4             NaN           NaN             65;66;68;73;74;76
+ efc               KOPYA       16      6.0  -0.6506 48.7315      16.6–99.5             NaN           NaN             65;66;68;73;74;76
+ efc TEK_EGRI_fED-ANA_B2       16      NaN      NaN  7.3496            NaN        -17–26.1        0.7429                           NaN
+ efc   TEK_EGRI_fED-IKIZ       16      NaN      NaN 35.2443            NaN       18.6–58.9        1.0000                           NaN
+ efc         ANA_B2-IKIZ       16      NaN      NaN 27.8947            NaN       3.02–54.4        0.9963                           NaN
+ gun        TEK_EGRI_fED       16      6.0   5.5001 31.2600      17.2–48.2             NaN           NaN             65;66;68;73;74;76
+ gun              ANA_B2       16      6.0  16.2186 27.5230        8.99–47             NaN           NaN             65;66;68;73;74;76
+ gun                IKIZ       16      6.0  -8.4364 16.7161      6.92–25.5             NaN           NaN             65;66;68;73;74;76
+ gun               KOPYA       16      6.0  -0.9042 16.9027      6.88–31.1             NaN           NaN             65;66;68;73;74;76
+ gun TEK_EGRI_fED-ANA_B2       16      NaN      NaN  3.7370            NaN      -4.47–9.81        0.8258                           NaN
+ gun   TEK_EGRI_fED-IKIZ       16      NaN      NaN 14.5439            NaN       6.61–25.2        1.0000                           NaN
+ gun         ANA_B2-IKIZ       16      NaN      NaN 10.8069            NaN       1.28–22.3        0.9963                           NaN
+ pct        TEK_EGRI_fED       16      6.0   2.5098  9.7063      5.39–14.3             NaN           NaN             65;66;68;73;74;76
+ pct              ANA_B2       16      6.0   3.6436  7.7922        2.86–13             NaN           NaN             65;66;68;73;74;76
+ pct                IKIZ       16      6.0  -2.9333  4.9037      2.14–7.28             NaN           NaN             65;66;68;73;74;76
+ pct               KOPYA       16      6.0  -0.0593  4.5615      2.21–7.43             NaN           NaN             65;66;68;73;74;76
+ pct TEK_EGRI_fED-ANA_B2       16      NaN      NaN  1.9141            NaN     -0.746–4.39        0.9264                           NaN
+ pct   TEK_EGRI_fED-IKIZ       16      NaN      NaN  4.8025            NaN       2.15–7.83        1.0000                           NaN
+ pct         ANA_B2-IKIZ       16      NaN      NaN  2.8884            NaN      0.278–6.28        0.9896                           NaN
+   x        TEK_EGRI_fED       28     10.0  -0.0128  0.0383  0.0248–0.0534             NaN           NaN 65;66;67;68;69;70;71;73;74;76
+   x              ANA_B2       28     10.0   0.0169  0.0272  0.0191–0.0356             NaN           NaN 65;66;67;68;69;70;71;73;74;76
+   x                IKIZ       28     10.0  -0.0041  0.0153 0.00958–0.0222             NaN           NaN 65;66;67;68;69;70;71;73;74;76
+   x               KOPYA       27      9.0   0.0000  0.0129 0.00731–0.0182             NaN           NaN    65;66;67;68;69;71;73;74;76
+   x TEK_EGRI_fED-ANA_B2       28      NaN      NaN  0.0111            NaN -0.00592–0.0287        0.8961                           NaN
+   x   TEK_EGRI_fED-IKIZ       28      NaN      NaN  0.0230            NaN  0.00998–0.0371        1.0000                           NaN
+   x         ANA_B2-IKIZ       28      NaN      NaN  0.0119            NaN  0.00334–0.0212        0.9983                           NaN

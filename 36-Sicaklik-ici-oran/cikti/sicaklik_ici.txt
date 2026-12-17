@@ -1,0 +1,58 @@
+ADIM 36 (SONRADAN): sicaklik katmani icinde kosullar arasi fark / es hucre saciliimi
+Kural: kural.md (hesaptan once yazildi). Karar: katmanli permutasyon p < 0.05; ana sette surum D, L = 0.30; ikinci sette L = 0.20.
+
+=== ANA VERI SETI (yalniz cevrim kosullari; katman = yaslandirma sicakligi) ===
+-- surum H (duzeltmesiz, makaledeki gibi): kullanilan olcum 1836, darbe sicakligi eksik 0
+  L=0.10: K=48 N=143 sigma_w=0.0220 | katmansiz sigma_b=0.0269 r=1.224 | katman ici sigma_b=0.0266 (sd 44) r_ic=1.207 [0.890; 1.473] F_ic=4.372 p=0.0001 | beklenen (etki yokken) 0.580
+      katman 0.0: K=12 N=36 sigma_w=0.0180 sigma_b=0.0349 r=1.940 kosul ort. 0.019..0.141 F=11.291 p=0.0001 Holm p=0.0004
+      katman 10.0: K=12 N=36 sigma_w=0.0231 sigma_b=0.0237 r=1.030 kosul ort. 0.024..0.098 F=3.181 p=0.0091 Holm p=0.0246
+      katman 25.0: K=12 N=35 sigma_w=0.0193 sigma_b=0.0167 r=0.862 kosul ort. 0.024..0.090 F=2.225 p=0.0531 Holm p=0.0531
+      katman 40.0: K=12 N=36 sigma_w=0.0265 sigma_b=0.0277 r=1.043 kosul ort. 0.024..0.111 F=3.264 p=0.0082 Holm p=0.0246
+  L=0.20: K=44 N=128 sigma_w=0.0262 | katmansiz sigma_b=0.0481 r=1.840 | katman ici sigma_b=0.0439 (sd 40) r_ic=1.676 [1.204; 2.027] F_ic=7.988 p=0.0001 | beklenen (etki yokken) 0.590
+      katman 0.0: K=11 N=33 sigma_w=0.0198 sigma_b=0.0308 r=1.554 kosul ort. 0.174..0.278 F=7.241 p=0.0001 Holm p=0.0004
+      katman 10.0: K=12 N=35 sigma_w=0.0247 sigma_b=0.0301 r=1.219 kosul ort. 0.174..0.279 F=4.434 p=0.0017 Holm p=0.0017
+      katman 25.0: K=10 N=28 sigma_w=0.0329 sigma_b=0.0657 r=1.994 kosul ort. 0.188..0.371 F=11.088 p=0.0001 Holm p=0.0004
+      katman 40.0: K=11 N=32 sigma_w=0.0270 sigma_b=0.0431 r=1.599 kosul ort. 0.210..0.345 F=7.177 p=0.0002 Holm p=0.0004
+  L=0.30: K=33 N=90 sigma_w=0.0248 | katmansiz sigma_b=0.0889 r=3.592 | katman ici sigma_b=0.0724 (sd 29) r_ic=2.923 [2.058; 3.403] F_ic=21.699 p=0.0001 | beklenen (etki yokken) 0.615
+      katman 0.0: K=10 N=30 sigma_w=0.0242 sigma_b=0.0196 r=0.813 kosul ort. 0.369..0.428 F=1.981 p=0.0949 Holm p=0.0949
+      katman 10.0: K=10 N=29 sigma_w=0.0182 sigma_b=0.0645 r=3.538 kosul ort. 0.345..0.520 F=35.689 p=0.0001 Holm p=0.0004
+      katman 25.0: K=7 N=17 sigma_w=0.0357 sigma_b=0.1051 r=2.945 kosul ort. 0.361..0.631 F=21.592 p=0.0002 Holm p=0.0006
+      katman 40.0: K=6 N=14 sigma_w=0.0230 sigma_b=0.0946 r=4.115 kosul ort. 0.428..0.643 F=39.218 p=0.0003 Holm p=0.0006
+-- surum D (25 C'ye duzeltilmis; kararin okundugu): kullanilan olcum 1836, darbe sicakligi eksik 0
+   darbe sicakligi (t_pls): en kucuk 22.18 ortanca 25.10 en buyuk 27.30; |t-25| > 2 olan olcum 19
+  L=0.10: K=48 N=143 sigma_w=0.0219 | katmansiz sigma_b=0.0270 r=1.235 | katman ici sigma_b=0.0267 (sd 44) r_ic=1.222 [0.904; 1.478] F_ic=4.476 p=0.0001 | beklenen (etki yokken) 0.580
+      katman 0.0: K=12 N=36 sigma_w=0.0181 sigma_b=0.0351 r=1.935 kosul ort. 0.022..0.143 F=11.228 p=0.0001 Holm p=0.0004
+      katman 10.0: K=12 N=36 sigma_w=0.0227 sigma_b=0.0240 r=1.060 kosul ort. 0.030..0.102 F=3.368 p=0.0071 Holm p=0.0213
+      katman 25.0: K=12 N=35 sigma_w=0.0188 sigma_b=0.0177 r=0.938 kosul ort. 0.027..0.095 F=2.635 p=0.0273 Holm p=0.0273
+      katman 40.0: K=12 N=36 sigma_w=0.0267 sigma_b=0.0273 r=1.019 kosul ort. 0.026..0.110 F=3.118 p=0.0119 Holm p=0.0238
+  L=0.20: K=44 N=128 sigma_w=0.0253 | katmansiz sigma_b=0.0476 r=1.880 | katman ici sigma_b=0.0431 (sd 40) r_ic=1.701 [1.216; 2.086] F_ic=8.244 p=0.0001 | beklenen (etki yokken) 0.590
+      katman 0.0: K=11 N=33 sigma_w=0.0205 sigma_b=0.0316 r=1.540 kosul ort. 0.173..0.281 F=7.113 p=0.0001 Holm p=0.0004
+      katman 10.0: K=12 N=35 sigma_w=0.0244 sigma_b=0.0300 r=1.230 kosul ort. 0.178..0.281 F=4.495 p=0.0007 Holm p=0.0007
+      katman 25.0: K=10 N=28 sigma_w=0.0299 sigma_b=0.0629 r=2.104 kosul ort. 0.194..0.365 F=12.351 p=0.0001 Holm p=0.0004
+      katman 40.0: K=11 N=32 sigma_w=0.0266 sigma_b=0.0433 r=1.628 kosul ort. 0.212..0.347 F=7.460 p=0.0002 Holm p=0.0004
+  L=0.30: K=33 N=90 sigma_w=0.0257 | katmansiz sigma_b=0.0881 r=3.429 | katman ici sigma_b=0.0709 (sd 29) r_ic=2.759 [1.954; 3.160] F_ic=19.389 p=0.0001 | beklenen (etki yokken) 0.615  <-- BIRINCIL
+      katman 0.0: K=10 N=30 sigma_w=0.0244 sigma_b=0.0196 r=0.803 kosul ort. 0.375..0.432 F=1.932 p=0.1000 Holm p=0.1000
+      katman 10.0: K=10 N=29 sigma_w=0.0180 sigma_b=0.0605 r=3.354 kosul ort. 0.343..0.521 F=33.106 p=0.0001 Holm p=0.0004
+      katman 25.0: K=7 N=17 sigma_w=0.0387 sigma_b=0.1040 r=2.685 kosul ort. 0.368..0.637 F=17.918 p=0.0002 Holm p=0.0006
+      katman 40.0: K=6 N=14 sigma_w=0.0238 sigma_b=0.0943 r=3.961 kosul ort. 0.429..0.645 F=36.248 p=0.0004 Holm p=0.0008
+   (surum H'de makaledeki katmansiz oranlar 1.22 / 1.84 / 3.59 ve kosul sayilari 48 / 44 / 33 yeniden uretildi)
+
+=== IKINCI VERI SETI (LG M50T; katman = yaslandirma sicakligi = duzenek); L = 0.20; sicaklik duzeltmesi yok ===
+-- ek kosullu cozumleme (kararlarin okundugu): plan ciktisi yeniden uretildi (K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 F=131.637)
+  L=0.20: K=7 N=18 sigma_w=0.0145 | katmansiz sigma_b=0.0989 r=6.814 | katman ici sigma_b=0.1093 (sd 4) r_ic=7.529 [0.124; 10.521] F_ic=131.723 p=0.0005 | beklenen (etki yokken) 0.636  <-- BIRINCIL
+      katman 10: K=4 N=9 sigma_w=0.0178 sigma_b=0.0539 r=3.039 kosul ort. 0.178..0.310 F=18.484 p=0.0056 Holm p=0.0056
+      katman 25: K=1 N=3 sigma_w=0.0030 sigma_b=nan r=nan kosul ort. 0.206..0.206 (betimsel)
+      katman 40: K=2 N=6 sigma_w=0.0135 sigma_b=0.1976 r=14.691 kosul ort. 0.180..0.460 (betimsel)
+      kosul ortalamalari: 1/10 0.248 (n=2); 1/25 0.206 (n=3); 1/40 0.180 (n=3); 3/10 0.310 (n=2); 4/10 0.178 (n=2); 5/10 0.251 (n=3); 5/40 0.460 (n=3)
+-- duyarlilik: sicaklik ortancasi 25 C'den 2 C'den cok sapan test 6 (beklenen 6): deney 1 hucre F set 8 (28.2 C, x=0.209); deney 2,2 hucre C set 8 (21.9 C, x=0.070); deney 2,2 hucre C set 10 (21.0 C, x=0.075); deney 4 hucre A set 8 (22.9 C, x=0.111); deney 4 hucre B set 8 (19.2 C, x=0.266); deney 5 hucre A set 0 (22.6 C, x=0.000)
+   atlanan nokta 12; set 0'i atlandigi icin dusen hucre 1: [('5', 'A')]
+  L=0.20, sapan testler atlanarak: K=6 N=15 sigma_w=0.0168 | katmansiz sigma_b=0.0991 r=5.916 | katman ici sigma_b=0.1173 (sd 3) r_ic=6.999 [0.000; 9.535] F_ic=142.953 p=0.0066 | beklenen (etki yokken) 0.645
+      katman 10: K=3 N=6 sigma_w=0.0205 sigma_b=0.0334 r=1.629 kosul ort. 0.248..0.310 (betimsel)
+      katman 25: K=1 N=3 sigma_w=0.0165 sigma_b=nan r=nan kosul ort. 0.213..0.213 (betimsel)
+      katman 40: K=2 N=6 sigma_w=0.0135 sigma_b=0.1976 r=14.691 kosul ort. 0.180..0.460 (betimsel)
+   L=0.20'ye giren hucre 18 -> 15; z(0.20) degeri degisen hucre 1
+
+=== OKUMA (kural.md) ===
+Ana veri seti (surum D, L=0.30): katmanli permutasyon p=0.0001 -> katman icinde de suruyor; r_ic=2.76 [1.95; 3.16], katmansiz r=3.43 (surum H katmansiz 3.59)
+Ikinci veri seti (L=0.20): katmanli permutasyon p=0.0005 -> katman icinde de suruyor; r_ic=7.53 [0.12; 10.52], katmansiz r=6.81
+Ikinci veri setinde yon hesaptan once biliniyordu (kural.md, 'Hesaptan once bilinenler'); o karar dogrulayici degildir.

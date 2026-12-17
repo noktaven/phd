@@ -1,0 +1,35 @@
+ADIM 37 (SONRADAN): kosul etiketi kullanmayan gecmis degiskenli taban; egitim noktasi 3018 | kosul 64 | WLTC yok
+TEK, TEK+lngun ve ANA_B2 satirlari 04-Direnc-modeli\cikti\egitim_ek_cv.csv ile ayni (fark < 0.005)
+
+== LOCO (disarida kalan noktalar; RMSE, R'nin %'si) ==
+    model       terimler  npar  <=%10  %10-20  %20-30  >%30  puan  cevrim_x>20
+      TEK          (yok)     3   3.61    5.07    8.21 14.17  7.76        10.24
+TEK+lngun          lngun     4   3.65    4.86    7.90 13.77  7.55         9.92
+   ANA_B2 u+chg_+h100+d0     7   3.43    4.32    6.04  9.93  5.93         7.22
+       G2            L+E     5   3.69    4.79    7.93 13.49  7.47         9.71
+       G5   L+E+L2+E2+LE     8   3.67    5.10    8.52 14.75  8.01        10.31
+
+== LOTO (disarida kalan noktalar; RMSE, R'nin %'si) ==
+    model       terimler  npar  <=%10  %10-20  %20-30  >%30  puan  cevrim_x>20
+      TEK          (yok)     3   3.66    5.20    8.60 14.61  8.02        10.65
+TEK+lngun          lngun     4   3.70    4.91    8.11 13.96  7.67        10.14
+   ANA_B2 u+chg_+h100+d0     7   3.46    4.37    6.29  9.93  6.01         7.39
+       G2            L+E     5   3.75    4.81    8.08 14.10  7.68        10.20
+       G5   L+E+L2+E2+LE     8   3.73    5.28    8.63 15.76  8.35        11.13
+
+== LOChO (disarida kalan noktalar; RMSE, R'nin %'si) ==
+    model       terimler  npar  <=%10  %10-20  %20-30  >%30  puan  cevrim_x>20
+      TEK          (yok)     3   2.82    3.96    9.18 16.95  8.23        12.16
+TEK+lngun          lngun     4   2.75    3.72    8.50 15.40  7.59        11.13
+   ANA_B2 u+chg_+h100+d0     7   2.84    3.35    6.41 11.98  6.14         8.55
+       G2            L+E     5   2.76    3.70    8.08 14.40  7.24        10.48
+       G5   L+E+L2+E2+LE     8   2.77    4.19    9.59 17.59  8.53        12.65
+
+== tam uydurma katsayilari (betimsel) ==
+ model    f_0     f_1    f_2    g_L     g_E   g_L2    g_E2   g_LE
+   G2 2.1907 -2.8610 0.0390 0.1227 -0.0529    NaN     NaN    NaN
+   G5 2.2268 -2.8576 0.0389 0.0817 -0.0562 -0.044 -0.0047 0.0393
+
+== OKUMA (kural.md) ==
+LOCO: TEK 7.762, ANA_B2 5.929, fark 1.833; G2 7.473, G5 8.007; en iyi etiketsiz G2; kapanan pay k = 0.158 -> gecmis degiskenleri kosul terimlerinin yerini tutmuyor
+tek terimli bicimler (onceden bilinen): TEK+lngun 7.546, k = 0.118

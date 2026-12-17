@@ -1,0 +1,49 @@
+darbe 6625; darbeden onceki son ornek t0'a 0,05 s'den yakin (gecis kaydi): 5400; degil: 1225
+gecis kaydi olan darbelerde t0 - t[a-1]: en kucuk 0.0020, ortanca 0.0020, en buyuk 0.0020 s
+gecis kaydi olmayan darbelerde t0 - t[a-1]: en kucuk 0.1280, ortanca 0.2420, en buyuk 0.3060 s
+gecis kaydi olan darbelerde t0 - t[a-2]: en kucuk 0.1220, ortanca 0.2020, en buyuk 0.2940 s
+gecis kaydi olan darbelerde (V[a-1]-V[a-2])/(V[a]-V[a-2]): yuzdelik 0/5/50/95/100 = [0.974, 0.985, 0.994, 0.999, 1.017]
+gecis kaydi olmayan darbelerde ayni oran: yuzdelik 0/5/50/95/100 = [-0.0042, -0.0018, 0.0, 0.0018, 0.005]
+|V[a-2]-V[a-3]| (dinlenmenin duzlugu, V): yuzdelik 50/95/100 = [4e-05, 0.00016, 0.00032]
+sondan ikinci ornegi akimsiz olmayan darbe: 0
+test basina gecis kaydi olan darbe sayisi (deger: test sayisi): {0: 49, 25: 216}
+  deney 1 hucre A: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 1 hucre B: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 1 hucre D: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 1 hucre E: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 1 hucre F: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 1 hucre J: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 1 hucre K: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 1 hucre L: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 1 hucre M: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 2,2 hucre A: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 2,2 hucre B: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 2,2 hucre C: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 2,2 hucre D: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 2,2 hucre E: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 2,2 hucre F: RPT0:25 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 3 hucre A: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre B: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre C: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre D: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre E: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre F: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre G: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25
+  deney 3 hucre H: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 3 hucre I: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25
+  deney 4 hucre A: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre B: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre C: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre D: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre E: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre F: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre G: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 4 hucre H: RPT0:0 RPT2:25 RPT4:25 RPT6:25 RPT8:25
+  deney 5 hucre A: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre B: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre C: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre D: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre E: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre F: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre G: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25
+  deney 5 hucre H: RPT0:0 RPT2:0 RPT4:25 RPT6:25 RPT8:25 RPT10:25 RPT12:25 RPT14:25

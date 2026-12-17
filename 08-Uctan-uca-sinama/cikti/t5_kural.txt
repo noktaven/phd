@@ -1,0 +1,13 @@
+T5 kuralı — yazılma zamanı: 2026-11-18 00:19:43 (uydurmadan ve WLTC'ye bakmadan önce)
+1. Biçim (Schmalstieg 2014 tipi, kapasiteden bağımsız doğrudan zaman–yük modeli):
+   R/R0 = 1 + α·t^0,75 + β·Q
+   t = ilk CU'dan beri gün; Q = ilk CU'dan beri EFC (kayıttaki efc sütunu farkı).
+   α = exp(a0 + aT·u + aS·(SOC_ort/100 − 0,5))          (takvim/zaman bileşeni; u = 1000·(1/298,15 − 1/T))
+   β = exp(b0 + bT·u + bC·I_ch + bH·1[SOC_max=100] + bD·1[SOC_min=0])   (yük bileşeni; I_ch C cinsinden, takvimde 0)
+   SOC_ort: takvimde bekleme SOC'u, çevrimde ve WLTC'de kit_kosul.csv'deki soc_ort. Toplam 8 parametre.
+2. Uydurma: yalnız eğitim hücreleri (koşul 1–64; assert), her hücrenin ilk CU'su hariç bütün CU noktaları, R_1s %50 SOC, R0 = ilk CU.
+   Artık: z_ölçülen − ln(1 + α t^0,75 + β Q) (G2 ile aynı z uzayı). Ağırlık yok. scipy least_squares, 4 başlangıç, en küçük maliyet.
+3. Dondurma: parametreler, zaman ve betik SHA256'sı cikti\dondurulmus_T5.json'a yazılır; ondan sonra parametre değişmez.
+4. WLTC'de tek değerlendirme: (a) R/R0 = 1,25 ve 1,5 kesişme zamanı (gün, EFC), T1 kuralıyla (R̂ ölçülen CU zamanlarında, zamanda doğrusal ara değer);
+   (b) bütün CU noktalarında RMSE (R'nin %'si) ve eşit-x değil eşit-zaman karşılaştırması gereği yok; (c) sıra sınıflaması yapılmaz (model kapasite kestirmez).
+   Karşılaştırma T1'in ANA_B2 / TEK_EGRI_fED / İKİZ satırlarıyla aynı hücrelerde. Sonuç ne çıkarsa yazılır; biçim sonradan değiştirilmez.

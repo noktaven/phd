@@ -1,0 +1,208 @@
+ON DENETIM: Kirkaldy ve ark. 2024 (Zenodo 10637534 v1); betik surumu 2
+Yalniz sayim, sinif ve bicim sonucu; olcum degeri yazilmaz. Bolum sirasi: 1, 2, 3, 4, 6, 5.
+
+== 1. ENVANTER ==
+-- 1.1 Beklenen dosyalar (record.json) --
+  experiment_metadata.xlsx: VAR, boyut tutuyor
+  Battery_Degradation_Data_example_notebook.ipynb: VAR, boyut tutuyor
+  Expt 3 - Cathode Degradation and Li-Plating.zip: VAR, boyut tutuyor
+  Expt 4 - Drive Cycle Aging (Control).zip: VAR, boyut tutuyor
+  Expt 5 - Standard Cycle Aging (Control).zip: VAR, boyut tutuyor
+  Expt 1 - Si-based Degradation.zip: VAR, boyut tutuyor
+  Expt 2,2 - C-based Degradation 2.zip: VAR, boyut tutuyor
+
+-- 1.2 Zip basina klasor turleri ve dosya sayilari --
+  Expt 1 - Si-based Degradation.zip: Processed Timeseries Data=535, Raw Data=1122, Summary Data=27
+      C/10 desarj: 118
+      C/10 sarj: 118
+      C/2 desarj: 63
+      GITT-25: 63
+      GITT-5: 63
+      PUL 0,5C: 55
+      PUL 1C: 55
+      ham: Degradation Cycling: 128
+      ham: Performance Checks: 994
+      ozet: Ageing Sets Summary: 18
+      ozet: Performance Summary: 9
+  Expt 2,2 - C-based Degradation 2.zip: Processed Timeseries Data=276, Raw Data=787, Summary Data=18
+      C/10 desarj: 78
+      C/2 desarj: 42
+      GITT-25: 42
+      GITT-5: 42
+      PUL 0,5C: 36
+      PUL 1C: 36
+      ham: Degradation Cycling: 115
+      ham: Performance Checks: 672
+      ozet: Ageing Sets Summary: 12
+      ozet: Performance Summary: 6
+  Expt 3 - Cathode Degradation and Li-Plating.zip: Processed Timeseries Data=377, Raw Data=1038, Summary Data=27
+      C/10 desarj: 107
+      C/2 desarj: 56
+      GITT-25: 56
+      GITT-5: 56
+      PUL 0,5C: 51
+      PUL 1C: 51
+      ham: Degradation Cycling: 132
+      ham: Performance Checks: 906
+      ozet: Ageing Sets Summary: 18
+      ozet: Performance Summary: 9
+  Expt 4 - Drive Cycle Aging (Control).zip: Processed Timeseries Data=280, Raw Data=795, Settings=3, Summary Data=24
+      C/10 desarj: 80
+      C/2 desarj: 40
+      GITT-25: 40
+      GITT-5: 40
+      PUL 0,5C: 40
+      PUL 1C: 40
+      ham: Degradation Cycling: 131
+      ham: Performance Checks: 664
+      ozet: Ageing Sets Summary: 16
+      ozet: Performance Summary: 8
+  Expt 5 - Standard Cycle Aging (Control).zip: Processed Timeseries Data=576, Raw Data=1153, Summary Data=24
+      C/10 desarj: 128
+      C/10 sarj: 128
+      C/2 desarj: 64
+      GITT-25: 64
+      GITT-5: 64
+      PUL 0,5C: 64
+      PUL 1C: 64
+      ham: Degradation Cycling: 169
+      ham: Performance Checks: 984
+      ozet: Ageing Sets Summary: 16
+      ozet: Performance Summary: 8
+
+-- 1.3 Kosul basina hucre sayisi (belge / meta veri / ozet dosyasi bulunan / zaman serisi bulunan) --
+  deney   1, 10 degC: belge 3 / meta 3 (ABJ) / ozet 3 (ABJ) / zaman serisi 3  TUTUYOR
+  deney   1, 25 degC: belge 3 / meta 3 (DEF) / ozet 3 (DEF) / zaman serisi 3  TUTUYOR
+  deney   1, 40 degC: belge 3 / meta 3 (KLM) / ozet 3 (KLM) / zaman serisi 3  TUTUYOR
+  deney 2,2, 10 degC: belge 2 / meta 2 (AB) / ozet 2 (AB) / zaman serisi 2  TUTUYOR
+  deney 2,2, 25 degC: belge 2 / meta 2 (CD) / ozet 2 (CD) / zaman serisi 2  TUTUYOR
+  deney 2,2, 40 degC: belge 2 / meta 2 (EF) / ozet 2 (EF) / zaman serisi 2  TUTUYOR
+  deney   3, 10 degC: belge 3 / meta 3 (ABC) / ozet 3 (ABC) / zaman serisi 3  TUTUYOR
+  deney   3, 25 degC: belge 3 / meta 3 (DEF) / ozet 3 (DEF) / zaman serisi 3  TUTUYOR
+  deney   3, 40 degC: belge 3 / meta 3 (GHI) / ozet 3 (GHI) / zaman serisi 3  TUTUYOR
+  deney   4, 10 degC: belge 3 / meta 3 (ABC) / ozet 3 (ABC) / zaman serisi 3  TUTUYOR
+  deney   4, 25 degC: belge 2 / meta 2 (DE) / ozet 2 (DE) / zaman serisi 2  TUTUYOR
+  deney   4, 40 degC: belge 3 / meta 3 (FGH) / ozet 3 (FGH) / zaman serisi 3  TUTUYOR
+  deney   5, 10 degC: belge 3 / meta 3 (ABC) / ozet 3 (ABC) / zaman serisi 3  TUTUYOR
+  deney   5, 25 degC: belge 2 / meta 2 (DE) / ozet 2 (DE) / zaman serisi 2  TUTUYOR
+  deney   5, 40 degC: belge 3 / meta 3 (FGH) / ozet 3 (FGH) / zaman serisi 3  TUTUYOR
+
+-- 1.4 Ham veri adlarindan: parca ('part') dosyalari, duzenek ve kanal uyumu --
+  deney 1: parca dosyasi 19; meta veriyle kanali uymayan ham dosya 0; duzenegi uymayan 0
+  deney 2,2: parca dosyasi 43; meta veriyle kanali uymayan ham dosya 0; duzenegi uymayan 0
+  deney 3: parca dosyasi 36; meta veriyle kanali uymayan ham dosya 0; duzenegi uymayan 0
+  deney 4: parca dosyasi 59; meta veriyle kanali uymayan ham dosya 3; duzenegi uymayan 0
+  deney 5: parca dosyasi 49; meta veriyle kanali uymayan ham dosya 5; duzenegi uymayan 0
+
+== 2. KONTROL TESTLERI ==
+  deney 1: uzun (25 darbeli GITT) hucre basina en az 6, ortanca 7,0, en cok 8; kisa (PUL) en az 5, ortanca 7,0, en cok 7
+  deney 2,2: uzun (25 darbeli GITT) hucre basina en az 7, ortanca 7,0, en cok 7; kisa (PUL) en az 6, ortanca 6,0, en cok 6
+  deney 3: uzun (25 darbeli GITT) hucre basina en az 6, ortanca 6,0, en cok 7; kisa (PUL) en az 5, ortanca 6,0, en cok 6
+  deney 4: uzun (25 darbeli GITT) hucre basina en az 5, ortanca 5,0, en cok 5; kisa (PUL) en az 5, ortanca 5,0, en cok 5
+  deney 5: uzun (25 darbeli GITT) hucre basina en az 8, ortanca 8,0, en cok 8; kisa (PUL) en az 8, ortanca 8,0, en cok 8
+  butun hucreler (40): uzun en az 5, ortanca 7,0, en cok 8; kisa en az 5, ortanca 6,0, en cok 8
+  kontrol testi dosyasi hic olmayan hucre: 0
+  cift RPT'de eksik uzun test dosyasi (C/2, GITT-25, GITT-5): 0; tek RPT'de eksik PUL dosyasi: 0
+  ozet satir sayisi C/10 dosya sayisini tutmayan hucre: 0; set numarasi 0..x sirali olmayan: 0; ham RPT klasoru sayisi ozeti tutmayan: 8; son set numarasi meta verideki 'Age sets' ile tutmayan: 0; set sutununda bos ya da sonlu olmayan satir: 0
+
+== 3. DARBELER ==
+-- 3.1 25 darbeli GITT: 265 test dosyasi (parcalar birlestirilmis), okunamayan 0
+  test basina darbe sayisi: en az 25, ortanca 25,0, en cok 25
+  25'ten az: 0, tam 25: 265, 25'ten cok: 0
+  baskin darbe grubu: eksi isaretli, 0,5C sinifi -> 265 test
+  baskin grup disinda kalan darbe benzeri parca: toplam 173 (127 testte)
+  tek ornekli darbe benzeri parca (darbe sayilmadi): toplam 87 (61 testte)
+  (isaret kurali: dosya adi 'discharge' oldugundan baskin isaret desarj akiminin isaretidir)
+  darbe sayisi (baskin grup, butun testler): 6625
+  suresi 10 s'den kisa (kesilmis) darbe: 17/6625 (0,3 %)
+  ortanca darbe suresi: 288,2 s
+  darbe baslangicindan sonraki ilk 2 s'de ornekleme araliginin ortancasi: 0,100 s
+  0,1 s (+-0,02 s) noktasinda ornegi olan darbe: butun darbelerde 6625/6625 (100,0 %); kesilmemis darbelerde 6608/6608 (100,0 %)
+  1,0 s (+-0,05 s) noktasinda ornegi olan darbe: butun darbelerde 6625/6625 (100,0 %); kesilmemis darbelerde 6608/6608 (100,0 %)
+  10,0 s (+-0,10 s) noktasinda ornegi olan darbe: butun darbelerde 6608/6625 (99,7 %); kesilmemis darbelerde 6608/6608 (100,0 %)
+  hemen oncesinde akimsiz ornek (|I| <= C/100) bulunan darbe: 6625/6625 (100,0 %)
+  son akimsiz ornek ile darbenin ilk ornegi arasindaki surenin ortancasi: 0,002 s
+
+-- 3.2 Yuk altinda darbe (PUL, kisa kontrol testi) --
+  PUL 0,5C: 246 dosya, okunamayan 0; ornekleme araliginin ortancasi 0,100 s
+  PUL 1C: 246 dosya, okunamayan 0; ornekleme araliginin ortancasi 0,100 s
+
+== 4. KAYIP DERINLIGI (hucrenin kendi 0. set C/10 kapasitesine gore; yalniz esik sinifi) ==
+  Tanim A: hucrenin butun setlerdeki en buyuk kaybi. Tanim B: hucrenin son kontrol testindeki (en buyuk set
+  numarasi) kaybi. Kosul degeri: hucre degerlerinin ortancasi (iki hucrede ikisinin ortalamasi).
+  kayip hesaplanan hucre: 40; giris (0. set) kapasitesi bulunmayan: 0; hesap hatasi: 0; atilan bos ya da sonlu olmayan ozet satiri: 0
+  esik %10:              tanim A (en buyuk) | tanim B (son test)
+    ulasan kosul                           13 / 15 | 13 / 15
+      deneye gore                          1: 3, 2,2: 1, 3: 3, 4: 3, 5: 3 | 1: 3, 2,2: 1, 3: 3, 4: 3, 5: 3
+      sicakliga gore                       10: 4, 25: 4, 40: 5 | 10: 4, 25: 4, 40: 5
+    ulasan hucre                           37 / 40 | 37 / 40
+    en az iki hucresi ulasan kosul         13 | 13
+    esikten sonra uzun test bulunan hucre  37 / 37 | 37 / 37
+  esik %20:              tanim A (en buyuk) | tanim B (son test)
+    ulasan kosul                           7 / 15 | 7 / 15
+      deneye gore                          1: 3, 2,2: 0, 3: 1, 4: 1, 5: 2 | 1: 3, 2,2: 0, 3: 1, 4: 1, 5: 2
+      sicakliga gore                       10: 4, 25: 1, 40: 2 | 10: 4, 25: 1, 40: 2
+    ulasan hucre                           18 / 40 | 18 / 40
+    en az iki hucresi ulasan kosul         7 | 7
+    esikten sonra uzun test bulunan hucre  18 / 18 | 18 / 18
+  esik %30:              tanim A (en buyuk) | tanim B (son test)
+    ulasan kosul                           3 / 15 | 3 / 15
+      deneye gore                          1: 2, 2,2: 0, 3: 0, 4: 1, 5: 0 | 1: 2, 2,2: 0, 3: 0, 4: 1, 5: 0
+      sicakliga gore                       10: 2, 25: 1, 40: 0 | 10: 2, 25: 1, 40: 0
+    ulasan hucre                           6 / 40 | 6 / 40
+    en az iki hucresi ulasan kosul         3 | 3
+    esikten sonra uzun test bulunan hucre  5 / 6 | 5 / 6
+  esik %40:              tanim A (en buyuk) | tanim B (son test)
+    ulasan kosul                           2 / 15 | 2 / 15
+      deneye gore                          1: 2, 2,2: 0, 3: 0, 4: 0, 5: 0 | 1: 2, 2,2: 0, 3: 0, 4: 0, 5: 0
+      sicakliga gore                       10: 1, 25: 1, 40: 0 | 10: 1, 25: 1, 40: 0
+    ulasan hucre                           4 / 40 | 4 / 40
+    en az iki hucresi ulasan kosul         2 | 2
+    esikten sonra uzun test bulunan hucre  4 / 4 | 4 / 4
+    (esikten sonra uzun test: tanim A'da esige ilk ulasilan RPT, tanim B'de sonuna kadar esikte kalinan ilk RPT;
+     o RPT dahil sonrasinda 25 darbeli GITT dosyasi var)
+  15 kosulun ulastigi en yuksek esik sinifi (ortanca hucre; % kayip), tanim A / tanim B:
+    deney   10 degC                25 degC                40 degC             
+        1   >=40 / >=40 (n=3)      >=40 / >=40 (n=3)      >=20 / >=20 (n=3)   
+      2,2   <10 / <10 (n=2)        <10 / <10 (n=2)        >=10 / >=10 (n=2)   
+        3   >=20 / >=20 (n=3)      >=10 / >=10 (n=3)      >=10 / >=10 (n=3)   
+        4   >=30 / >=30 (n=3)      >=10 / >=10 (n=2)      >=10 / >=10 (n=3)   
+        5   >=20 / >=20 (n=3)      >=10 / >=10 (n=2)      >=20 / >=20 (n=3)   
+  iki tanimin sinifinin ayristigi kosul: 0
+
+== 6. DENEY 4 SURUS PROFILI (ayar dosyasi) ==
+  (plan.md'de izinli: Settings/*.txt cihaza verilen profil tanimidir; .mps okunmaz)
+  -- Expt_4_DriveCycle.txt
+    veri satiri: 18005; baslik/aciklama satiri: 1
+    sutun adlari: time/s | current/A
+    profil suresi: 18005,0 s
+    zaman payi: eksi akimli 61,1 %, arti akimli 25,8 %, sifir 13,0 %
+    isaret kurali: BELIRSIZ (dosyada yazmiyor); desarj/sarj kesimleri isarete gore 'eksi' ve 'arti' diye verildi
+    eksi akimli kesimler: ortalama akim -0,3343 C, ortalama |I| 0,3343 C
+    arti akimli kesimler: ortalama akim 0,1097 C
+    butun profil: ortalama akim -0,1761 C, karekok ortalama 0,3526 C  (C = 4865 mAh)
+  -- WLTP_c3_LGM50_(av 1,62A dis, 0,53A cha),tab-delim.txt
+    veri satiri: 3601; baslik/aciklama satiri: 1
+    sutun adlari: time/s | current/A
+    profil suresi: 3601,0 s
+    zaman payi: eksi akimli 61,1 %, arti akimli 25,8 %, sifir 13,0 %
+    isaret kurali: BELIRSIZ (dosyada yazmiyor); desarj/sarj kesimleri isarete gore 'eksi' ve 'arti' diye verildi
+    eksi akimli kesimler: ortalama akim -0,3343 C, ortalama |I| 0,3343 C
+    arti akimli kesimler: ortalama akim 0,1097 C
+    butun profil: ortalama akim -0,1761 C, karekok ortalama 0,3526 C  (C = 4865 mAh)
+
+== 5. BICIM DENETIMLERI ==
+  B1 GECTI: record.json'daki butun dosyalar var ve boyutlari tutuyor
+  B2 GECTI: Meta veride duzenek, kanal, sicaklik ve set sayisi alanlari her hucre icin var
+  B3 GECTI: Her zip'te Summary Data, Processed Timeseries Data ve Raw Data var
+  B4 GECTI: Zaman serisi dosya adlarinin hepsi bilinen kaliba uyuyor
+  B5 GECTI: Kosul basina hucre sayisi belge, meta veri ve dosyalarda ayni
+  B6 KALDI: Ham dosya adlarindaki duzenek ve kanal meta veriyle uyumlu (Channel ya da special_channel) -- 8 ham dosya adinda uyumsuzluk
+  B7 GECTI: Ozet dosyalari okunuyor ve set ile C/10 kapasite sutunlari var
+  B8 GECTI: Ozet satir sayisi her hucrede C/10 dosya sayisini tutuyor; set numaralari 0..x
+  B8b KALDI: Ham RPT klasoru sayisi her hucrede ozet satir sayisini tutuyor -- 8 hucrede tutmuyor
+  B9 GECTI: Son set numarasi meta verideki 'Age sets' ile tutuyor
+  B10 GECTI: Her cift RPT'de uzun test dosyalari, her tek RPT'de PUL dosyalari tam
+  B11 KALDI: 25 darbeli GITT dosyalari okunuyor, zaman sutunu artan -- 0 okunamayan, 2 zaman sirasi bozuk dosya
+  B12 GECTI: Her 25 darbeli GITT testinde 25 darbe bulundu
+  B13 GECTI: PUL dosyalari okunuyor, zaman sutunu artan

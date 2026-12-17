@@ -1,0 +1,47 @@
+# Kaynak: 32-Kirkaldy-cozumleme/cikti/sapma1/sonuc (sonuc.json, nokta_tablosu.csv, test_tablosu.csv)
+# etiket: calistirmadan sonra duzeltildi (sapma 1: dinlenme ornegi kurali; ek kosullu)
+A L=0.05: kosul ortalamasi R/R0 en kucuk 1.011 (deney 4, 10 C) en buyuk 1.077 (deney 3, 25 C); K=15
+A L=0.10: kosul ortalamasi R/R0 en kucuk 1.066 (deney 2,2, 40 C) en buyuk 1.159 (deney 4, 10 C); K=13
+A L=0.15: kosul ortalamasi R/R0 en kucuk 1.115 (deney 4, 10 C) en buyuk 1.274 (deney 5, 40 C); K=10
+A L=0.20: kosul ortalamasi R/R0 en kucuk 1.195 (deney 4, 10 C) en buyuk 1.584 (deney 5, 40 C); K=7
+A L=0.05: sigma_b R yuzdesi 1.91; sigma_w R yuzdesi 0.60; nbar 2.571; 1/karekok(nbar) 0.624
+A L=0.10: sigma_b R yuzdesi 2.48; sigma_w R yuzdesi 3.62; nbar 2.690; 1/karekok(nbar) 0.610
+A L=0.15: sigma_b R yuzdesi 4.49; sigma_w R yuzdesi 3.00; nbar 2.500; 1/karekok(nbar) 0.632
+A L=0.20: sigma_b R yuzdesi 10.40; sigma_w R yuzdesi 1.46; nbar 2.471; 1/karekok(nbar) 0.636
+A L=0.25: sigma_b R yuzdesi 5.10; sigma_w R yuzdesi 1.94; nbar 2.000; 1/karekok(nbar) 0.707
+A L=0.30: sigma_b R yuzdesi 1.87; sigma_w R yuzdesi 3.28; nbar 2.000; 1/karekok(nbar) 0.707
+A L=0.10: sicakliga gore sigma_w: 10 C 0.0584; 25 C 0.0145; 40 C 0.0077
+A L=0.20: sicakliga gore sigma_w: 10 C 0.0178; 25 C 0.0030; 40 C 0.0135
+D esik 1.25: anahtarlar ['F', 'K', 'K_tam', 'hucre', 'kosul', 'oran', 'ort_enb', 'ort_enk', 'p', 'p_tam', 'sansurlu', 'sansurlu_enb_x_enb', 'sansurlu_enb_x_ortanca', 'sd_es_hucre', 'sd_kosul', 'sira', 'tek_egri_esigi', 'ulasan']
+D esik 1.5: anahtarlar ['F', 'K', 'K_tam', 'hucre', 'kosul', 'oran', 'ort_enb', 'ort_enk', 'p', 'p_tam', 'sansurlu', 'sansurlu_enb_x_enb', 'sansurlu_enb_x_ortanca', 'sd_es_hucre', 'sd_kosul', 'sira', 'tek_egri_esigi', 'ulasan']
+test tablosu: satir 265; gecerli 265; R50 (1 s) tanimli 264
+kosul; hucre sayisi; hucre basina uzun test (en az-en cok); hucrelerin en buyuk kaybinin ortancasi (%)
+  deney 1, 10 C; 3; 6-8; 41.4
+  deney 1, 25 C; 3; 7-8; 44.1
+  deney 1, 40 C; 3; 6-6; 22.4
+  deney 2,2, 10 C; 2; 7-7; 9.7
+  deney 2,2, 25 C; 2; 7-7; 8.6
+  deney 2,2, 40 C; 2; 7-7; 10.7
+  deney 3, 10 C; 3; 6-6; 24.2
+  deney 3, 25 C; 3; 6-6; 16.5
+  deney 3, 40 C; 3; 6-7; 14.5
+  deney 4, 10 C; 3; 5-5; 26.6
+  deney 4, 25 C; 2; 5-5; 12.4
+  deney 4, 40 C; 3; 5-5; 16.0
+  deney 5, 10 C; 3; 8-8; 22.4
+  deney 5, 25 C; 2; 8-8; 18.0
+  deney 5, 40 C; 3; 8-8; 21.3
+kosul 15; hucre 40
+set 0'da R50 (1 s), mOhm: en kucuk 27.5 ortanca 28.2 en buyuk 31.8; n=40
+bir sonraki uzun testte z'si 0.05'ten cok dusen noktalar (deney, hucre, sicaklik; set; x; z; sonraki z):
+  deney 3, hucre F, 25 C; set 4; x 0.069; z 0.153; sonraki z 0.055
+  deney 4, hucre C, 10 C; set 4; x 0.085; z 0.338; sonraki z 0.104
+B x<=0.10: RMSE 4.44; es hucre tabani 4.61; oran 0.96; Q' 1.2041 [0.2540; 5.7072]
+B 0.10<x<=0.20: RMSE 7.13; es hucre tabani 3.57; oran 2.00; Q' 2.5187 [0.4483; 14.1497]
+B x>0.20: RMSE 11.77; es hucre tabani 2.95; oran 4.00; Q' 5.6517 [2.1065; 15.1629]
+D esik 1.25: giren kosul 10; giren hucre 23 (deney 1 10 C: 2, deney 1 25 C: 2, deney 1 40 C: 2, deney 3 10 C: 3, deney 3 40 C: 2, deney 4 10 C: 2, deney 4 40 C: 2, deney 5 10 C: 3, deney 5 25 C: 2, deney 5 40 C: 3); ulasan 24
+D esik 1.5: giren kosul 4; giren hucre 10 (deney 1 10 C: 2, deney 1 25 C: 2, deney 3 10 C: 3, deney 5 40 C: 3); ulasan 11
+D esik 1.25, deney 4, 10 C hucreleri (x_esik): A None; B 0.2381; C 0.0753
+S1 x>0.20: Q' 5.6153 [2.1560; 14.6249]
+S2 x>0.20: Q' 5.7819 [3.0960; 10.7980]
+S3 x>0.20: Q' 4.6893 [2.1678; 10.1437]

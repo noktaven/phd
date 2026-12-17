@@ -1,0 +1,3 @@
+# Keep every file byte for byte as archived: no line-ending conversion.
+# The SHA-256 checksum lists of the frozen files depend on the exact bytes.
+* -text

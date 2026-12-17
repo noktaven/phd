@@ -1,0 +1,52 @@
+=== yuk sayaci (GITT dosyasinin 'Charge (mA.h)' sutunu), 265 test x ilk 12 darbe ===
+darbe 3180; test 265
+butun darbeler (1-12):
+   ilk yuk ornegindeki sayac artisi / darbe akimi (s) [= sayaca gore akimin aktigi sure]: n=3180 ortanca=0.00200 [%2.5 0.00200; %97.5 0.00200] enk=0.00200 enb=0.00200
+   ardisik iki yuk ornegi arasi sayac artisi / akim (s): n=3180 ortanca=0.10000 [%2.5 0.09999; %97.5 0.10001] enk=0.09998 enb=0.10002
+   son dinlenme ornegi -> ilk yuk ornegi, Time sutununa gore (s): n=3180 ortanca=0.2080 [%2.5 0.1300; %97.5 0.2671] enk=0.1220 enb=0.3040
+      ara kayitsiz: n=588; sayaca gore sure n=588 ortanca=0.00200 [%2.5 0.00200; %97.5 0.00200] enk=0.00200 enb=0.00200; ara kayitta sayac artisi (mAh) -
+      ara kayitli: n=2592; sayaca gore sure n=2592 ortanca=0.00200 [%2.5 0.00200; %97.5 0.00200] enk=0.00200 enb=0.00200; ara kayitta sayac artisi (mAh) n=2592 ortanca=0.000000 [%2.5 0.000000; %97.5 0.000000] enk=0.000000 enb=0.000000
+   Time sutunundan yamuk kuraliyla beklenen artis / gercek sayac artisi: n=3180 ortanca=52.0 [%2.5 32.5; %97.5 66.8] enk=30.5 enb=76.0
+   kayitli darbe suresi (ilk -> son yuk ornegi) - 200 mAh / ortalama akim (s): n=3180 ortanca=0.0010 [%2.5 -0.0013; %97.5 0.0034] enk=-99.0519 enb=0.0159
+   sayacla darbe yuku, son yuk ornegine kadar (mAh): n=3180 ortanca=200.0021 [%2.5 200.0014; %97.5 200.0027] enk=131.1923 enb=200.0028; darbeden sonraki dinlenmeye kadar: n=3180 ortanca=200.0429 [%2.5 200.0016; %97.5 200.0584] enk=131.2228 enb=200.0680
+yalniz 12. darbe:
+   ilk yuk ornegindeki sayac artisi / darbe akimi (s) [= sayaca gore akimin aktigi sure]: n=265 ortanca=0.00200 [%2.5 0.00200; %97.5 0.00200] enk=0.00200 enb=0.00200
+   ardisik iki yuk ornegi arasi sayac artisi / akim (s): n=265 ortanca=0.10000 [%2.5 0.10000; %97.5 0.10001] enk=0.09999 enb=0.10001
+   son dinlenme ornegi -> ilk yuk ornegi, Time sutununa gore (s): n=265 ortanca=0.2060 [%2.5 0.1300; %97.5 0.2636] enk=0.1240 enb=0.2940
+      ara kayitsiz: n=49; sayaca gore sure n=49 ortanca=0.00200 [%2.5 0.00200; %97.5 0.00200] enk=0.00200 enb=0.00200; ara kayitta sayac artisi (mAh) -
+      ara kayitli: n=216; sayaca gore sure n=216 ortanca=0.00200 [%2.5 0.00200; %97.5 0.00200] enk=0.00200 enb=0.00200; ara kayitta sayac artisi (mAh) n=216 ortanca=0.000000 [%2.5 0.000000; %97.5 0.000000] enk=0.000000 enb=0.000000
+   Time sutunundan yamuk kuraliyla beklenen artis / gercek sayac artisi: n=265 ortanca=51.5 [%2.5 32.5; %97.5 65.9] enk=31.0 enb=73.5
+   kayitli darbe suresi (ilk -> son yuk ornegi) - 200 mAh / ortalama akim (s): n=265 ortanca=0.0011 [%2.5 -0.0014; %97.5 0.0032] enk=-99.0519 enb=0.0037
+   sayacla darbe yuku, son yuk ornegine kadar (mAh): n=265 ortanca=200.0022 [%2.5 200.0014; %97.5 200.0027] enk=131.1923 enb=200.0027; darbeden sonraki dinlenmeye kadar: n=265 ortanca=200.0426 [%2.5 200.0015; %97.5 200.0585] enk=131.2228 enb=200.0629
+
+=== ara kayit (t0 - 2 ms) ile ilk yuk ornegi arasindaki gerilim degisimi, ara kayitli 215 test (bozuk haric) ===
+ara kayit -> t0 dusus (mV): n=215 ortanca=0.276 [%2.5 0.000; %97.5 1.063] enk=-0.079 enb=1.930; egim (mV/ms): n=215 ortanca=0.138 [%2.5 0.000; %97.5 0.532] enk=-0.039 enb=0.965
+t0 -> t0 + 0,1 s dusus (mV): n=215 ortanca=2.09 [%2.5 1.14; %97.5 14.00] enk=1.02 enb=17.25; ortalama egim (mV/ms): n=215 ortanca=0.0209 [%2.5 0.0114; %97.5 0.1400] enk=0.0102 enb=0.1725
+egim orani (once / sonraki 0,1 s ortalamasi): n=215 ortanca=5.30 [%2.5 0.00; %97.5 11.35] enk=-2.94 enb=13.24
+iki dususun korelasyonu (2 ms'lik dusus ile sonraki 0,1 s'lik dusus): 0.839; 2 ms'lik dusus ile toplam dusus (V_din - V_ilk) korelasyonu: 0.696
+egim sabit kalsaydi 98 ms'de birikecek dususun toplam dususe orani: n=215 ortanca=0.189 [%2.5 0.000; %97.5 0.635] enk=-0.058 enb=0.912; orani > 0,5 olan test 15
+ln(R_ilk / sakli) ile ara kayit -> t0 egimi korelasyonu: -0.232
+(sakli - R_ilk) * I, mV: n=215 ortanca=0.131 [%2.5 -0.471; %97.5 1.047] enk=-0.878 enb=2.176; bunun egime bolumu (ms; sakli degerin ilk ornege gore zaman kaymasi karsiligi): n=126 ortanca=0.59 [%2.5 -2.57; %97.5 3.27] enk=-3.88 enb=4.64 (egimi > 0,1 mV/ms olan testler)
+deney 5 / 40 C, ara kayitli testler: set hucre | son dinlenme->t0 (s) | 2 ms'lik dusus (mV) | egim (mV/ms) | sonraki 0,1 s'de dusus (mV) | toplam dusus (mV) | R_ilk | R(t0+0,1 s) | R(t0+1 s) | sakli (mOhm)
+    4 F | 0.248 | 0.12 | 0.059 | 2.32 | 72.90 | 29.18 | 30.11 | 31.51 | 29.29
+    4 G | 0.254 | 0.20 | 0.098 | 2.48 | 71.12 | 28.48 | 29.48 | 30.84 | 28.64
+    4 H | 0.270 | 0.28 | 0.138 | 2.24 | 72.07 | 28.84 | 29.74 | 31.07 | 28.98
+    6 F | 0.194 | 0.55 | 0.276 | 3.94 | 74.90 | 29.99 | 31.55 | 33.07 | 29.84
+    6 G | 0.198 | 0.71 | 0.354 | 4.65 | 73.91 | 29.61 | 31.47 | 32.99 | 29.82
+    6 H | 0.160 | 0.59 | 0.295 | 4.49 | 73.33 | 29.36 | 31.15 | 32.65 | 29.37
+    8 F | 0.250 | 0.59 | 0.295 | 6.18 | 77.66 | 31.09 | 33.57 | 35.20 | 31.19
+    8 G | 0.240 | 0.55 | 0.276 | 6.69 | 77.66 | 31.11 | 33.78 | 35.48 | 31.31
+    8 H | 0.246 | 0.28 | 0.138 | 6.06 | 77.11 | 30.87 | 33.28 | 34.94 | 30.99
+   10 F | 0.194 | 0.79 | 0.394 | 9.69 | 79.87 | 31.96 | 35.82 | 38.08 | 32.26
+   10 G | 0.198 | 0.91 | 0.453 | 10.95 | 78.93 | 31.60 | 36.01 | 38.34 | 32.02
+   10 H | 0.198 | 0.79 | 0.394 | 9.69 | 78.96 | 31.61 | 35.48 | 37.68 | 31.86
+   12 F | 0.128 | 1.50 | 0.748 | 15.64 | 80.42 | 32.20 | 38.45 | 42.01 | 32.68
+   12 G | 0.130 | 1.42 | 0.709 | 16.23 | 80.19 | 32.12 | 38.62 | 42.39 | 32.20
+   12 H | 0.130 | 1.06 | 0.532 | 14.49 | 80.10 | 32.07 | 37.86 | 41.23 | 31.76
+   14 F | 0.232 | 0.87 | 0.433 | 15.87 | 87.43 | 35.00 | 41.33 | 46.41 | 34.76
+   14 G | 0.224 | 0.91 | 0.453 | 17.25 | 86.92 | 34.80 | 41.71 | 47.45 | 35.21
+   14 H | 0.234 | 0.83 | 0.413 | 15.48 | 85.85 | 34.36 | 40.55 | 45.43 | 34.50
+
+=== zamana duyarlilik: 0,1 s ve 1 s noktalarinda komsu orneklerle fark (bozuk haric 264 test) ===
+[R(t0+0,2 s) - R(t0+0,1 s)] / R(t0+0,1 s): n=264 ortanca=0.0102 [%2.5 0.0071; %97.5 0.0214] enk=0.0058 enb=0.0533
+   deney 5 / 40 C: n=24 ortanca=0.0121 [%2.5 0.0088; %97.5 0.0496] enk=0.0085 enb=0.0533

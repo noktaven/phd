@@ -1,0 +1,5 @@
+uv run --no-project --python 3.12 --with pandas==2.2.3 --with numpy==2.1.3 --with scipy==1.14.1 python -E -P -X utf8 dondurma/sina.py dondurma veri <SINAMA_OLCUM_CSV> <CIKTI_KLASORU>
+# Calisma klasoru: proje koku (GOREV.md'nin bulundugu klasor; dondurma/ ve veri/ onun altinda). Kabuk: Bash.
+# <SINAMA_OLCUM_CSV>: kosul 65-76'nin 36 hucresini iceren olcum dosyasi (kit_cu_R_egitim.csv ile ayni sutunlar).
+# <CIKTI_KLASORU>: var olmayan ya da bos bir klasor; betik dolu klasore yazmaz.
+# Ilk satir komuttur; yalniz iki yer tutucu degistirilir. Betik bir kez calistirilir; cikis kodu 0 ve "SINAMA TAMAM" basarili calismadir.

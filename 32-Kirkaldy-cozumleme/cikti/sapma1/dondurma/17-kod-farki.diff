@@ -1,0 +1,280 @@
+--- betik/kirk_veri.py	2026-11-26 09:57:46.623665300 +0300
++++ betik/sapma1/kirk_veri.py	2026-11-26 10:49:05.202435400 +0300
+@@ -32,6 +32,11 @@
+ TAM_ORAN = 0.95                  # AP 3.5: d_j >= 0,95 d*_j
+ KESIM_YUK_ESIK = 20.0            # AP 3.5 (i), (ii): mAh
+ SOC_HEDEF = 0.5                  # AP 3.6
++DINLENME_ARA = 0.05              # s; SAPMA 1: dinlenme ornegi darbenin ilk orneginden en az bu kadar once olmali
++# SAPMA 1, ek kosul: desarj darbesinde t* ornegindeki gerilim darbenin ilk ornegindekinden kucuk degilse direnc
++# tanimsizdir. KIRK_EK_KOSULSUZ=1 ortam degiskeni ek kosulu kapatir (yalniz sapma dosyasinda onceden yazilan
++# "ek kosulsuz" karsilastirma calistirmasi icin; calistir.sh ikinci cagrida tanimlar).
++EK_KOSUL = os.environ.get("KIRK_EK_KOSULSUZ") != "1"
+ 
+ DENEYLER = ["1", "2,2", "3", "4", "5"]
+ SICAKLIKLAR = [10, 25, 40]
+@@ -211,6 +216,7 @@
+     R = {ad: np.full(DARBE_SAYISI, np.nan) for ad in TAU}
+     Rneden = {ad: [None] * DARBE_SAYISI for ad in TAU}
+     once_ok = np.zeros(DARBE_SAYISI, bool)
++    gecis = np.zeros(DARBE_SAYISI, int)             # SAPMA 1: atlanan gecis kaydi sayisi
+     nokta = {ad: np.zeros(DARBE_SAYISI, bool) for ad in TAU}
+     v_sonlu_1s = np.zeros(DARBE_SAYISI, bool)
+     tam = np.zeros(DARBE_SAYISI, bool)
+@@ -219,27 +225,37 @@
+     eksi_icinde = np.zeros(DARBE_SAYISI, bool)
+     for k, (a, b) in enumerate(darbeler):
+         t0 = t[a]
+-        once_ok[k] = bool(a > 0 and abs(i[a - 1]) <= AKIMSIZ_ESIK)
++        # SAPMA 1 (AP 3.4'un ilk maddesinin yerine): dinlenme ornegi, darbenin ilk orneginden once gelen ve zamani
++        # t0'dan en az DINLENME_ARA once olan son ornektir (sira jd). Arada kalan ornekler (gecis kayitlari) atlanir;
++        # dinlenme ornegi ve atlanan orneklerin hepsi akimsiz olmalidir. Boyle bir ornek yoksa direnc tanimsizdir.
++        jd = a - 1
++        while jd >= 0 and (t0 - t[jd]) < DINLENME_ARA:
++            jd -= 1
++        gecis[k] = (a - 1 - jd) if jd >= 0 else 0
++        once_ok[k] = bool(jd >= 0 and np.all(np.abs(i[jd:a]) <= AKIMSIZ_ESIK))
+         for ad, (tau, tol) in TAU.items():
+             fark = np.abs(t[a:b] - (t0 + tau))
+             j = a + int(np.argmin(fark))             # esitlikte onceki (dosya sirasinda ilk)
+             nokta[ad][k] = bool(fark[j - a] <= tol + 1e-9)
+             if ad == "1s":
+-                v_sonlu_1s[k] = bool(once_ok[k] and nokta[ad][k] and np.isfinite(v[a - 1]) and np.isfinite(v[j]))
++                v_sonlu_1s[k] = bool(once_ok[k] and nokta[ad][k] and np.isfinite(v[jd]) and np.isfinite(v[j]))
+             if not once_ok[k]:
+                 Rneden[ad][k] = "dinlenme_ornegi"
+                 continue
+             if not nokta[ad][k]:
+                 Rneden[ad][k] = "nokta_yok"
+                 continue
+-            if not (np.isfinite(v[a - 1]) and np.isfinite(v[j])):
++            if not (np.isfinite(v[jd]) and np.isfinite(v[j])):
+                 Rneden[ad][k] = "gerilim"
+                 continue
+-            if geri[j] - geri[a - 1] > 0:
++            if geri[j] - geri[jd] > 0:
+                 Rneden[ad][k] = "eksi_adim"
+                 continue
+-            dI = (i[j] - i[a - 1]) / 1000.0           # A
+-            r = (v[j] - v[a - 1]) / dI if dI != 0 else float("nan")
++            if EK_KOSUL and v[j] >= v[a]:
++                Rneden[ad][k] = "gerilim_dusmuyor"
++                continue
++            dI = (i[j] - i[jd]) / 1000.0              # A
++            r = (v[j] - v[jd]) / dI if dI != 0 else float("nan")
+             if not (np.isfinite(r) and r > 0):
+                 Rneden[ad][k] = "R_gecersiz"
+                 continue
+@@ -252,6 +268,8 @@
+             anma = ANMA_YUK_AS / ort_A
+             tam[k] = bool((t[son] - t0) >= TAM_ORAN * anma)
+         q_ic[k] = _yamuk(np.abs(i[a:b]), t[a:b]) / 3600.0
++    o["gecis_kaydi_darbe"] = int(np.sum(gecis > 0))
++    o["gecis_kaydi_enb"] = int(np.max(gecis))
+     o.update(R=R, Rneden=Rneden, once_ok=once_ok, nokta=nokta, v_sonlu_1s=v_sonlu_1s, tam=tam,
+              sure_tanimli=sure_tanimli, q_ic=q_ic, eksi_icinde=eksi_icinde)
+ 
+AYNI: kirk_ist.py
+AYNI: kirk_model.py
+--- betik/cozumle.py	2026-11-26 09:57:46.624890200 +0300
++++ betik/sapma1/cozumle.py	2026-11-26 10:33:28.572784500 +0300
+@@ -137,6 +137,8 @@
+     T = V["test"]
+     gecerli = {k: o for k, o in T.items() if o.get("gecerli")}
+     O = {"test": len(T), "gecerli_test": len(gecerli),
++         "gecis_kaydi_atlanan_darbe": sum(o["gecis_kaydi_darbe"] for o in gecerli.values()),
++         "gecis_kaydi_bulunan_test": sum(1 for o in gecerli.values() if o["gecis_kaydi_darbe"] > 0),
+          "cok_parcali_test": sum(1 for o in T.values() if o.get("n_parca", 1) > 1)}
+     neden = {}
+     for o in T.values():
+@@ -236,7 +238,10 @@
+ 
+ def metin_ozeti(S):
+     """Okunur ozet (sonuc.txt). Sayilarin tamami sonuc.json'da."""
+-    Y = ["IKINCI CALISMA: TEK CALISTIRMA SONUCU", "Planlar: ana plan (AP) ve ek plan (EP). Sayilarin tamami sonuc.json'da.", ""]
++    Y = ["IKINCI CALISMA: CALISTIRMADAN SONRA DUZELTILDI (SAPMA 1: dinlenme ornegi kurali"
++         + ("; ek kosul: gerilim dusmuyorsa direnc tanimsiz)" if kv.EK_KOSUL else "; EK KOSULSUZ karsilastirma calistirmasi)"),
++         "Ilk calistirmanin ciktisi cikti/sonuc/ altinda oldugu gibi durur; gerekce sapma/sapma-1.md.",
++         "Planlar: ana plan (AP) ve ek plan (EP). Sayilarin tamami sonuc.json'da.", ""]
+     for olcu, _ in OLCULER:
+         R = S["olcu"][olcu]
+         A, B, C, D = R["A"], R["B"], R["C"], R["D"]
+@@ -318,7 +323,9 @@
+         bolum = "cikti"
+         import pandas
+         import scipy
+-        S = {"surum": {"python": platform.python_version(), "numpy": np.__version__, "scipy": scipy.__version__,
++        S = {"etiket": "calistirmadan sonra duzeltildi (sapma 1: dinlenme ornegi kurali; "
++                       + ("ek kosullu)" if kv.EK_KOSUL else "ek kosulsuz karsilastirma calistirmasi)"),
++             "surum": {"python": platform.python_version(), "numpy": np.__version__, "scipy": scipy.__version__,
+                        "pandas": pandas.__version__},
+              "olcu_aciklama": OLCU_ACIKLAMA, "sayim": sayim, "veri_ozellikleri": ozellik, "olcu": sonuc}
+         ozellik["kaba_aralik_5yp"] = {olcu: sonuc[olcu]["kaba_aralik"] for olcu, _ in OLCULER}
+--- betik/bicim_on_denetim.py	2026-11-26 09:57:46.624890200 +0300
++++ betik/sapma1/bicim_on_denetim.py	2026-11-26 10:15:18.232729100 +0300
+@@ -84,8 +84,13 @@
+     n_darbe = sum(kv.DARBE_SAYISI for _ in gecerli)
+     ok4 = sum(int(np.sum(o["v_sonlu_1s"])) for o in gecerli.values())
+     on_s = sum(int(np.sum(o["nokta"]["10s"])) for o in gecerli.values())
+-    den("O4", "Her darbede hemen onceki ornek akimsiz, 1 s noktasinda (+-0,05 s) darbe ornegi var ve gerilim bu iki ornekte sonlu",
+-        ok4 == n_darbe and n_darbe > 0, f"{ok4}/{n_darbe} (bilgi: 10 s noktasinda ornegi olan darbe {on_s}/{n_darbe})")
++    gk_darbe = sum(o["gecis_kaydi_darbe"] for o in gecerli.values())
++    gk_test = sum(1 for o in gecerli.values() if o["gecis_kaydi_darbe"] > 0)
++    gk_enb = max((o["gecis_kaydi_enb"] for o in gecerli.values()), default=0)
++    den("O4", "Her darbede dinlenme ornegi (SAPMA 1: t0'dan en az 0,05 s onceki son ornek) ve atlanan gecis kayitlari akimsiz, "
++        "1 s noktasinda (+-0,05 s) darbe ornegi var ve gerilim bu iki ornekte sonlu",
++        ok4 == n_darbe and n_darbe > 0, f"{ok4}/{n_darbe} (bilgi: 10 s noktasinda ornegi olan darbe {on_s}/{n_darbe}; "
++        f"gecis kaydi atlanan darbe {gk_darbe}, bunlarin bulundugu test {gk_test}, bir darbede atlanan en cok kayit {gk_enb})")
+     # ---- O5
+     eksili = sorted(k for k, o in gecerli.items() if o["eksi_adim"] > 0)
+     den("O5", f"Eksi zaman adimi bulunan test sayisi {BEKLENEN_EKSI_ADIM}", len(eksili) == BEKLENEN_EKSI_ADIM, f"bulunan {len(eksili)}")
+@@ -113,7 +118,8 @@
+     else:
+         den("O8", "Darbe ici yuk hesaplanabilen darbe var", False, "darbe yok")
+     hepsi = all(gecti.values())
+-    bas = ["BICIM ON DENETIMI (ana plan 8.3). Yalniz GECTI/KALDI, sayim ve yer; direnc hesaplanip yazilmaz.",
++    bas = ["BICIM ON DENETIMI (ana plan 8.3), SAPMA 1 ile: calistirmadan sonra duzeltilen dinlenme ornegi kurali.",
++           "Yalniz GECTI/KALDI, sayim ve yer; direnc hesaplanip yazilmaz.",
+            f"hucre (ozet dosyasi bulunan): {len(H)}; 25 darbeli GITT testi: {len(T)}", ""]
+     son = ["", f"SONUC: {'GECTI (butun maddeler)' if hepsi else 'KALDI (' + ', '.join(k for k, v in gecti.items() if not v) + ')'}"]
+     return bas + Y + son, hepsi
+--- betik/calistir.sh	2026-11-26 09:58:05.731121500 +0300
++++ betik/sapma1/calistir.sh	2026-11-26 10:33:28.573789200 +0300
+@@ -1,27 +1,29 @@
+ #!/usr/bin/env bash
+-# Adim 32: bicim on denetimi ve tek calistirma (ana plan 8.2-8.4).
+-# 32-Kirkaldy-cozumleme klasorunden calistirilir: bash betik/calistir.sh
++# Adim 32, SAPMA 1: duzeltilmis dinlenme ornegi kuraliyla bicim on denetimi ve yeniden calistirma (ana plan 8.4, 8.6).
++# 32-Kirkaldy-cozumleme klasorunden calistirilir: bash betik/sapma1/calistir.sh
+ # Sira: (1) betikler sabit kopyalarla bayt bayt karsilastirilir ve liste dis kayittaki SHA-256 ile karsilastirilir;
+ # (2) bicim on denetimi gercek veride bir kez calisir; (3) yalniz butun maddeler gecerse cozumleme bir kez calisir.
+ # Daha once calistirildiysa (cikti dosyasi varsa) yeniden calistirmaz.
+ set -euo pipefail
+ VERI="../26-Kirkaldy-veri-on-denetimi/veri/kirkaldy2024"
+-DON="cikti/dondurma"
+-ON="cikti/bicim_on_denetim.txt"
+-SONUC="cikti/sonuc"
+-GUNLUK="cikti/calistirma.log"
++DON="cikti/sapma1/dondurma"
++ON="cikti/sapma1/bicim_on_denetim.txt"
++SONUC="cikti/sapma1/sonuc"
++GUNLUK="cikti/sapma1/calistirma.log"
++BETIK="betik/sapma1"
+ IS=4
+ # paket surumleri sabit (sahte sinama bu surumlerle yapildi)
+ UVR=(uv run --no-project --python 3.12 --with pandas==3.1.1 --with numpy==2.5.5 --with scipy==1.18.1 python -I -B -X utf8)
+ 
+ [ -z "${KIRK_GELISTIRME:-}" ] || { echo "DURDU: KIRK_GELISTIRME tanimli"; exit 1; }
++[ -z "${KIRK_EK_KOSULSUZ:-}" ] || { echo "DURDU: KIRK_EK_KOSULSUZ disaridan tanimli"; exit 1; }
+ [ -f "$DON/LISTE.sha256" ] || { echo "DURDU: sabit kopyalar yok ($DON)"; exit 1; }
+-[ -f cikti/dis_kayit_sha.txt ] || { echo "DURDU: dis kayit yok (cikti/dis_kayit_sha.txt)"; exit 1; }
++[ -f cikti/sapma1/dis_kayit_sha.txt ] || { echo "DURDU: dis kayit yok (cikti/sapma1/dis_kayit_sha.txt)"; exit 1; }
+ LISTE_SHA=$(sha256sum "$DON/LISTE.sha256" | cut -d' ' -f1)
+-[ "$LISTE_SHA" = "$(tr -d ' \r\n' < cikti/dis_kayit_sha.txt)" ] || { echo "DURDU: liste dis kayittaki SHA-256 ile ayni degil"; exit 1; }
++[ "$LISTE_SHA" = "$(tr -d ' \r\n' < cikti/sapma1/dis_kayit_sha.txt)" ] || { echo "DURDU: liste dis kayittaki SHA-256 ile ayni degil"; exit 1; }
+ ( cd "$DON" && sha256sum --check --quiet LISTE.sha256 ) || { echo "DURDU: sabit kopyalar listeyle tutmuyor"; exit 1; }
+ while read -r asil kopya; do
+-  cmp -s "betik/$asil" "$DON/$kopya" || { echo "DURDU: betik/$asil sabit kopyayla ayni degil"; exit 1; }
++  cmp -s "$BETIK/$asil" "$DON/$kopya" || { echo "DURDU: $BETIK/$asil sabit kopyayla ayni degil"; exit 1; }
+ done <<'ESLEME'
+ kirk_veri.py 01-veri-katmani.py
+ kirk_ist.py 02-istatistik.py
+@@ -37,10 +39,11 @@
+ command -v uv > /dev/null || { echo "DURDU: uv bulunamadi"; exit 1; }
+ [ -e "$ON" ] && { echo "DURDU: bicim on denetimi ciktisi zaten var; ikinci kez calistirilmaz"; exit 1; }
+ [ -e "$SONUC" ] && { echo "DURDU: sonuc klasoru zaten var; ikinci kez calistirilmaz"; exit 1; }
++[ -e "${SONUC}_ek_kosulsuz" ] && { echo "DURDU: ek kosulsuz sonuc klasoru zaten var; ikinci kez calistirilmaz"; exit 1; }
+ 
+ echo "basla $(date '+%Y-%m-%d %H:%M:%S %z'); liste $LISTE_SHA" > "$GUNLUK"
+ set +e
+-"${UVR[@]}" betik/bicim_on_denetim.py "$VERI" "$ON" --is "$IS" > /dev/null 2>> "$GUNLUK"
++"${UVR[@]}" "$BETIK/bicim_on_denetim.py" "$VERI" "$ON" --is "$IS" > /dev/null 2>> "$GUNLUK"
+ KOD=$?
+ set -e
+ echo "bicim on denetimi cikis kodu $KOD; $(date '+%Y-%m-%d %H:%M:%S')" >> "$GUNLUK"
+@@ -50,10 +53,20 @@
+   exit 1
+ fi
+ set +e
+-"${UVR[@]}" betik/cozumle.py "$VERI" "$SONUC" --is "$IS" >> "$GUNLUK" 2>&1
++"${UVR[@]}" "$BETIK/cozumle.py" "$VERI" "$SONUC" --is "$IS" >> "$GUNLUK" 2>&1
+ KOD=$?
+ set -e
+ echo "cozumleme cikis kodu $KOD; bitti $(date '+%Y-%m-%d %H:%M:%S %z')" >> "$GUNLUK"
+ ( cd "$SONUC" && sha256sum * ) >> "$GUNLUK" 2>/dev/null || true
++if [ "$KOD" -eq 0 ]; then
++  # sapma dosyasinda onceden yazilan karsilastirma calistirmasi: ek kosul kapali (bozuk olcumlu test cozumlemeye girer)
++  set +e
++  KIRK_EK_KOSULSUZ=1 "${UVR[@]}" "$BETIK/cozumle.py" "$VERI" "${SONUC}_ek_kosulsuz" --is "$IS" >> "$GUNLUK" 2>&1
++  KOD2=$?
++  set -e
++  echo "ek kosulsuz cozumleme cikis kodu $KOD2; bitti $(date '+%Y-%m-%d %H:%M:%S %z')" >> "$GUNLUK"
++  ( cd "${SONUC}_ek_kosulsuz" && sha256sum * ) >> "$GUNLUK" 2>/dev/null || true
++  [ "$KOD2" -eq 0 ] || KOD=$KOD2
++fi
+ tail -n 12 "$GUNLUK"
+ exit "$KOD"
+--- betik/sahte_veri_uret.py	2026-11-26 09:30:43.093307400 +0300
++++ betik/sapma1/sahte_veri_uret.py	2026-11-26 10:35:33.542974400 +0300
+@@ -75,6 +75,17 @@
+ B_UZUN = {("5", "D", 2)}                   # butun darbeler 320 s (222 mAh): tam, ama yuk 190-210 disinda
+ B_EKSI_ADIM_ICINDE_ERKEN = {("5", "E", 2): 5}          # 5. darbede 0,5. s'de zaman 2 s geri gider
+ B_INF_C10 = {("1", "B", 4)}                # ozette C/10 = inf
++B_YUKSELEN = {("5", "F", 4)}               # SAPMA 1, ek kosul: yuk altinda gerilim dusmuyor (1 s ve 10 s direnci 0,1 s'den kucuk)
++
++
++def gecis_kayitli(e, c, n):
++    """SAPMA 1: gercek verideki iki kayit bicimi. Gecis kayitli testte her darbeden 0,002 s once akimi dinlenme akimi,
++    gerilimi yuk altindaki gerilim olan bir kayit vardir; obur testlerde son dinlenme ornegi darbeden 0,15 s oncedir."""
++    if e == "2,2" or (e == "1" and c in "JKLM"):
++        return True
++    if e == "4" or (e == "3" and c in "ABC"):
++        return n >= 2
++    return n >= 4
+ 
+ 
+ def u_deg(T):
+@@ -162,7 +173,15 @@
+         if bozuk and k in B_ONCE_AKIMLI.get(anahtar, []):
+             son_i = -100.0                         # akimsiz degil, darbe de degil
+         t0 = round(tt + 0.002, 3)
+-        t.append(round(tt, 3)); v.append(vd); i.append(son_i)
++        if gecis_kayitli(e, c, n):
++            # gecis kaydi: akim hala dinlenme akimi, gerilim yuk altindaki ilk deger
++            v_gecis = vd + (I_DARBE - I_DINLENME) / 1000.0 * tst["Rk"]["01s"][k - 1] * 0.98
++            v[-1] = vd                             # son gercek dinlenme ornegi bu darbenin dinlenme gerilimini tasir
++            t.append(round(tt, 3)); v.append(v_gecis); i.append(son_i)
++            son_i = I_DINLENME                     # direnc, gercek dinlenme ornegine (I_DINLENME) gore tanimli
++        else:
++            t.pop(); v.pop(); i.pop()              # son dinlenme ornegi t0 - 0,15 s'ye alinir
++            t.append(round(t0 - 0.15, 3)); v.append(vd); i.append(son_i)
+         sure = SURE
+         if bozuk and B_KESIK.get(anahtar) == k:
+             sure = 100.0
+@@ -177,12 +196,16 @@
+                 geri = 5.0
+             if bozuk and B_EKSI_ADIM_ICINDE_ERKEN.get(anahtar) == k and rel >= 0.5:
+                 geri = 2.0
+-            if rel < 0.55:
++            if rel < 1e-9:
++                R = tst["Rk"]["01s"][k - 1] * 0.98   # darbenin ilk ornegi: gerilim 0,1 s ornegindekinden biraz yuksek (gercek verideki gibi)
++            elif rel < 0.55:
+                 R = tst["Rk"]["01s"][k - 1]
+             elif rel < 5.5:
+                 R = tst["Rk"]["1s"][k - 1]
+             else:
+                 R = tst["Rk"]["10s"][k - 1]
++            if bozuk and anahtar in B_YUKSELEN and rel >= 0.55:
++                R = tst["Rk"]["01s"][k - 1] * 0.9
+             vv = vd + (I_DARBE - son_i) / 1000.0 * R
+             if bozuk and k in B_NAN_GERILIM.get(anahtar, []) and abs(rel - 1.0) < 1e-9:
+                 vv = float("nan")
+@@ -316,7 +339,7 @@
+             "4|B|2": "R_tanimsiz", "3|B|0": "R_tanimsiz", "4|D|4": "R_tanimsiz",
+             "5|A|2": "soc_bozuk", "5|B|2": "soc_bozuk",
+             "5|C|4": "soc_tam_degil", "5|E|2": "soc_tam_degil",
+-            "3|A|2": "darbe_sayisi", "1|B|4": "k_yok",
++            "3|A|2": "darbe_sayisi", "1|B|4": "k_yok", "5|F|4": "R_tanimsiz",
+         }
+         B["hucre_gecersiz"] = ["1|A"]            # ozet gecersiz: butun x'ler tanimsiz
+         B["x_tanimsiz"] = ["1|B|4"]
+AYNI: sahte_karsilastir.py

@@ -1,0 +1,31 @@
+1) Hucre ici komsu-fark katsayisi (WLTC disarida, |dT|>0,3 K, n=265, hucre=92): -1.96 %/K, %95 GA [-2.17, -1.72]
+1) OT-RT (WLTC disarida) 40 C: -1.39 %/K (n=886; 25 C gecmis duzeltmesi 0.11 %)
+1) OT-RT (WLTC disarida) 10 C: -2.20 %/K (n=778; 25 C gecmis duzeltmesi 0.11 %)
+2) cu27: n=85, t_avg ortanca=22.74 C; duzeltmeyle R/R0 degisimi ortanca=-4.61 %, en buyuk |5.84| %
+2) cu27 tur dagilimi: {'takvim': 45, 'cevrim': 23, 'WLTC': 17}
+2) Butun SOC50 olcumlerinde sicaklik duzeltmesinin R/R0'a etkisi: |etki|>1 % olan olcum=345 / 3980; >2 %: 162; cu dagilimi (>2 %): {2: 1, 10: 16, 11: 14, 12: 8, 13: 3, 14: 9, 15: 9, 16: 8, 17: 11, 18: 6, 19: 6, 20: 10, 21: 1, 22: 1, 23: 5, 26: 5, 27: 45, 28: 4}
+2) Esit-kayip ara degerinde komsu CU'lardan biri cu27 olan hucre sayisi (kayip esigi x tur):
+tur    WLTC  cevrim  takvim
+kayip                      
+0.10      0       0       8
+0.20      0       3       1
+0.25      1       0       0
+0.30      2       2       0
+3) WLTC: ln R_1s artis hizi %/gun cu24-26 ortanca=0.073, cu26-28 ortanca=0.119; kayip hizi puan/gun 0.0178 -> 0.0185; hizi dusen hucre 3/16
+3) cevrim: ln R_1s artis hizi %/gun cu24-26 ortanca=0.073, cu26-28 ortanca=0.085; kayip hizi puan/gun 0.0186 -> 0.0222; hizi dusen hucre 10/23
+3) takvim: ln R_1s artis hizi %/gun cu24-26 ortanca=0.024, cu26-28 ortanca=0.009; kayip hizi puan/gun 0.0083 -> 0.0061; hizi dusen hucre 26/45
+3) cu 26/27/28 kapasite olcum tarihleri (ortanca): 26: 2024-03-28, 27: 2024-04-18, 28: 2024-05-29
+4) CU0 SOC50 cift olcumlu hucre: ['P019-2', 'P027-2', 'P030-1', 'P040-1', 'P046-3', 'P048-2', 'P051-2', 'P055-1', 'P058-1']; R_1s son/ilk-1 (%): [-0.95, 2.15, -1.63, 0.47, -1.48, -3.84, 3.81, 2.18, -2.7]
+4) Butun SOC: R_1s fark SD=3.00 % (tek olcum tekrarlanabilirligi ~ SD/sqrt2 = 2.12 %)
+5) R0 tanimina gore esit kayipta kopya R/R0 SD'si (WLTC disarida):
+    R0  kayip  n_kosul  kopya_sd_ortanca  ort_RR0_ortanca
+   cu0    0.1       56            0.0192           1.0725
+   cu0    0.2       46            0.0307           1.2636
+   cu0    0.3       33            0.0329           1.5444
+ ort01    0.1       56            0.0159           1.0750
+ ort01    0.2       46            0.0257           1.2738
+ ort01    0.3       33            0.0237           1.5307
+min012    0.1       56            0.0213           1.0954
+min012    0.2       46            0.0277           1.2956
+min012    0.3       33            0.0338           1.5590
+6) v_raw cozunurlugu 0,1 mV; 1 A'de R'de +-0,1 mOhm (iki ornek farki: en cok 0,1 mOhm yuvarlama). SOC50 CU0 R_10ms ortanca=18.45 mOhm -> %0.54; R_1s ortanca 21.24 -> %0.47

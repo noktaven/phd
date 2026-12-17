@@ -1,0 +1,31 @@
+== 1. okunamayan dosya (gerilim sutunu yok)
+yazildi .\denetim\cikti\veri_hata
+HATA: bolum veri okuma; tur KeyError (1 dosya)
+cozumle cikis kodu 3
+hata.txt
+HATA: bolum veri okuma; tur KeyError (1 dosya)
+  O3 KALDI: Her testte baskin grup (eksi, 0,5C, sinif ici) ve 25 darbe -- gecen test 0/1; okuma_hatasi: 1; okuma hatasinin turu: KeyError: 1; birden cok parcali test 0
+SONUC: KALDI (O1, O2, O3, O4, O5, O8)
+on denetim cikis kodu 1
+== 2. cozumleme icinde istisna (iletisinde deger olan ValueError)
+cikis kodu: 3
+ekran: HATA: bolum ana/B; tur ValueError
+klasordeki dosyalar: ['hata.txt']
+hata.txt: HATA: bolum ana/B; tur ValueError
+deger sizdi mi: False
+== 3. on denetim --is 4, saklanan ciktiyla
+kod 0
+AYNI
+== 4. cozumle --is 1, saklanan ciktilarla
+TAMAM: ciktilar yazildi: denetim/cikti/temiz_is1
+AYNI sonuc.json
+AYNI sonuc.txt
+AYNI test_tablosu.csv
+AYNI nokta_tablosu.csv
+== 5. JSON'da NaN/Infinity
+cikti/sahte_temiz/sonuc.json:0
+cikti/sahte_bozuk/sonuc.json:0
+== 6. bozuk veri: ana olcu karar satirlari
+hucre 38; set 0 disi nokta 204; R0'i tanimsiz oldugu icin dusen hucre 1; z'si tanimsiz oldugu icin atlanan test 7
+  A1 (L=0.20): gosterildi; Soru A etiketi (AP 9): yinelendi
+  D1: birincil esik 1.25 -> gosterildi (uyumlu)

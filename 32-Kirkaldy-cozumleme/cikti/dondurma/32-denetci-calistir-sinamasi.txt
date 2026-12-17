@@ -1,0 +1,15 @@
+TUTTU: gelistirme anahtari tanimliyken durur -- cikis kodu 1 (beklenen 1); aranan: 'KIRK_GELISTIRME tanimli'; son satir: DURDU: KIRK_GELISTIRME tanimli
+TUTTU: temiz sahte veride on denetim gecer ve cozumleme bir kez calisir -- cikis kodu 0 (beklenen 0); aranan: 'cozumleme cikis kodu 0'; son satir: 2d8c3abfa643e5bda7f27fd7669baed291ef7f4dbdf4d60b13626a293bd52a14 *test_tablosu.csv
+TUTTU: sonuc.json yazildi
+TUTTU: calistir.sh ile yazilan sonuc.json dogrudan calistirmadakiyle bayt bayt ayni
+TUTTU: ikinci calistirma durur -- cikis kodu 1 (beklenen 1); aranan: 'ikinci kez calistirilmaz'; son satir: DURDU: bicim on denetimi ciktisi zaten var; ikinci kez calistirilmaz
+TUTTU: bozuk sahte veride on denetim kalir, cozumleme calistirilmaz -- cikis kodu 1 (beklenen 1); aranan: 'cozumleme calistirilmadi'; son satir: DURDU: bicim on denetimi gecmedi; cozumleme calistirilmadi (ana plan 8.3)
+TUTTU: bozuk veride sonuc klasoru olusmadi
+TUTTU: sabit kopyadan sapmis betik durdurur -- cikis kodu 1 (beklenen 1); aranan: 'sabit kopyayla ayni degil'; son satir: DURDU: betik/kirk_ist.py sabit kopyayla ayni degil
+TUTTU: dis kayittaki SHA-256 tutmazsa durur -- cikis kodu 1 (beklenen 1); aranan: 'dis kayittaki SHA-256 ile ayni degil'; son satir: DURDU: liste dis kayittaki SHA-256 ile ayni degil
+TUTTU: sabit kopya listeyle tutmazsa durur -- cikis kodu 1 (beklenen 1); aranan: 'DURDU'; son satir: DURDU: sabit kopyalar listeyle tutmuyor
+TUTTU: veri klasoru yoksa durur, cikti dosyasi olusmaz -- cikis kodu 1 (beklenen 1); aranan: 'veri klasoru yok'; son satir: DURDU: veri klasoru yok (/c/Users/Muhammed/AppData/Local/Temp/claude/97b75bdb0e907233/e70d3862-358e-44f7-b64f-ee1f792792d4/scratchpad/cs2/yok-klasor)
+TUTTU: veri klasoru yokken on denetim ciktisi olusmadi
+TUTTU: veri klasorunde zip yoksa durur -- cikis kodu 1 (beklenen 1); aranan: '5 'Expt *.zip' bekleniyordu'; son satir: DURDU: veri klasorunde 5 'Expt *.zip' bekleniyordu, bulunan 0
+
+SONUC: HEPSI TUTTU

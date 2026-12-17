@@ -1,0 +1,30 @@
+Dondurma zamanı: 2026-11-17 23:21:28; eğitim: 64 koşul, 192 hücre, 3018 nokta (WLTC yok).
+
+ANA MODEL (B2; önceden yazılmış seçim kuralıyla seçildi; 7 parametre)
+  \ln\frac{R}{R_0} = f(x)\,\exp\!\Big[\beta_T\Big(\frac{1000}{T_\mathrm{ref}}-\frac{1000}{T}\Big)+\beta_I\,I_\mathrm{ch}+\beta_V\,\mathbb{1}[\mathrm{SOC}_\mathrm{max}=100\%]+\beta_D\,\mathbb{1}[\mathrm{SOC}_\mathrm{min}=0\%]\Big]
+  f(x) = a\Big[x - s\big(1-e^{-x/s}\big)\Big] - d\big(1-e^{-x/x_d}\big),\quad x = 1 - C/C_0,\quad x_d = 0.01\ \text{(sabit)},\quad T_\mathrm{ref}=298.15\ \mathrm{K}
+  T: yaşlanma sıcaklığı (K); I_ch: şarj akımı (C; takvimde 0); R: 25 °C, %50 SOC, 1 A şarj darbesinin 1 s direnci; R0, C0: ilk kontrol testi.
+  Parametre (koşullar yeniden örneklenerek %95 GA, 500 tekrar):
+    a       = 2.1824  [1.868, 2.675]
+    s       = 0.0662  [0.04623, 0.1028]   (s = exp(f_1))
+    d       = 0.0309  [0.01901, 0.04275]
+    beta_T  = 0.6708 K/1000  [0.4379, 0.8809]   -> görünür E = beta_T·1000·R_g = 5.58 kJ/mol [3.64, 7.324] (ln R/R0 oranı üzerinde)
+    beta_I  = -0.1739 1/C  [-0.2753, -0.09887]
+    beta_V  = 0.1584  [0.07081, 0.2583]
+    beta_D  = 0.0062  [-0.09525, 0.07351]
+  Eğitim içi RMSE: 4.46 % (R'nin yüzdesi)
+
+İKİ YOLLU FİZİKSEL BİÇİM (D2f; ikincil; 7 parametre; aynı dondurmada)
+  \ln\frac{R}{R_0} = f(x)\,\frac{1+\kappa_B\,r_B}{1+r_B}\,\exp\!\big(\gamma_V\,\mathbb{1}[\mathrm{SOC}_\mathrm{max}=100\%]\big),\qquad r_B = w_B\,I_\mathrm{ch}\,\exp\!\Big[\frac{E_B}{R_g}\Big(\frac{1}{T}-\frac{1}{T_\mathrm{ref}}\Big)\Big]
+  r_B/(1+r_B): kapasite kaybının 'direnci az artıran' (olası: lityum kaplama) yoldan giden payı; kappa_B: o yolun birim kayıp başına göreli direnç etkisi.
+    a       = 2.4690  [2.073, 3.307]
+    s       = 0.0674  [0.04847, 0.1022]
+    d       = 0.0373  [0.02652, 0.04944]
+    w_B     = 1.6455  [0.5973, 4.457]
+    E_B     = 46.37 kJ/mol  [31.37, 85.56]
+    kappa_B = 0.5760  [0.452, 0.6895]
+    gamma_V = 0.1595  [0.07931, 0.25]
+
+TABANLAR: tek eğri f(x) (aynı biçim, koşulsuz): a=2.0691, s=0.0573, d=0.0338
+          üs yasası R/R0 - 1 = a·x^b: a=4.6144, b=1.7000
+          Luh formülü R = 0,05 + 0,1·(1 - C/3) Ω; göreli: R/R0 = (0,05+0,1(1-C/3))/(0,05+0,1(1-C0/3)), hücrenin kendi C0'ı.

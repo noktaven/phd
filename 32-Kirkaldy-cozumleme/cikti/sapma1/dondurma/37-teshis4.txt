@@ -1,0 +1,19 @@
+1s: V(t*) >= V(t0) olan darbe 11; test 1
+    deney 5 hucre A RPT4: darbeler [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 14]
+10s: V(t*) >= V(t0) olan darbe 12; test 1
+    deney 5 hucre A RPT4: darbeler [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14]
+01s: V(t*) >= V(t0) olan darbe 10; test 1
+    deney 5 hucre A RPT4: darbeler [2, 5, 6, 7, 8, 10, 11, 12, 14, 15]
+
+ani gerilim adimi (ilk 15 darbenin ortancasi): testin degerinin, ayni hucrenin obur testlerinin ortancasina orani; en buyuk 8 ve en kucuk 3 test
+    deney 5 hucre A RPT4: oran 5.30
+    deney 1 hucre B RPT14: oran 1.81
+    deney 1 hucre F RPT14: oran 1.76
+    deney 1 hucre A RPT14: oran 1.57
+    deney 3 hucre C RPT10: oran 1.51
+    deney 1 hucre E RPT14: oran 1.51
+    deney 1 hucre F RPT12: oran 1.45
+    deney 1 hucre B RPT12: oran 1.43
+    deney 5 hucre G RPT0: oran 0.82
+    deney 1 hucre E RPT0: oran 0.81
+    deney 5 hucre A RPT0: oran 0.80

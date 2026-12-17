@@ -1,0 +1,15 @@
+G2 hakem turu ölçüt dosyası — hesaptan ÖNCE yazıldı: 2026-11-18 01:10:29
+Sınıf: d (sonradan). Bu ölçüt rapor §0.0'daki (23:54:16) ikiz ölçütünün aynısıdır; burada ilk kez ayrı dosyaya yazılıyor ve öbür kestiricilere uygulanıyor.
+Not: hakem.py bir kez 01:09:02'de başlatıldı ve sonuç üretmeden durduruldu (bu ek istendiği için); çıktısına bakılmadı (yalnız başlangıç satırı yazılmıştı).
+
+Kestiriciler: ikiz koşul, ANA_B2 (dondurulmuş, 23:21:28), tek eğri (TEK_EGRI_fED), "direnç değişmez" (R/R0 = 1, z = 0).
+Noktalar: WLTC CU noktaları, her hücrenin ilk CU'su hariç; ikiz ve kopya tabanının ikisinin de tanımlı olduğu ortak alt küme (645 nokta).
+Dilimler: x <= %10, %10-20, %20-30, >%30, hepsi.
+Sınır (±σw tabanı, R'nin %'si; cikti\ana_tablo_wltc_dilim.csv): <=%10 2,88; %10-20 2,47; %20-30 2,76; >%30 3,71; hepsi 2,73.
+Ölçüt (havuzlanmış, önceden yazılan biçim): bir kestirici bir dilimde eşdeğer sayılır, ancak üç %95 aralığın sınırları ±sınır içindeyse:
+  (1) işaretli sapma, ortalama (R_gözlenen/R_kestirilen - 1)·100;
+  (2) kestirici RMSE - kopya tabanı RMSE;
+  (3) kestirici RMSE - σw tabanı RMSE.
+Aralık: eğitim koşulları (500 çekiliş, dondur.py tohumları 1000+i; ANA_B2 ve tek eğri her çekilişte yeniden uydurulur) × WLTC koşulları (her çekilişte 4) = 2000 tekrar; ikiz, kopya ve sıfır kestiricisi eğitim çekilişine bağlı değil.
+Ek (koşul ağırlıklı karşılık, ayrıca raporlanır): (1) koşul başına ortalama sapmaların ortalaması; (2) koşul başına RMSE'lerin ortalaması farkı; (3) uygulanmaz (σw koşul başına 2-3 kopyadan kaba).
+Karar: "eşdeğer" = (1), (2), (3) hepsi sağlanıyor. Bu ölçüt gevşektir (sınır = σw tabanı); sonuç "gerekli koşul" olarak okunur.

@@ -1,0 +1,40 @@
+ADIM 38, KURALDAN SONRA TESHIS: 12. darbe; R_ilk (darbenin ilk ornegi), R_01 (ilk ornekten 0,1 s sonra), sakli '0.1s Resistance'
+test 265
+R_ilk / R_sakli, hepsi: n=265 ortanca=0.9986 [%2.5 0.9880; %97.5 1.0052] enk=0.9748 enb=1.0516
+R_01  / R_sakli, hepsi: n=265 ortanca=1.0253 [%2.5 1.0148; %97.5 1.1198] enk=1.0126 enb=1.1995
+|R_ilk/R_sakli - 1| <= 0.005 olan test: 225; <= 0.02 olan: 263
+0,1 s ornegi: t - t0 n=265 ortanca=0.1000 [%2.5 0.1000; %97.5 0.1000] enk=0.1000 enb=0.1000; darbenin ilk iki ornegi arasi n=265 ortanca=0.1000 [%2.5 0.1000; %97.5 0.1000] enk=0.1000 enb=0.1000
+   deney 1: R_ilk/R_sakli n=63 ortanca=0.9989 [%2.5 0.9927; %97.5 1.0042] enk=0.9909 enb=1.0079 | R_01/R_ilk n=63 ortanca=1.0276 [%2.5 1.0166; %97.5 1.0810] enk=1.0155 enb=1.0919
+   deney 2,2: R_ilk/R_sakli n=42 ortanca=0.9987 [%2.5 0.9960; %97.5 1.0021] enk=0.9952 enb=1.0022 | R_01/R_ilk n=42 ortanca=1.0206 [%2.5 1.0161; %97.5 1.0291] enk=1.0160 enb=1.0306
+   deney 3: R_ilk/R_sakli n=56 ortanca=0.9992 [%2.5 0.9955; %97.5 1.0024] enk=0.9946 enb=1.0027 | R_01/R_ilk n=56 ortanca=1.0212 [%2.5 1.0150; %97.5 1.0531] enk=1.0145 enb=1.0584
+   deney 4: R_ilk/R_sakli n=40 ortanca=0.9988 [%2.5 0.9923; %97.5 1.0035] enk=0.9874 enb=1.0037 | R_01/R_ilk n=40 ortanca=1.0270 [%2.5 1.0167; %97.5 1.0968] enk=1.0159 enb=1.1209
+   deney 5: R_ilk/R_sakli n=64 ortanca=0.9971 [%2.5 0.9840; %97.5 1.0112] enk=0.9748 enb=1.0516 | R_01/R_ilk n=64 ortanca=1.0518 [%2.5 1.0160; %97.5 1.1960] enk=0.9688 enb=1.2024
+   gecis kayitsiz: R_ilk/R_sakli n=49 ortanca=0.9994 [%2.5 0.9964; %97.5 1.0021] enk=0.9962 enb=1.0025
+   gecis kayitli: R_ilk/R_sakli n=216 ortanca=0.9983 [%2.5 0.9871; %97.5 1.0066] enk=0.9748 enb=1.0516
+   deney 5 hucre A (bozuk test set 4), mOhm (R_ilk | R_01 | sakli): set 0: 25.81 | 26.33 | 25.90; set 2: 27.46 | 28.56 | 27.44; set 4: 166.29 | 161.11 | 158.13; set 6: 30.22 | 31.47 | 30.11; set 8: 31.37 | 33.15 | 31.24; set 10: 32.49 | 34.87 | 32.73; set 12: 33.73 | 36.99 | 34.60; set 14: 35.46 | 39.17 | 35.45
+   deney 5, 40 C (ayrik kosul), mOhm (R_ilk | R_01 | R_1 | sakli):
+      hucre F set 0: 26.21 | 26.68 | 28.13 | 26.24
+      hucre F set 2: 27.65 | 28.72 | 30.09 | 27.73
+      hucre F set 4: 29.18 | 30.11 | 31.51 | 29.29
+      hucre F set 6: 29.99 | 31.55 | 33.07 | 29.84
+      hucre F set 8: 31.09 | 33.57 | 35.20 | 31.19
+      hucre F set 10: 31.96 | 35.82 | 38.08 | 32.26
+      hucre F set 12: 32.20 | 38.45 | 42.01 | 32.68
+      hucre F set 14: 35.00 | 41.33 | 46.41 | 34.76
+      hucre G set 0: 25.61 | 26.05 | 27.43 | 25.60
+      hucre G set 2: 27.03 | 27.98 | 29.40 | 27.11
+      hucre G set 4: 28.48 | 29.48 | 30.84 | 28.64
+      hucre G set 6: 29.61 | 31.47 | 32.99 | 29.82
+      hucre G set 8: 31.11 | 33.78 | 35.48 | 31.31
+      hucre G set 10: 31.60 | 36.01 | 38.34 | 32.02
+      hucre G set 12: 32.12 | 38.62 | 42.39 | 32.20
+      hucre G set 14: 34.80 | 41.71 | 47.45 | 35.21
+      hucre H set 0: 25.82 | 26.23 | 27.73 | 25.87
+      hucre H set 2: 27.31 | 28.31 | 29.72 | 27.39
+      hucre H set 4: 28.84 | 29.74 | 31.07 | 28.98
+      hucre H set 6: 29.36 | 31.15 | 32.65 | 29.37
+      hucre H set 8: 30.87 | 33.28 | 34.94 | 30.99
+      hucre H set 10: 31.61 | 35.48 | 37.68 | 31.86
+      hucre H set 12: 32.07 | 37.86 | 41.23 | 31.76
+      hucre H set 14: 34.36 | 40.55 | 45.43 | 34.50
+z farki (set 0 disi, n=225): z_ilk - z_sakli ortanca -0.0015, |.| %95 0.0111, enb 0.0540; z_01 - z_sakli ortanca +0.0095, |.| %95 0.0803, enb 0.1646

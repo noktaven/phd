@@ -1,0 +1,140 @@
+
+=== R/R0 = 1.25: ulaşan hücre (tür) ===
+        sum  size
+tur              
+WLTC     36    36
+cevrim  135   144
+takvim    7    48
+cevrim: koşul 46; eşikteki kapasite kaybı (koşul ortalaması) en az 0.158, en çok 0.225, koşul ortalamalarının SD'si 0.019; birleşik kopya SD 0.012
+         tur     T   chg  n  x_ort   x_sd
+pid                                      
+57.0  cevrim  40.0  0.33  3  0.158  0.008
+59.0  cevrim  40.0  1.00  3  0.160  0.010
+58.0  cevrim  40.0  0.33  3  0.161  0.004
+46.0  cevrim  25.0  0.33  3  0.162  0.008
+45.0  cevrim  25.0  0.33  3  0.163  0.002
+47.0  cevrim  25.0  1.00  3  0.164  0.013
+23.0  cevrim   0.0  1.00  3  0.164  0.021
+49.0  cevrim  25.0  0.33  3  0.167  0.007
+41.0  cevrim  25.0  0.33  3  0.168  0.012
+33.0  cevrim  10.0  0.33  3  0.172  0.013
+60.0  cevrim  40.0  1.67  2  0.175  0.013
+53.0  cevrim  40.0  0.33  3  0.176  0.006
+50.0  cevrim  25.0  0.33  3  0.181  0.003
+61.0  cevrim  40.0  0.33  3  0.182  0.010
+42.0  cevrim  25.0  0.33  3  0.183  0.020
+62.0  cevrim  40.0  0.33  3  0.183  0.015
+36.0  cevrim  10.0  1.67  3  0.184  0.014
+34.0  cevrim  10.0  0.33  3  0.186  0.007
+54.0  cevrim  40.0  0.33  3  0.187  0.011
+26.0  cevrim   0.0  0.33  3  0.188  0.005
+51.0  cevrim  25.0  1.00  3  0.188  0.016
+20.0  cevrim   0.0  1.67  3  0.190  0.001
+63.0  cevrim  40.0  1.00  3  0.191  0.003
+37.0  cevrim  10.0  0.33  3  0.191  0.007
+64.0  cevrim  40.0  1.67  3  0.193  0.022
+35.0  cevrim  10.0  1.00  2  0.193  0.019
+55.0  cevrim  40.0  1.00  3  0.194  0.005
+21.0  cevrim   0.0  0.33  3  0.197  0.013
+27.0  cevrim   0.0  1.00  3  0.197  0.007
+38.0  cevrim  10.0  0.33  3  0.198  0.011
+22.0  cevrim   0.0  0.33  3  0.200  0.010
+25.0  cevrim   0.0  0.33  3  0.201  0.005
+28.0  cevrim   0.0  1.67  3  0.201  0.020
+43.0  cevrim  25.0  1.00  3  0.201  0.006
+30.0  cevrim  10.0  0.33  3  0.202  0.013
+40.0  cevrim  10.0  1.67  3  0.205  0.012
+32.0  cevrim  10.0  1.67  3  0.206  0.014
+56.0  cevrim  40.0  1.67  2  0.206  0.010
+52.0  cevrim  25.0  1.67  2  0.210  0.015
+29.0  cevrim  10.0  0.33  3  0.213  0.005
+17.0  cevrim   0.0  0.33  3  0.215  0.008
+19.0  cevrim   0.0  1.00  3  0.218  0.006
+44.0  cevrim  25.0  1.67  2  0.218  0.019
+39.0  cevrim  10.0  1.00  3  0.218  0.015
+31.0  cevrim  10.0  1.00  3  0.223  0.017
+18.0  cevrim   0.0  0.33  3  0.225  0.010
+  cevrim, R/R0=1.25: kapasite ölçütü (x=0.2) önce gelen koşul: 15, direnç ölçütü önce gelen: 31 (yalnız eşiğe ulaşan koşullar)
+  cevrim, R/R0=1.25: kapasite ölçütü (x=0.3) önce gelen koşul: 0, direnç ölçütü önce gelen: 46 (yalnız eşiğe ulaşan koşullar)
+WLTC: koşul 12; eşikteki kapasite kaybı (koşul ortalaması) en az 0.167, en çok 0.237, koşul ortalamalarının SD'si 0.020; birleşik kopya SD 0.012
+       tur     T   chg  n  x_ort   x_sd
+pid                                    
+71.0  WLTC  25.0  0.33  3  0.167  0.004
+74.0  WLTC  40.0  0.33  3  0.181  0.009
+75.0  WLTC  40.0  0.33  3  0.185  0.016
+69.0  WLTC  10.0  0.33  3  0.191  0.001
+76.0  WLTC  40.0  1.67  3  0.192  0.016
+72.0  WLTC  25.0  0.33  3  0.195  0.008
+73.0  WLTC  25.0  1.67  3  0.201  0.011
+66.0  WLTC   0.0  0.33  3  0.202  0.009
+68.0  WLTC  10.0  0.33  3  0.205  0.004
+65.0  WLTC   0.0  0.33  3  0.213  0.012
+67.0  WLTC   0.0  1.67  3  0.229  0.003
+70.0  WLTC  10.0  1.67  3  0.237  0.011
+  WLTC, R/R0=1.25: kapasite ölçütü (x=0.2) önce gelen koşul: 6, direnç ölçütü önce gelen: 6 (yalnız eşiğe ulaşan koşullar)
+  WLTC, R/R0=1.25: kapasite ölçütü (x=0.3) önce gelen koşul: 0, direnç ölçütü önce gelen: 12 (yalnız eşiğe ulaşan koşullar)
+  eşiğe ulaşmayan hücre 50; bunların en büyük x ortancası 0.099, en çok 0.211
+
+=== R/R0 = 1.5: ulaşan hücre (tür) ===
+        sum  size
+tur              
+WLTC     31    36
+cevrim  108   144
+takvim    3    48
+cevrim: koşul 36; eşikteki kapasite kaybı (koşul ortalaması) en az 0.206, en çok 0.340, koşul ortalamalarının SD'si 0.036; birleşik kopya SD 0.012
+         tur     T   chg  n  x_ort   x_sd
+pid                                      
+45.0  cevrim  25.0  0.33  3  0.206  0.007
+41.0  cevrim  25.0  0.33  3  0.220  0.011
+58.0  cevrim  40.0  0.33  3  0.221  0.013
+46.0  cevrim  25.0  0.33  3  0.225  0.017
+57.0  cevrim  40.0  0.33  3  0.229  0.006
+54.0  cevrim  40.0  0.33  3  0.236  0.012
+42.0  cevrim  25.0  0.33  3  0.236  0.012
+53.0  cevrim  40.0  0.33  3  0.238  0.006
+33.0  cevrim  10.0  0.33  3  0.244  0.005
+55.0  cevrim  40.0  1.00  3  0.253  0.010
+37.0  cevrim  10.0  0.33  3  0.260  0.004
+47.0  cevrim  25.0  1.00  3  0.266  0.024
+34.0  cevrim  10.0  0.33  3  0.266  0.002
+38.0  cevrim  10.0  0.33  3  0.270  0.006
+29.0  cevrim  10.0  0.33  3  0.274  0.003
+63.0  cevrim  40.0  1.00  3  0.275  0.003
+26.0  cevrim   0.0  0.33  2  0.275  0.017
+30.0  cevrim  10.0  0.33  3  0.278  0.008
+64.0  cevrim  40.0  1.67  2  0.285  0.003
+23.0  cevrim   0.0  1.00  3  0.286  0.026
+20.0  cevrim   0.0  1.67  3  0.288  0.006
+51.0  cevrim  25.0  1.00  3  0.292  0.010
+22.0  cevrim   0.0  0.33  3  0.299  0.010
+36.0  cevrim  10.0  1.67  3  0.301  0.012
+28.0  cevrim   0.0  1.67  2  0.301  0.007
+25.0  cevrim   0.0  0.33  3  0.303  0.011
+43.0  cevrim  25.0  1.00  2  0.306  0.032
+17.0  cevrim   0.0  0.33  3  0.307  0.016
+21.0  cevrim   0.0  0.33  3  0.307  0.021
+32.0  cevrim  10.0  1.67  3  0.309  0.014
+27.0  cevrim   0.0  1.00  3  0.311  0.010
+18.0  cevrim   0.0  0.33  3  0.315  0.008
+19.0  cevrim   0.0  1.00  3  0.320  0.003
+52.0  cevrim  25.0  1.67  2  0.333  0.001
+40.0  cevrim  10.0  1.67  3  0.334  0.009
+39.0  cevrim  10.0  1.00  3  0.340  0.011
+  cevrim, R/R0=1.5: kapasite ölçütü (x=0.2) önce gelen koşul: 36, direnç ölçütü önce gelen: 0 (yalnız eşiğe ulaşan koşullar)
+  cevrim, R/R0=1.5: kapasite ölçütü (x=0.3) önce gelen koşul: 13, direnç ölçütü önce gelen: 23 (yalnız eşiğe ulaşan koşullar)
+WLTC: koşul 10; eşikteki kapasite kaybı (koşul ortalaması) en az 0.214, en çok 0.345, koşul ortalamalarının SD'si 0.043; birleşik kopya SD 0.012
+       tur     T   chg  n  x_ort   x_sd
+pid                                    
+71.0  WLTC  25.0  0.33  3  0.214  0.003
+72.0  WLTC  25.0  0.33  3  0.241  0.004
+74.0  WLTC  40.0  0.33  3  0.244  0.007
+68.0  WLTC  10.0  0.33  3  0.251  0.003
+69.0  WLTC  10.0  0.33  3  0.253  0.001
+66.0  WLTC   0.0  0.33  3  0.277  0.019
+76.0  WLTC  40.0  1.67  3  0.287  0.019
+65.0  WLTC   0.0  0.33  3  0.308  0.019
+73.0  WLTC  25.0  1.67  3  0.332  0.014
+67.0  WLTC   0.0  1.67  3  0.345  0.017
+  WLTC, R/R0=1.5: kapasite ölçütü (x=0.2) önce gelen koşul: 10, direnç ölçütü önce gelen: 0 (yalnız eşiğe ulaşan koşullar)
+  WLTC, R/R0=1.5: kapasite ölçütü (x=0.3) önce gelen koşul: 3, direnç ölçütü önce gelen: 7 (yalnız eşiğe ulaşan koşullar)
+  eşiğe ulaşmayan hücre 86; bunların en büyük x ortancası 0.130, en çok 0.316

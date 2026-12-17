@@ -1,0 +1,22 @@
+{
+ "baslangic": "2026-11-20T07:55:24+03:00",
+ "bitis": "2026-11-20T07:58:02+03:00",
+ "argumanlar": {
+  "dondurma": "C:\\WLTCsiz-bagimsiz-deneme\\dondurma",
+  "veri": "C:\\WLTCsiz-bagimsiz-deneme\\veri",
+  "sinama": "C:\\Users\\Muhammed\\Desktop\\Makale-Kapasite-Kaybi-ve-Direnc\\2-LLM-calisma-alani\\19-WLTCsiz-bagimsiz-deneme\\veri\\sinama_olcum.csv",
+  "cikti": "C:\\Users\\Muhammed\\Desktop\\Makale-Kapasite-Kaybi-ve-Direnc\\2-LLM-calisma-alani\\19-WLTCsiz-bagimsiz-deneme\\cikti\\sinama"
+ },
+ "sinama_sha256": "99321768423ae0c5afdae33b36103868c9c419aab17f64722d666b37826fe3b4",
+ "liste_sha256": "f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17",
+ "paketler": {
+  "python": "3.12",
+  "pandas": "2.2.3",
+  "numpy": "2.1.3",
+  "scipy": "1.14.1"
+ },
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+ "tohum": 20261120,
+ "delta": 0.01
+}

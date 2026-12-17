@@ -1,0 +1,10 @@
+G2 model seçim kuralı — CV çalıştırılmadan ÖNCE yazıldı: 2026-11-17 23:15:55
+Veri: yalnız koşul 1-64 (takvim + çevrim). WLTC (65-76) hiçbir adımda yok.
+Uydurma: z = ln(R/R0) üzerinde en küçük kareler, kontrol testi noktalarına doğrudan (her hücrenin ilk testi hariç, z=0 tanımlı). Ağırlık yok.
+Puan: koşul-dışarıda CV (LOCO, 64 kat; bir koşulun 3 kopyası birlikte dışarıda). Dışarıda kalan noktalarda hata = R_obs/R_tah - 1 (%),
+      x dilimleri (<=%10, %10-20, %20-30, >%30) için ayrı RMSE; puan = 4 dilim RMSE'sinin ortalaması.
+Kural 1 (temel eğri f): A ailesinden puanı en düşük; en iyinin 0,10 yüzde puan içindekilerden en az parametreli olan.
+Kural 2 (koşul modeli): A tabanı + B, C, D adayları arasından puanı en düşük; 0,10 yp içindekilerden en az parametreli;
+      eşit parametrede sıcaklık-dışarıda (LOTO, 4 kat) puanı düşük olan.
+Kural 3: seçilen modelde dch terimi yoksa dch eklenmiş ikizi de, varsa dch çıkarılmış ikizi de dondurulur ve WLTC'de ayrı raporlanır; ana sonuç seçilen modelden.
+Kural 4: WLTC sonucu görüldükten sonra model değiştirilirse rapora "sonradan" diye yazılır ve iki sonuç da verilir.

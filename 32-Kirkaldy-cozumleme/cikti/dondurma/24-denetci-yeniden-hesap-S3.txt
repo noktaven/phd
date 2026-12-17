@@ -1,0 +1,196 @@
+TUTTU   | A L=0.05 K | kod 15.0 | denetci 15.0
+TUTTU   | A L=0.05 N | kod 40.0 | denetci 40.0
+TUTTU   | A L=0.05 sw | kod 0.0029752994027429603 | denetci 0.0029752994027429603
+TUTTU   | A L=0.05 sb | kod 0.009610479910234823 | denetci 0.009610479910234823
+TUTTU   | A L=0.05 r | kod 3.23008834047922 | denetci 3.23008834047922
+TUTTU   | A L=0.05 rd | kod 3.1693188224618414 | denetci 3.1693188224618414
+TUTTU   | A L=0.05 F | kod 28.940085977767087 | denetci 28.940085977767087
+TUTTU   | A L=0.05 perm p | kod 9.999000099990002e-05 | denetci 9.999000099990002e-05
+TUTTU   | A L=0.05 r boot alt | kod 1.591430375595139 | denetci 1.591430375595139
+TUTTU   | A L=0.05 r boot ust | kod 4.886556192338645 | denetci 4.886556192338645
+TUTTU   | A L=0.10 K | kod 13.0 | denetci 13.0
+TUTTU   | A L=0.10 N | kod 36.0 | denetci 36.0
+TUTTU   | A L=0.10 sw | kod 0.003969142384726044 | denetci 0.003969142384726044
+TUTTU   | A L=0.10 sb | kod 0.008435195678582277 | denetci 0.008435195678582277
+TUTTU   | A L=0.10 r | kod 2.1251935206563486 | denetci 2.1251935206563486
+TUTTU   | A L=0.10 rd | kod 2.035841994960526 | denetci 2.035841994960526
+TUTTU   | A L=0.10 F | kod 13.248404565046732 | denetci 13.248404565046732
+TUTTU   | A L=0.10 perm p | kod 9.999000099990002e-05 | denetci 9.999000099990002e-05
+TUTTU   | A L=0.10 r boot alt | kod 1.1904469200250245 | denetci 1.1904469200250245
+TUTTU   | A L=0.10 r boot ust | kod 4.166050500700177 | denetci 4.166050500700177
+TUTTU   | A L=0.15 K | kod 7.0 | denetci 7.0
+TUTTU   | A L=0.15 N | kod 21.0 | denetci 21.0
+TUTTU   | A L=0.15 sw | kod 0.005447976563187981 | denetci 0.005447976563187981
+TUTTU   | A L=0.15 sb | kod 0.01357721605175225 | denetci 0.01357721605175225
+TUTTU   | A L=0.15 r | kod 2.4921575734179187 | denetci 2.4921575734179187
+TUTTU   | A L=0.15 rd | kod 2.4243588920394923 | denetci 2.4243588920394923
+TUTTU   | A L=0.15 F | kod 18.63254811223286 | denetci 18.63254811223286
+TUTTU   | A L=0.15 perm p | kod 9.999000099990002e-05 | denetci 9.999000099990002e-05
+TUTTU   | A L=0.15 r boot alt | kod 1.2072716508728536 | denetci 1.2072716508728536
+TUTTU   | A L=0.15 r boot ust | kod 3.334741178033303 | denetci 3.334741178033303
+TUTTU   | A L=0.20 K | kod 7.0 | denetci 7.0
+TUTTU   | A L=0.20 N | kod 21.0 | denetci 21.0
+TUTTU   | A L=0.20 sw | kod 0.007865108079349273 | denetci 0.007865108079349273
+TUTTU   | A L=0.20 sb | kod 0.02191597982536907 | denetci 0.02191597982536907
+TUTTU   | A L=0.20 r | kod 2.7864817119184853 | denetci 2.7864817119184853
+TUTTU   | A L=0.20 rd | kod 2.726013022258485 | denetci 2.726013022258485
+TUTTU   | A L=0.20 F | kod 23.29344099256851 | denetci 23.29344099256851
+TUTTU   | A L=0.20 perm p | kod 9.999000099990002e-05 | denetci 9.999000099990002e-05
+TUTTU   | A L=0.20 r boot alt | kod 1.5664968610090733 | denetci 1.5664968610090733
+TUTTU   | A L=0.20 r boot ust | kod 4.276674280809956 | denetci 4.276674280809956
+TUTTU   | A L=0.25 K | kod 4.0 | denetci 4.0
+TUTTU   | A L=0.25 N | kod 11.0 | denetci 11.0
+TUTTU   | A L=0.25 sw | kod 0.011559152319362696 | denetci 0.011559152319362696
+TUTTU   | A L=0.25 sb | kod 0.03055380977032248 | denetci 0.03055380977032248
+TUTTU   | A L=0.25 r | kod 2.643256955714815 | denetci 2.643256955714815
+TUTTU   | A L=0.25 rd | kod 2.5713434881273156 | denetci 2.5713434881273156
+TUTTU   | A L=0.25 F | kod 20.916190076283257 | denetci 20.916190076283257
+TUTTU   | A L=0.25 perm p | kod 0.0014998500149985001 | denetci 0.0014998500149985001
+TUTTU   | A L=0.25 r boot alt | kod 0.5164465581531189 | denetci 0.5164465581531189
+TUTTU   | A L=0.25 r boot ust | kod 2.8919052878513862 | denetci 2.8919052878513862
+TUTTU   | A L=0.30 K | kod 3.0 | denetci 3.0
+TUTTU   | A L=0.30 N | kod 8.0 | denetci 8.0
+TUTTU   | A L=0.30 sw | kod 0.009534612931746188 | denetci 0.009534612931746188
+TUTTU   | A L=0.30 sb | kod 0.044111067773138155 | denetci 0.044111067773138155
+TUTTU   | A L=0.30 r | kod 4.626414107096801 | denetci 4.626414107096801
+TUTTU   | A L=0.30 rd | kod 4.584192251799155 | denetci 4.584192251799155
+TUTTU   | A L=0.30 F | kod 48.44535813619444 | denetci 48.44535813619444
+TUTTU   | A L=0.30 perm p | kod 0.0117988201179882 | denetci 0.0117988201179882
+TUTTU   | A L=0.30 r boot alt | kod 0.0 | denetci 0.0
+TUTTU   | A L=0.30 r boot ust | kod 6.512732056110863 | denetci 6.512732056110863
+TUTTU   | A Holm bos (duyarlilik olcusu) | kod {} | denetci {}
+TUTTU   | A K_S | kod 7.0 | denetci 7.0
+TUTTU   | A r_S(0.10) | kod 1.656083839642521 | denetci 1.656083839642521
+TUTTU   | A D | kod 1.1303978722759642 | denetci 1.1303978722759642
+TUTTU   | A D jackknife alt | kod -2.398731631600948 | denetci -2.398731631600948
+TUTTU   | A D jackknife ust | kod 4.659527376152877 | denetci 4.659527376152877
+TUTTU   | A D boot alt | kod -5.312305282594889 | denetci -5.312305282594889
+TUTTU   | A D boot ust | kod 2.5882234616530244 | denetci 2.5882234616530244
+TUTTU   | B ortak kume | kod 193.0 | denetci 193.0
+TUTTU   | B1 x<=0.10 n | kod 93.0 | denetci 93.0
+TUTTU   | B1 x<=0.10 rmse | kod 1.038895048288784 | denetci 1.0388950482887844
+TUTTU   | B1 x<=0.10 F | kod 0.3352044431494367 | denetci 0.3352044431494367
+TUTTU   | B1 x<=0.10 Fd | kod 0.3399597803915954 | denetci 0.3399597803915954
+TUTTU   | B1 x<=0.10 Q | kod 3.099287821270426 | denetci 3.099287821270427
+TUTTU   | B1 x<=0.10 Qd | kod 3.0559351670720982 | denetci 3.0559351670720996
+TUTTU   | B1 x<=0.10 K_s | kod 15.0 | denetci 15.0
+TUTTU   | B1 x<=0.10 Q' jk alt | kod 2.1073667218051146 | denetci 2.1073667218051164
+TUTTU   | B1 x<=0.10 Q' jk ust | kod 4.431473482388796 | denetci 4.431473482388796
+TUTTU   | B1 x<=0.10 Q boot alt | kod 2.4644621378929807 | denetci 2.4644621378929816
+TUTTU   | B1 x<=0.10 Q' boot ust | kod 4.0631312531553325 | denetci 4.063131253155336
+TUTTU   | B1 x<=0.10 kosul agirlikli RMSE | kod 0.9994169217301874 | denetci 0.9994169217301878
+TUTTU   | B1 x<=0.10 es hucre RMSE | kod 0.41355417592841454 | denetci 0.41355417592841454
+TUTTU   | B1 0.10<x<=0.20 n | kod 69.0 | denetci 69.0
+TUTTU   | B1 0.10<x<=0.20 rmse | kod 1.5437098208904623 | denetci 1.5437098208904634
+TUTTU   | B1 0.10<x<=0.20 F | kod 0.502507786911679 | denetci 0.502507786911679
+TUTTU   | B1 0.10<x<=0.20 Fd | kod 0.5136632732158244 | denetci 0.5136632732158244
+TUTTU   | B1 0.10<x<=0.20 Q | kod 3.0720117401121696 | denetci 3.072011740112172
+TUTTU   | B1 0.10<x<=0.20 Qd | kod 3.0052953002186826 | denetci 3.005295300218685
+TUTTU   | B1 0.10<x<=0.20 K_s | kod 13.0 | denetci 13.0
+TUTTU   | B1 0.10<x<=0.20 Q' jk alt | kod 2.1044366608989242 | denetci 2.104436660898924
+TUTTU   | B1 0.10<x<=0.20 Q' jk ust | kod 4.291789821632602 | denetci 4.291789821632609
+TUTTU   | B1 0.10<x<=0.20 Q boot alt | kod 2.2949596434391544 | denetci 2.294959643439153
+TUTTU   | B1 0.10<x<=0.20 Q' boot ust | kod 3.984471985501904 | denetci 3.984471985501912
+TUTTU   | B1 0.10<x<=0.20 kosul agirlikli RMSE | kod 1.5917314681235881 | denetci 1.591731468123589
+TUTTU   | B1 0.10<x<=0.20 es hucre RMSE | kod 0.6327402712431122 | denetci 0.6327402712431122
+TUTTU   | B1 x>0.20 n | kod 31.0 | denetci 31.0
+TUTTU   | B1 x>0.20 rmse | kod 3.560548420597366 | denetci 3.5605484205973634
+TUTTU   | B1 x>0.20 F | kod 0.9367030732164686 | denetci 0.9367030732164686
+TUTTU   | B1 x>0.20 Fd | kod 0.985186299044609 | denetci 0.985186299044609
+TUTTU   | B1 x>0.20 Q | kod 3.801149502340254 | denetci 3.801149502340251
+TUTTU   | B1 x>0.20 Qd | kod 3.6140864159907946 | denetci 3.614086415990792
+TUTTU   | B1 x>0.20 K_s | kod 7.0 | denetci 7.0
+TUTTU   | B1 x>0.20 Q' jk alt | kod 1.9579759738871363 | denetci 1.9579759738871332
+TUTTU   | B1 x>0.20 Q' jk ust | kod 6.670981052090323 | denetci 6.670981052090326
+TUTTU   | B1 x>0.20 Q boot alt | kod 2.432865511854685 | denetci 2.4328655118546814
+TUTTU   | B1 x>0.20 Q' boot ust | kod 4.733106726569894 | denetci 4.733106726569891
+TUTTU   | B1 x>0.20 kosul agirlikli RMSE | kod 3.462500168070924 | denetci 3.4625001680709215
+TUTTU   | B1 x>0.20 es hucre RMSE | kod 1.1304226628389986 | denetci 1.1304226628389986
+TUTTU   | B2 x<=0.10 n | kod 11.0 | denetci 11.0
+TUTTU   | B2 x<=0.10 rmse | kod 0.6980873338750743 | denetci 0.6980873338750742
+TUTTU   | B2 x<=0.10 Qd | kod 1.9199989019670027 | denetci 1.9199989019670025
+TUTTU   | B2 0.10<x<=0.20 n | kod 13.0 | denetci 13.0
+TUTTU   | B2 0.10<x<=0.20 rmse | kod 2.0755740599023054 | denetci 2.0755740599023054
+TUTTU   | B2 0.10<x<=0.20 Qd | kod 2.7752781335559176 | denetci 2.7752781335559176
+TUTTU   | B2 x>0.20 n | kod 5.0 | denetci 5.0
+TUTTU   | B2 x>0.20 rmse | kod 6.690126619451147 | denetci 6.69012661945114
+TUTTU   | B2 x>0.20 Qd | kod 4.572934977631215 | denetci 4.572934977631212
+TUTTU   | D theta=1.25 K | kod 7.0 | denetci 7.0
+TUTTU   | D theta=1.25 SD kosul | kod 0.00945671839885484 | denetci 0.00945671839885484
+TUTTU   | D theta=1.25 SD es hucre | kod 0.003939532706323826 | denetci 0.003939532706323826
+TUTTU   | D1 theta=1.25 p | kod 9.999000099990002e-05 | denetci 9.999000099990002e-05
+TUTTU   | D theta=1.25 p (tam kosullar) | kod 9.999000099990002e-05 | denetci 9.999000099990002e-05
+TUTTU   | D theta=1.25 tek egri esigi | kod 0.16971036698328051 | denetci 0.16971036698328051
+TUTTU   | D theta=1.5 K | kod 3.0 | denetci 3.0
+TUTTU   | D theta=1.5 SD kosul | kod 0.022544654377565452 | denetci 0.022544654377565452
+TUTTU   | D theta=1.5 SD es hucre | kod 0.006415261410960474 | denetci 0.006415261410960474
+TUTTU   | D theta=1.5 tek egri esigi | kod 0.2775088306364791 | denetci 0.2775088306364791
+TUTTU   | C M2 butun veri a | kod 1.7193927732124301 | denetci 1.7193927732124301
+TUTTU   | C M2 butun veri s | kod 0.03753527921460106 | denetci 0.03753527921460106
+TUTTU   | C M2 butun veri d | kod 0.014942855140688185 | denetci 0.014942855140688185
+TUTTU   | C M2 butun veri u | kod 0.12599924074885882 | denetci 0.12599924074885882
+TUTTU   | C M2 butun veri h100 | kod 0.1312115279575552 | denetci 0.1312115279575552
+TUTTU   | C M2 butun veri d0 | kod -0.019199284477760106 | denetci -0.019199284477760106
+TUTTU   | C M2 butun veri RMSE | kod 1.0029692240572283 | denetci 1.0029692240572283
+TUTTU   | C1 M0 RMSE dilim 0 | kod 0.7090528303311 | denetci 0.7090528303311
+TUTTU   | C1 M2 RMSE dilim 0 | kod 0.42126679885853047 | denetci 0.42126679885853047
+TUTTU   | C1 M0 RMSE dilim 1 | kod 1.4700885289231767 | denetci 1.4700885289231767
+TUTTU   | C1 M2 RMSE dilim 1 | kod 1.3103855936070175 | denetci 1.3103855936070175
+TUTTU   | C1 M0 RMSE dilim 2 | kod 3.0372242741076416 | denetci 3.0372242741076416
+TUTTU   | C1 M2 RMSE dilim 2 | kod 3.311780500674206 | denetci 3.311780500674206
+TUTTU   | C1 M2 kat (1,10) kosul RMSE | kod 3.4421604873744855 | denetci 3.4421604873744855
+TUTTU   | C1 Lambda | kod -0.033713940777167294 | denetci -0.033713940777167294
+TUTTU   | C isaret sinamasi p | kod 0.0933837890625 | denetci 0.0933837890625
+TUTTU   | C2 beta_T jk alt | kod -0.33378259219018 | denetci -0.33378259219018
+TUTTU   | C2 beta_T jk ust | kod 0.5857810736878977 | denetci 0.5857810736878977
+TUTTU   | C2 beta_V jk alt | kod 0.008881137022957411 | denetci 0.008881137022957411
+TUTTU   | C2 beta_V jk ust | kod 0.253541918892153 | denetci 0.253541918892153
+TUTTU   | C2 beta_D jk alt | kod -0.1513726960208261 | denetci -0.1513726960208261
+TUTTU   | C2 beta_D jk ust | kod 0.1129741270653059 | denetci 0.1129741270653059
+TUTTU   | C1 Lambda jk alt | kod -1.418621684280655 | denetci -1.418621684280655
+TUTTU   | C1 Lambda jk ust | kod 1.3511938027263202 | denetci 1.3511938027263202
+TUTTU   | C disa uzatma sayisi dilim 0 | kod 0.0 | denetci 0.0
+TUTTU   | C disa uzatma sayisi dilim 1 | kod 0.0 | denetci 0.0
+TUTTU   | C disa uzatma sayisi dilim 2 | kod 2.0 | denetci 2.0
+TUTTU   | C sicaklik disarida S(M2) | kod 1.9414870761424432 | denetci 1.9414870761424432
+TUTTU   | C kesisim B1: M0 RMSE dilim 0 | kod 0.7090528303311 | denetci 0.7090528303311
+TUTTU   | C kesisim B1: B1 egrisi RMSE dilim 0 | kod 1.038895048288784 | denetci 1.038895048288784
+TUTTU   | C kesisim B1: M0 RMSE dilim 1 | kod 1.4700885289231767 | denetci 1.4700885289231767
+TUTTU   | C kesisim B1: B1 egrisi RMSE dilim 1 | kod 1.5437098208904623 | denetci 1.5437098208904623
+TUTTU   | C kesisim B1: M0 RMSE dilim 2 | kod 3.1249981303682404 | denetci 3.1249981303682404
+TUTTU   | C kesisim B1: B1 egrisi RMSE dilim 2 | kod 3.560548420597366 | denetci 3.560548420597366
+TUTTU   | 2.7 (a) n dilim 0 | kod 11.0 | denetci 11.0
+TUTTU   | 2.7 (a) M0 RMSE dilim 0 | kod 0.3150941571114754 | denetci 0.3150941571114754
+TUTTU   | 2.7 (a) M2 RMSE dilim 0 | kod 0.4241480225219648 | denetci 0.4241480225219648
+TUTTU   | 2.7 (b) n dilim 0 | kod 11.0 | denetci 11.0
+TUTTU   | 2.7 (b) deney 5 kestirimi RMSE dilim 0 | kod 0.45115221595580696 | denetci 0.45115221595580696
+TUTTU   | 2.7 (a) n dilim 1 | kod 13.0 | denetci 13.0
+TUTTU   | 2.7 (a) M0 RMSE dilim 1 | kod 1.8600836271817023 | denetci 1.8600836271817023
+TUTTU   | 2.7 (a) M2 RMSE dilim 1 | kod 1.5391617925778525 | denetci 1.5391617925778525
+TUTTU   | 2.7 (b) n dilim 1 | kod 13.0 | denetci 13.0
+TUTTU   | 2.7 (b) deney 5 kestirimi RMSE dilim 1 | kod 1.6979909028775626 | denetci 1.6979909028775604
+TUTTU   | 2.7 (a) n dilim 2 | kod 5.0 | denetci 5.0
+TUTTU   | 2.7 (a) M0 RMSE dilim 2 | kod 5.854391716961111 | denetci 5.854391716961111
+TUTTU   | 2.7 (a) M2 RMSE dilim 2 | kod 3.688946007510042 | denetci 3.688946007510042
+TUTTU   | 2.7 (b) n dilim 2 | kod 3.0 | denetci 3.0
+TUTTU   | 2.7 (b) deney 5 kestirimi RMSE dilim 2 | kod 3.7004645147752404 | denetci 3.7004645147752404
+TUTTU   | A buyume.A2 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: A1 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: A2 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: A_etiket | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: B_etiket | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: D1 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: D1_etiket | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C1 karar | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C1 etiket | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: B karar x<=0.10 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: B karar 0.10<x<=0.20 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: B karar x>0.20 | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C2 okuma beta_T | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C2 okuma beta_V | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C2 okuma beta_D | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C2 etiket beta_T | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: C2 etiket beta_V | kod 'karar verilmez' | denetci 'karar verilmez'
+TUTTU   | dizge: birincil | kod '1.25' | denetci '1.25'
+
+toplam 194; tutmayan 0

@@ -1,0 +1,9 @@
+# Dis kayit: 2026-11-26 10:51:56 +0300
+depo: https://github.com/noktaven/doktorasha (herkese acik; yazarin deposu)
+icerik: ikinci-calisma/SAPMA1_LISTE.sha256 (32-Kirkaldy-cozumleme/cikti/sapma1/dondurma/LISTE.sha256 ile bayt bayt ayni) ve README.md'ye bir bolum
+commit (liste): 440851b384565c595337cd130bf837140c73aec4 2026-11-26T07:51:52Z
+commit (README): 9309a903e8c6b016b961d71294054cb3b95b1ceb 2026-11-26T07:51:54Z
+GitHub'in itme kaydi (pushed_at, UTC): 2026-11-26T07:51:54Z
+GitHub'daki listenin SHA-256'si: bf07c8be6cc067fef9a5287e889ba72aaf641069f0145fc6e0aef31511c62865
+yereldeki: bf07c8be6cc067fef9a5287e889ba72aaf641069f0145fc6e0aef31511c62865
+depoda verinin ve calismanin adi gecmez (Kararlar 36); dosya adlari notr

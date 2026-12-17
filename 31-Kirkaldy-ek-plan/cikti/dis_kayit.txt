@@ -1,0 +1,9 @@
+# Dis kayit: 2026-11-26 10:10:08 +0300
+depo: https://github.com/noktaven/doktorasha (herkese acik; yazarin deposu)
+icerik: ikinci-calisma/EK_PLAN_LISTE.sha256 (31-Kirkaldy-ek-plan/cikti/dondurma/LISTE.sha256 ile bayt bayt ayni) ve README.md'ye bir bolum
+commit (liste): 22bf309c8c3a43585712842e04898d17121cddef 2026-11-26T07:10:04Z
+commit (README): 00b8078a45b04e7c279ea767f1cb662b8714e064 2026-11-26T07:10:06Z
+GitHub'in itme kaydi (pushed_at, UTC): 2026-11-26T07:10:06Z
+GitHub'daki listenin SHA-256'si: 0dd60a06221766bc36cf1ee6cb76bf887c223888fac332be29a7b7620c5e7b07
+yereldeki: 0dd60a06221766bc36cf1ee6cb76bf887c223888fac332be29a7b7620c5e7b07
+depoda verinin ve calismanin adi gecmez (Kararlar 36); dosya adlari notr

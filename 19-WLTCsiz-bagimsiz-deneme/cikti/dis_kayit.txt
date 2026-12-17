@@ -1,0 +1,26 @@
+# Dondurma listesinin dış kaydı: 2026-11-20 07:19:48 +0300
+depo: https://github.com/noktaven/doktorasha (herkese açık; yazarın deposu)
+içerik: LISTE.sha256 (C:\WLTCsiz-bagimsiz-deneme\dondurma\LISTE.sha256 ile bayt bayt aynı) ve README.md
+commit: d1f0aae37db69d15e455eeaddb45fd8010b4cf34  (commit saati, yerelden ayarlanabilir: 2026-11-20T04:18:50Z)
+GitHub'ın itme kaydı (pushedAt, UTC): 2026-11-20T04:19:22Z
+GitHub'daki LISTE.sha256'nın SHA-256'sı: f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17
+yereldeki: f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17
+
+# Sınama öncesi kayıt (Kararlar 29, ek): 2026-11-20 07:52:36 +0300
+depo: https://github.com/noktaven/doktorasha
+içerik: SINAMA_ONCESI_KAYIT.sha256 (cikti\sinama_oncesi_kayit\SINAMA_ONCESI_KAYIT.sha256 ile bayt bayt aynı); README.md'ye bölüm eklendi
+listedeki dosyalar (kopyaları cikti\sinama_oncesi_kayit\ altında): LISTE.sha256, Kararlar.md (30. ve 31. maddelerle), yonetici-istemleri.md, on_denetim_betigi_hash.txt, sinama_hazirla.py, bicim_on_denetim.py, sinama_calistir.sh
+commit (liste): d89f94aa543b1296140fe6e7c7bd422d32ac7b38  (GitHub API ile oluşturuldu; commit saati GitHub'ın: 2026-11-20T04:52:23Z)
+commit (README): c18c63e14c5f43daa1e881173e4c602e5ebfb8dc  (2026-11-20T04:52:24Z)
+GitHub'ın itme kaydı (pushedAt, UTC): 2026-11-20T04:52:25Z
+GitHub'daki SINAMA_ONCESI_KAYIT.sha256'nın SHA-256'sı: 4ef3b8fbb6b8c0b659b9f6883df6078e5234f591a8bb51c9c99d84ab7a089d13
+yereldeki: 4ef3b8fbb6b8c0b659b9f6883df6078e5234f591a8bb51c9c99d84ab7a089d13
+bu kayıt yazılırken 19\veri\sinama_olcum.csv, cikti\sinama\ ve cikti\ILK_SINAMA_degismez.log yoktu
+
+# Sınama öncesi kayıt, ek (hazırlık betiğinin 2. sürümü): 2026-11-20 07:54:59 +0300
+içerik: SINAMA_ONCESI_KAYIT_EK.sha256 (cikti\sinama_oncesi_kayit\ altındakiyle bayt bayt aynı): SINAMA_ONCESI_KAYIT.sha256, sinama_hazirla_surum1_durdu.log, sinama_hazirla_surum2.py
+neden: ilk sürüm kendi yol denetiminde durdu, dosya yazmadı (pandas 2.2.3'ün varsayılan okuyucusu ondalıkların son hanesini değiştiriyor; 2. sürüm float_precision="round_trip" ile okur)
+GitHub'ın itme kaydı (pushedAt, UTC): 2026-11-20T04:54:58Z
+GitHub'daki ekin SHA-256'sı: 54c65bbc671e86a1604167e08f193ef01ecf2265472d28a56d401130fe534aa1
+yereldeki: 54c65bbc671e86a1604167e08f193ef01ecf2265472d28a56d401130fe534aa1
+bu kayıt yazılırken 19\veri\sinama_olcum.csv yoktu

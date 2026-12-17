@@ -1,0 +1,28 @@
+dosya,zaman,sinif,sha256
+dondurulmus_R_10s_soc50_ilk.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),e846b861a7585d11e1d25b17d4c3436ac8ae3b06ce46a49bd5dce8407fbeb3e0
+dondurulmus_R_1s_soc30_ilk.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),ddc2f40cc141e83d71527b159f6e64cfd5a6716ab586368477317b0f21c4f80c
+dondurulmus_R_1s_soc50_ilk.json,2026-11-17 23:21:28,"a ana (+ b önceden ikincil: B3_uc, D2f_iki_yol, B2_dch aynı dosyada)",e47f72d27d3c8aad2df1928afec5d5c0c01429c3e7603552c0f8106244a07b0d
+dondurulmus_R_1s_soc50_ilk_takvimsiz.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),4a1570d39530fd48655e97f1d5d91967173a3345ea4052aa3bf7816516e31e13
+dondurulmus_R_1s_soc50_saglam.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),f3e8897eeecc9e42d1aca5d3dda26f18f4081cfc0cb8688c7cd377f0ab8d0032
+dondurulmus_R_1s_soc70_ilk.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),af401202d094aaeaa0311aa2ad93b577e6c02988f1c0ca601da3a617c19e5c89
+dondurulmus_Rd_1s_soc50_ilk.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),72c895652c3e0f1549c10d7d8104dc3009ffdedb0870db22e18534e02e1bae18
+dondurulmus_VERI_cift.json,2026-11-17 23:46:49,"d sonradan (veri duyarlılığı, G3)",9e913b5aa6401f95bc27bd3804e26bc3f059b67b50a3d6ad3ca0000935902c3a
+dondurulmus_VERI_hepsi.json,2026-11-17 23:46:49,"d sonradan (veri duyarlılığı, G3)",ca450761505c7f0a32784dc15b8f2c13ce2f3824479ae0562c2be1dd4f9ef5c7
+dondurulmus_VERI_r0ort2.json,2026-11-17 23:46:48,"d sonradan (veri duyarlılığı, G3)",46a46fbe670e29ad8aeec9de0be0be09bbabb1bfee4c72547fe5d36fe290d65c
+dondurulmus_VERI_tduz.json,2026-11-17 23:46:49,"d sonradan (veri duyarlılığı, G3)",ce7d618e75d920893ff74dd4612a5e2b91d01c3b08753591150ccd488eb5649f
+dondurulmus_Z_ref_soc50_ilk.json,2026-11-17 23:25:24,c önceden belirlenmiş duyarlılık (ana sınamadan sonra donduruldu),0bb441c38f4ebf122bba4084b1059f252d33d0126b380d9aa061e63a76780fa7
+ek_taban_R_10s_soc50_ilk.json,2026-11-17 23:25:25,taban (ana sınamadan sonra eklendi),fda6213f31b57a5a30537476b9330fe9ba18fa503222bdc68150f756db57d548
+ek_taban_R_1s_soc30_ilk.json,2026-11-17 23:25:25,taban (ana sınamadan sonra eklendi),e0bcaaec254b206c4c54912dfe2827b3ae85e39b26c87e3ccc87149447e7b6a1
+ek_taban_R_1s_soc50_ilk.json,2026-11-17 23:23:58,taban (ana sınamadan sonra eklendi),d9519572711aa0ea9ff4abf13852512285d9e74ff18576d7277301f4e7966478
+ek_taban_R_1s_soc50_ilk_takvimsiz.json,2026-11-17 23:25:25,taban (ana sınamadan sonra eklendi),fabd24d8c9daee06b43dc21da696628a6b5e814cf2d4c6978fb39eb614b1ff48
+ek_taban_R_1s_soc50_saglam.json,2026-11-17 23:25:26,taban (ana sınamadan sonra eklendi),56fce006d50b136a8135464fa4e4f063d972635e38f3208bc60c615bbadab4ed
+ek_taban_R_1s_soc70_ilk.json,2026-11-17 23:25:25,taban (ana sınamadan sonra eklendi),8b0226807aa3f128ece7ddc4032a39de71d63456dfde7c535a64b4e753159cb0
+ek_taban_Rd_1s_soc50_ilk.json,2026-11-17 23:25:25,taban (ana sınamadan sonra eklendi),d0f9bf9f6f810cd0cf6cb150c38769d2900e64fac97610eb5238b504aa72a97a
+ek_taban_VERI_cift.json,2026-11-17 23:46:49,taban (ana sınamadan sonra eklendi),6993dc83513beb63ca9bed6d693e9e0104243492c8b1e093e55b39e770d24b9e
+ek_taban_VERI_hepsi.json,2026-11-17 23:46:49,taban (ana sınamadan sonra eklendi),0de0ee4f6a89ced61196aa7e540706c6bda05e778aba393cff02f2711dfe4c09
+ek_taban_VERI_r0ort2.json,2026-11-17 23:46:49,taban (ana sınamadan sonra eklendi),1da4fa7319e78f10368497074af8b2328afb72a569419b1c953ad28e66abeb1a
+ek_taban_VERI_tduz.json,2026-11-17 23:46:49,taban (ana sınamadan sonra eklendi),69bc0bc52059b3134e37c414c843a57195907973e0cbabf9026899de92d03c59
+ek_taban_Z_ref_soc50_ilk.json,2026-11-17 23:25:25,taban (ana sınamadan sonra eklendi),aa351deefc07eca268d21cdab4d5c2eb5ee71c3f3bfe790a25a0bca0f08a9e81
+fischer_taban.json,2026-11-17 23:44:48,taban (d sonradan),73abc55f767e07bedeb423a868dfc0d157c5b38df708b212c85335348812f2f5
+secim_kurali.txt,,"seçim kuralı (CV'den önce, 23:15:55)",bbb68e282d548206c04a5fa7370b0cfebd4602eb0b850f50c9a80ce240f6380b
+wltc_sina_ILK_SINAMA_degismez.log,,ilk WLTC sınaması çıktısı (23:22:32),53b9655689c9e505d4f8350a70c7494ba04a6de2a5e547ac1ee8d926298bcc34

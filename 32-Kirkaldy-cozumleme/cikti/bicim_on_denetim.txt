@@ -1,0 +1,15 @@
+BICIM ON DENETIMI (ana plan 8.3). Yalniz GECTI/KALDI, sayim ve yer; direnc hesaplanip yazilmaz.
+hucre (ozet dosyasi bulunan): 40; 25 darbeli GITT testi: 265
+
+  O1 GECTI: 40 hucrenin ozet dosyasi okunuyor; set numaralari 0'dan birer artiyor, yinelenmiyor; set sayisi C/10 dosya sayisini tutuyor; dosya adindaki sicaklik plandaki kosul tablosunu tutuyor -- gecen hucre 40/40; beklenmeyen hucre 0; sicakligi tabloyu tutmayan hucre 0
+  O2 GECTI: Her cift sette 25 darbeli GITT dosyasi var (deney basina 63, 42, 56, 40, 64; toplam 265); her uzun testin C/10 kapasitesi sonlu -- test sayisi 1: 63, 2,2: 42, 3: 56, 4: 40, 5: 64; toplam 265; cift sette eksik dosya 0; ozette karsiligi olmayan ya da tek setteki dosya 0; C/10'u sonlu olmayan test 0
+  O3 GECTI: Her testte baskin grup (eksi, 0,5C, sinif ici) ve 25 darbe -- gecen test 265/265; birden cok parcali test 0
+  O4 GECTI: Her darbede hemen onceki ornek akimsiz, 1 s noktasinda (+-0,05 s) darbe ornegi var ve gerilim bu iki ornekte sonlu -- 6625/6625 (bilgi: 10 s noktasinda ornegi olan darbe 6608/6625)
+  O5 GECTI: Eksi zaman adimi bulunan test sayisi 2 -- bulunan 2
+      deney 5, hucre C, RPT12: 1 adim; yer: 24. ve 25. darbeler arasinda
+      deney 5, hucre E, RPT12: 1 adim; yer: 24. ve 25. darbeler arasinda
+  O6 GECTI: AP 3.5'teki (i) ya da (ii) durumu bulunan test yok -- bulunan 0 ((i): 0, (ii): 0)
+  O7 GECTI: O5'teki testler disinda, R50'yi kusatan ikinci darbeden once tam olmayan darbesi bulunan test yok -- bulunan 0; kusatan darbesi belirlenemeyen (C/10 sonlu degil ya da %50 25 darbe icinde degil) test 0
+  O8 GECTI: O5'teki testler disinda, R50'yi kusatan ikinci darbeden onceki darbelerin darbe ici yukunun ortancasi 190-210 mAh icinde -- darbe 2975; en kucuk 200.0, ortanca 200.0, en buyuk 200.0 mAh; 190-210 disinda 0
+
+SONUC: GECTI (butun maddeler)

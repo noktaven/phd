@@ -1,0 +1,91 @@
+ilk kuralla direnci gecersiz cikan darbe (en az bir surede): 14
+teshis2'nin oran istatistiginde paydasi 0 olan (V[a] = V[a-2]) darbe: 0
+
+deney 5 hucre A RPT4 darbe 1: gecis kayitli; ilk kuralla gecersiz: 1s, 10s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.749 V; dinlenme ornegi (a-1) gerilimi 3.7886, a-2 4.1759, ilk darbe ornegi 3.7953 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 2: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.698 V; dinlenme ornegi (a-1) gerilimi 3.7063, a-2 4.1125, ilk darbe ornegi 3.7066 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 3: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.643 V; dinlenme ornegi (a-1) gerilimi 3.6744, a-2 4.0917, ilk darbe ornegi 3.6769 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 4: gecis kayitli; ilk kuralla gecersiz: 1s, 10s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.583 V; dinlenme ornegi (a-1) gerilimi 3.6645, a-2 4.0778, ilk darbe ornegi 3.6619 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 5: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.572 V; dinlenme ornegi (a-1) gerilimi 3.6192, a-2 4.0452, ilk darbe ornegi 3.6257 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 6: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.503 V; dinlenme ornegi (a-1) gerilimi 3.5503, a-2 3.9994, ilk darbe ornegi 3.5497 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 7: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.449 V; dinlenme ornegi (a-1) gerilimi 3.5300, a-2 3.9527, ilk darbe ornegi 3.5266 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 8: gecis kayitli; ilk kuralla gecersiz: 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.335 V; dinlenme ornegi (a-1) gerilimi 3.4059, a-2 3.9076, ilk darbe ornegi 3.4097 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 9: gecis kayitli; ilk kuralla gecersiz: 10s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.137 V; dinlenme ornegi (a-1) gerilimi 3.3152, a-2 3.8629, ilk darbe ornegi 3.3172 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 10: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.395 V; dinlenme ornegi (a-1) gerilimi 3.4303, a-2 3.8220, ilk darbe ornegi 3.4302 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 11: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.329 V; dinlenme ornegi (a-1) gerilimi 3.3691, a-2 3.7799, ilk darbe ornegi 3.3699 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 12: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.293 V; dinlenme ornegi (a-1) gerilimi 3.3197, a-2 3.7364, ilk darbe ornegi 3.3207 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 14: gecis kayitli; ilk kuralla gecersiz: 1s, 10s, 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.215 V; dinlenme ornegi (a-1) gerilimi 3.2762, a-2 3.6589, ilk darbe ornegi 3.2785 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+deney 5 hucre A RPT4 darbe 15: gecis kayitli; ilk kuralla gecersiz: 01s; darbe suresi 288.2 s, ornek 2884; darbe icinde en dusuk gerilim 3.171 V; dinlenme ornegi (a-1) gerilimi 3.2473, a-2 3.6242, ilk darbe ornegi 3.2472 V; duzeltilmis kuralla: 1s tanimli, 10s tanimli, 01s tanimli
+
+== deney 5 hucre A RPT4, ham ornekler (darbe 11, 12, 13; ilk 13 ornek ve 10 s cevresi)
+-- darbe 11
+  j=-5  t-t0=-0.4420 s  V=3.7799  I=0.0 mA
+  j=-4  t-t0=-0.3420 s  V=3.7799  I=0.0 mA
+  j=-3  t-t0=-0.2420 s  V=3.7799  I=0.0 mA
+  j=-2  t-t0=-0.1420 s  V=3.7799  I=0.0 mA
+  j=-1  t-t0=-0.0020 s  V=3.3691  I=0.0 mA
+  j=+0  t-t0=+0.0000 s  V=3.3699  I=-2498.4 mA
+  j=+1  t-t0=+0.1000 s  V=3.3724  I=-2498.4 mA
+  j=+2  t-t0=+0.2000 s  V=3.3713  I=-2499.0 mA
+  j=+3  t-t0=+0.3000 s  V=3.3701  I=-2498.8 mA
+  j=+4  t-t0=+0.4000 s  V=3.3760  I=-2499.4 mA
+  j=+5  t-t0=+0.5000 s  V=3.3752  I=-2499.2 mA
+  j=+6  t-t0=+0.6000 s  V=3.3761  I=-2498.8 mA
+  j=+7  t-t0=+0.7000 s  V=3.3783  I=-2498.6 mA
+  j=+8  t-t0=+0.8000 s  V=3.3816  I=-2499.0 mA
+  j=+9  t-t0=+0.9000 s  V=3.3836  I=-2499.4 mA
+  j=+10  t-t0=+1.0000 s  V=3.3837  I=-2499.2 mA
+  j=+11  t-t0=+1.1000 s  V=3.3833  I=-2498.6 mA
+  j=+12  t-t0=+1.2000 s  V=3.3833  I=-2499.2 mA
+  j=+98  t-t0=+9.8000 s  V=3.3862  I=-2499.0 mA
+  j=+99  t-t0=+9.9000 s  V=3.3856  I=-2499.6 mA
+  j=+100  t-t0=+10.0000 s  V=3.3853  I=-2499.2 mA
+  j=+101  t-t0=+10.1000 s  V=3.3853  I=-2498.6 mA
+  j=+102  t-t0=+10.2000 s  V=3.3850  I=-2499.4 mA
+-- darbe 12
+  j=-5  t-t0=-0.4400 s  V=3.7364  I=0.0 mA
+  j=-4  t-t0=-0.3400 s  V=3.7365  I=0.0 mA
+  j=-3  t-t0=-0.2400 s  V=3.7364  I=0.0 mA
+  j=-2  t-t0=-0.1400 s  V=3.7364  I=0.0 mA
+  j=-1  t-t0=-0.0020 s  V=3.3197  I=0.0 mA
+  j=+0  t-t0=+0.0000 s  V=3.3207  I=-2499.4 mA
+  j=+1  t-t0=+0.1000 s  V=3.3338  I=-2498.4 mA
+  j=+2  t-t0=+0.2000 s  V=3.3330  I=-2497.8 mA
+  j=+3  t-t0=+0.3000 s  V=3.3349  I=-2499.2 mA
+  j=+4  t-t0=+0.4000 s  V=3.3382  I=-2499.2 mA
+  j=+5  t-t0=+0.5000 s  V=3.3401  I=-2499.0 mA
+  j=+6  t-t0=+0.6000 s  V=3.3408  I=-2499.6 mA
+  j=+7  t-t0=+0.7000 s  V=3.3404  I=-2499.2 mA
+  j=+8  t-t0=+0.8000 s  V=3.3429  I=-2498.8 mA
+  j=+9  t-t0=+0.9000 s  V=3.3416  I=-2499.6 mA
+  j=+10  t-t0=+1.0000 s  V=3.3399  I=-2498.6 mA
+  j=+11  t-t0=+1.1000 s  V=3.3408  I=-2499.6 mA
+  j=+12  t-t0=+1.2000 s  V=3.3400  I=-2499.2 mA
+  j=+98  t-t0=+9.8000 s  V=3.3238  I=-2499.0 mA
+  j=+99  t-t0=+9.9000 s  V=3.3225  I=-2498.2 mA
+  j=+100  t-t0=+10.0000 s  V=3.3229  I=-2498.0 mA
+  j=+101  t-t0=+10.1000 s  V=3.3224  I=-2498.6 mA
+  j=+102  t-t0=+10.2000 s  V=3.3227  I=-2499.6 mA
+-- darbe 13
+  j=-5  t-t0=-0.4400 s  V=3.6952  I=0.0 mA
+  j=-4  t-t0=-0.3400 s  V=3.6951  I=0.0 mA
+  j=-3  t-t0=-0.2400 s  V=3.6952  I=0.0 mA
+  j=-2  t-t0=-0.1400 s  V=3.6952  I=0.0 mA
+  j=-1  t-t0=-0.0020 s  V=3.2992  I=0.0 mA
+  j=+0  t-t0=+0.0000 s  V=3.3001  I=-2498.4 mA
+  j=+1  t-t0=+0.1000 s  V=3.2869  I=-2498.6 mA
+  j=+2  t-t0=+0.2000 s  V=3.2857  I=-2498.8 mA
+  j=+3  t-t0=+0.3000 s  V=3.2886  I=-2498.2 mA
+  j=+4  t-t0=+0.4000 s  V=3.2925  I=-2498.6 mA
+  j=+5  t-t0=+0.5000 s  V=3.2889  I=-2498.6 mA
+  j=+6  t-t0=+0.6000 s  V=3.2917  I=-2499.2 mA
+  j=+7  t-t0=+0.7000 s  V=3.2905  I=-2500.0 mA
+  j=+8  t-t0=+0.8000 s  V=3.2937  I=-2497.6 mA
+  j=+9  t-t0=+0.9000 s  V=3.2957  I=-2499.4 mA
+  j=+10  t-t0=+1.0000 s  V=3.2937  I=-2499.4 mA
+  j=+11  t-t0=+1.1000 s  V=3.2920  I=-2498.8 mA
+  j=+12  t-t0=+1.2000 s  V=3.2946  I=-2498.4 mA
+  j=+98  t-t0=+9.8000 s  V=3.2872  I=-2499.0 mA
+  j=+99  t-t0=+9.9000 s  V=3.2882  I=-2498.4 mA
+  j=+100  t-t0=+10.0000 s  V=3.2877  I=-2498.8 mA
+  j=+101  t-t0=+10.1000 s  V=3.2889  I=-2499.4 mA
+  j=+102  t-t0=+10.2000 s  V=3.2886  I=-2498.8 mA

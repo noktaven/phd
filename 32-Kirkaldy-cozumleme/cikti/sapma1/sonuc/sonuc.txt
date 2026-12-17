@@ -1,0 +1,120 @@
+IKINCI CALISMA: CALISTIRMADAN SONRA DUZELTILDI (SAPMA 1: dinlenme ornegi kurali; ek kosul: gerilim dusmuyorsa direnc tanimsiz)
+Ilk calistirmanin ciktisi cikti/sonuc/ altinda oldugu gibi durur; gerekce sapma/sapma-1.md.
+Planlar: ana plan (AP) ve ek plan (EP). Sayilarin tamami sonuc.json'da.
+
+=== OLCU: ana (R50, 1 s (ana olcu)) ===
+hucre 40; set 0 disi nokta 224; R0'i tanimsiz oldugu icin dusen hucre 0; z'si tanimsiz oldugu icin atlanan test 1
+-- A (AP 4): esit kayipta kosullar arasi fark
+  L=0.05: K=15 N=40 sigma_w=0.0059 sigma_b=0.0190 r=3.196 [2.286; 4.219] r_d=3.135 F=26.978 p=0.0001 Holm p=0.0003
+  L=0.10: K=13 N=36 sigma_w=0.0355 sigma_b=0.0245 r=0.688 [0.469; 3.086] r_d=0.319 F=1.267 p=0.2680 Holm p=0.2680
+  L=0.15: K=10 N=26 sigma_w=0.0296 sigma_b=0.0439 r=1.486 [0.836; 5.776] r_d=1.344 F=6.148 p=0.0016 Holm p=0.0032
+  L=0.20: K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 [2.587; 11.258] r_d=6.784 F=131.637 p=0.0001
+  L=0.25: K=3 N=6 sigma_w=0.0192 sigma_b=0.0497 r=2.594 [0.000; 3.042] r_d=2.496 F=13.462 p=0.0697 (betimsel)
+  L=0.30: K=2 N=4 sigma_w=0.0323 sigma_b=0.0185 r=0.572 [0.000; 0.572] r_d=0.000 F=0.655 p=0.6672 (betimsel)
+  A1 (L=0.20): gosterildi; Soru A etiketi (AP 9): kismen: fark gosterildi, buyume gosterilmedi
+  buyume: K_S=7 r_S(0.05..0.20)=4.071, 0.608, 3.760, 6.814 D=6.206 [-5.155; 17.567] -> A2: gosterilmedi; ilk uzun testte gecmis hucre (0.05/0.10/0.20): 16/6/0
+-- B (AP 5): disarida tutulan kosullarda tek egri
+  x<=0.10: n=77 K_s=13 RMSE=4.44% F=3.64% F'=3.69% Q=1.221 Q'=1.204 [0.254; 5.707] -> karar yok
+  0.10<x<=0.20: n=101 K_s=13 RMSE=7.13% F=2.76% F'=2.83% Q=2.578 Q'=2.519 [0.448; 14.150] -> karar yok
+  x>0.20: n=24 K_s=7 RMSE=11.77% F=1.95% F'=2.08% Q=6.047 Q'=5.652 [2.107; 15.163] -> asiyor
+  Soru B etiketi (x>0.20): yinelendi; ortak kume 202/224; egri otesi 6
+  B2 (betimsel): x<=0.10: n=14 RMSE=8.42% Q'=1.030; 0.10<x<=0.20: n=14 RMSE=3.18% Q'=2.800; x>0.20: n=1 RMSE=9.87% Q'=7.518
+-- C (EP 2): stres etkenli model
+  kosul disarida, dilim RMSE (%) ve S: M0: 4.45, 6.85, 10.17 S=7.16; M1: 4.49, 7.68, 12.13 S=8.10; M2: 4.30, 7.01, 11.22 S=7.51; M3: 4.21, 7.47, 11.31 S=7.66
+  C1: Lambda=0.048 [-0.463; 0.559] -> karar yok (kararsiz)
+  C2 beta_T: 0.922 [-1.206; 3.049] -> sifirdan ayrilamadi (kararsiz)
+  C2 beta_V: 0.423 [-0.197; 1.044] -> sifirdan ayrilamadi (kararsiz)
+  C2 beta_D: -0.170 [-0.634; 0.293] -> sifirdan ayrilamadi
+  isaret sinamasi: K_d=15 eksi=9 p=0.2879; disa uzatma noktasi (ana tur, dilime gore): [0, 0, 0]
+-- D (EP 3): direnc olcutlu omur sonu
+  1.25 R0: ulasan 24 sansurlu 16 K=10 ort. x araligi 0.130-0.217 SD kosul 0.0288 SD es hucre 0.0330 oran 0.875 p=0.1983 (yalniz tam kosullar K=4: p=0.0099) tek egri esigi 0.182
+  1.5 R0: ulasan 11 sansurlu 29 K=4 ort. x araligi 0.188-0.300 SD kosul 0.0546 SD es hucre 0.0279 oran 1.959 p=0.0208 (yalniz tam kosullar K=2: p=tanimsiz) tek egri esigi 0.302
+  D1: birincil esik 1.5 -> gosterildi (uyumlu)
+
+=== OLCU: S1 (12. darbenin 1 s direnci (ana plan)) -- duyarlilik, karar verilmez ===
+hucre 40; set 0 disi nokta 224; R0'i tanimsiz oldugu icin dusen hucre 0; z'si tanimsiz oldugu icin atlanan test 1
+-- A (AP 4): esit kayipta kosullar arasi fark
+  L=0.05: K=15 N=40 sigma_w=0.0056 sigma_b=0.0196 r=3.509 [2.495; 4.608] r_d=3.453 F=32.602 p=0.0001
+  L=0.10: K=13 N=36 sigma_w=0.0354 sigma_b=0.0241 r=0.681 [0.461; 3.116] r_d=0.304 F=1.240 p=0.2747
+  L=0.15: K=10 N=26 sigma_w=0.0299 sigma_b=0.0443 r=1.482 [0.831; 5.253] r_d=1.340 F=6.104 p=0.0018
+  L=0.20: K=7 N=18 sigma_w=0.0140 sigma_b=0.0983 r=7.015 [2.715; 11.096] r_d=6.986 F=139.236 p=0.0001
+  L=0.25: K=3 N=6 sigma_w=0.0202 sigma_b=0.0499 r=2.466 [0.000; 2.985] r_d=2.362 F=12.160 p=0.0665 (betimsel)
+  L=0.30: K=2 N=4 sigma_w=0.0338 sigma_b=0.0189 r=0.559 [0.000; 0.559] r_d=0.000 F=0.626 p=0.6702 (betimsel)
+  A1 (L=0.20): karar verilmez; Soru A etiketi (AP 9): karar verilmez
+  buyume: K_S=7 r_S(0.05..0.20)=4.556, 0.598, 3.726, 7.015 D=6.417 [-4.798; 17.632] -> A2: karar verilmez; ilk uzun testte gecmis hucre (0.05/0.10/0.20): 16/6/0
+-- B (AP 5): disarida tutulan kosullarda tek egri
+  x<=0.10: n=77 K_s=13 RMSE=4.45% F=3.62% F'=3.67% Q=1.229 Q'=1.212 [0.241; 6.099] -> karar verilmez
+  0.10<x<=0.20: n=101 K_s=13 RMSE=7.12% F=2.77% F'=2.83% Q=2.572 Q'=2.513 [0.443; 14.270] -> karar verilmez
+  x>0.20: n=24 K_s=7 RMSE=11.70% F=1.95% F'=2.08% Q=6.008 Q'=5.615 [2.156; 14.625] -> karar verilmez
+  Soru B etiketi (x>0.20): karar verilmez; ortak kume 202/224; egri otesi 6
+  B2 (betimsel): x<=0.10: n=14 RMSE=8.37% Q'=1.028; 0.10<x<=0.20: n=14 RMSE=3.22% Q'=2.870; x>0.20: n=1 RMSE=9.91% Q'=7.251
+-- C (EP 2): stres etkenli model
+  kosul disarida, dilim RMSE (%) ve S: M0: 4.46, 6.85, 10.11 S=7.14; M1: 4.50, 7.67, 12.06 S=8.08; M2: 4.29, 7.01, 11.16 S=7.49; M3: 4.19, 7.48, 11.24 S=7.64
+  C1: Lambda=0.048 [-0.473; 0.568] -> karar verilmez (karar verilmez)
+  C2 beta_T: 0.906 [-1.222; 3.034] -> karar verilmez (karar verilmez)
+  C2 beta_V: 0.422 [-0.193; 1.036] -> karar verilmez (karar verilmez)
+  C2 beta_D: -0.167 [-0.634; 0.301] -> karar verilmez
+  isaret sinamasi: K_d=15 eksi=9 p=0.2825; disa uzatma noktasi (ana tur, dilime gore): [0, 0, 0]
+-- D (EP 3): direnc olcutlu omur sonu
+  1.25 R0: ulasan 24 sansurlu 16 K=10 ort. x araligi 0.130-0.216 SD kosul 0.0288 SD es hucre 0.0330 oran 0.872 p=0.2075 (yalniz tam kosullar K=4: p=0.0130) tek egri esigi 0.182
+  1.5 R0: ulasan 11 sansurlu 29 K=4 ort. x araligi 0.189-0.301 SD kosul 0.0550 SD es hucre 0.0281 oran 1.960 p=0.0207 (yalniz tam kosullar K=2: p=tanimsiz) tek egri esigi 0.303
+  D1: birincil esik 1.5 -> karar verilmez (karar verilmez)
+
+=== OLCU: S2 (R50, 10 s (ana plan)) -- duyarlilik, karar verilmez ===
+hucre 40; set 0 disi nokta 224; R0'i tanimsiz oldugu icin dusen hucre 0; z'si tanimsiz oldugu icin atlanan test 1
+-- A (AP 4): esit kayipta kosullar arasi fark
+  L=0.05: K=15 N=40 sigma_w=0.0062 sigma_b=0.0215 r=3.449 [2.004; 5.441] r_d=3.392 F=32.440 p=0.0001
+  L=0.10: K=13 N=36 sigma_w=0.0312 sigma_b=0.0250 r=0.800 [0.458; 3.761] r_d=0.518 F=1.655 p=0.1277
+  L=0.15: K=10 N=26 sigma_w=0.0261 sigma_b=0.0460 r=1.761 [1.159; 5.293] r_d=1.643 F=8.593 p=0.0003
+  L=0.20: K=7 N=18 sigma_w=0.0142 sigma_b=0.0932 r=6.561 [3.229; 10.754] r_d=6.530 F=115.364 p=0.0001
+  L=0.25: K=3 N=6 sigma_w=0.0195 sigma_b=0.0673 r=3.448 [0.000; 4.247] r_d=3.375 F=23.780 p=0.0653 (betimsel)
+  L=0.30: K=2 N=4 sigma_w=0.0318 sigma_b=0.0293 r=0.921 [0.000; 0.921] r_d=0.590 F=1.695 p=0.3310 (betimsel)
+  A1 (L=0.20): karar verilmez; Soru A etiketi (AP 9): karar verilmez
+  buyume: K_S=7 r_S(0.05..0.20)=4.664, 0.601, 3.666, 6.561 D=5.960 [-4.818; 16.737] -> A2: karar verilmez; ilk uzun testte gecmis hucre (0.05/0.10/0.20): 16/6/0
+-- B (AP 5): disarida tutulan kosullarda tek egri
+  x<=0.10: n=77 K_s=13 RMSE=4.04% F=3.21% F'=3.25% Q=1.260 Q'=1.243 [0.256; 6.049] -> karar verilmez
+  0.10<x<=0.20: n=101 K_s=13 RMSE=6.50% F=2.37% F'=2.43% Q=2.738 Q'=2.675 [0.653; 10.963] -> karar verilmez
+  x>0.20: n=24 K_s=7 RMSE=11.74% F=1.90% F'=2.03% Q=6.186 Q'=5.782 [3.096; 10.798] -> karar verilmez
+  Soru B etiketi (x>0.20): karar verilmez; ortak kume 202/224; egri otesi 6
+  B2 (betimsel): x<=0.10: n=14 RMSE=7.35% Q'=1.032; 0.10<x<=0.20: n=14 RMSE=3.27% Q'=3.567; x>0.20: n=1 RMSE=12.86% Q'=7.439
+-- C (EP 2): stres etkenli model
+  kosul disarida, dilim RMSE (%) ve S: M0: 4.07, 6.28, 10.10 S=6.82; M1: 4.09, 7.13, 11.51 S=7.57; M2: 3.96, 6.70, 11.08 S=7.25; M3: 3.72, 7.20, 11.00 S=7.31
+  C1: Lambda=0.061 [-0.588; 0.711] -> karar verilmez (karar verilmez)
+  C2 beta_T: 0.451 [-1.368; 2.271] -> karar verilmez (karar verilmez)
+  C2 beta_V: 0.298 [-0.223; 0.818] -> karar verilmez (karar verilmez)
+  C2 beta_D: -0.251 [-0.710; 0.207] -> karar verilmez
+  isaret sinamasi: K_d=15 eksi=9 p=0.3710; disa uzatma noktasi (ana tur, dilime gore): [0, 0, 0]
+-- D (EP 3): direnc olcutlu omur sonu
+  1.25 R0: ulasan 26 sansurlu 14 K=9 ort. x araligi 0.132-0.210 SD kosul 0.0251 SD es hucre 0.0273 oran 0.918 p=0.0571 (yalniz tam kosullar K=7: p=0.0001) tek egri esigi 0.174
+  1.5 R0: ulasan 11 sansurlu 29 K=4 ort. x araligi 0.191-0.274 SD kosul 0.0418 SD es hucre 0.0187 oran 2.240 p=0.0091 (yalniz tam kosullar K=2: p=tanimsiz) tek egri esigi 0.270
+  D1: birincil esik 1.5 -> karar verilmez (karar verilmez)
+
+=== OLCU: S3 (R50, 0,1 s (ek plan)) -- duyarlilik, karar verilmez ===
+hucre 40; set 0 disi nokta 224; R0'i tanimsiz oldugu icin dusen hucre 0; z'si tanimsiz oldugu icin atlanan test 1
+-- A (AP 4): esit kayipta kosullar arasi fark
+  L=0.05: K=15 N=40 sigma_w=0.0063 sigma_b=0.0185 r=2.950 [2.242; 3.745] r_d=2.883 F=23.010 p=0.0001
+  L=0.10: K=13 N=36 sigma_w=0.0370 sigma_b=0.0255 r=0.689 [0.492; 3.069] r_d=0.320 F=1.323 p=0.2252
+  L=0.15: K=10 N=26 sigma_w=0.0307 sigma_b=0.0427 r=1.388 [0.717; 6.051] r_d=1.235 F=5.417 p=0.0033
+  L=0.20: K=7 N=18 sigma_w=0.0141 sigma_b=0.0791 r=5.600 [2.120; 10.481] r_d=5.564 F=88.647 p=0.0001
+  L=0.25: K=3 N=6 sigma_w=0.0184 sigma_b=0.0414 r=2.248 [0.000; 2.928] r_d=2.133 F=10.103 p=0.0686 (betimsel)
+  L=0.30: K=2 N=4 sigma_w=0.0320 sigma_b=0.0121 r=0.380 [0.000; 0.380] r_d=0.000 F=0.288 p=1.0000 (betimsel)
+  A1 (L=0.20): karar verilmez; Soru A etiketi (AP 9): karar verilmez
+  buyume: K_S=7 r_S(0.05..0.20)=3.745, 0.665, 3.787, 5.600 D=4.935 [-5.428; 15.298] -> A2: karar verilmez; ilk uzun testte gecmis hucre (0.05/0.10/0.20): 16/6/0
+-- B (AP 5): disarida tutulan kosullarda tek egri
+  x<=0.10: n=77 K_s=13 RMSE=4.63% F=3.79% F'=3.84% Q=1.223 Q'=1.206 [0.270; 5.388] -> karar verilmez
+  0.10<x<=0.20: n=101 K_s=13 RMSE=6.68% F=2.91% F'=2.97% Q=2.301 Q'=2.248 [0.425; 11.907] -> karar verilmez
+  x>0.20: n=24 K_s=7 RMSE=9.56% F=1.91% F'=2.04% Q=5.017 Q'=4.689 [2.168; 10.144] -> karar verilmez
+  Soru B etiketi (x>0.20): karar verilmez; ortak kume 202/224; egri otesi 6
+  B2 (betimsel): x<=0.10: n=14 RMSE=8.85% Q'=1.038; 0.10<x<=0.20: n=14 RMSE=3.22% Q'=2.790; x>0.20: n=1 RMSE=8.43% Q'=7.596
+-- C (EP 2): stres etkenli model
+  kosul disarida, dilim RMSE (%) ve S: M0: 4.65, 6.42, 8.23 S=6.43; M1: 4.68, 7.10, 9.92 S=7.23; M2: 4.40, 6.16, 8.53 S=6.36; M3: 4.27, 6.52, 8.42 S=6.40
+  C1: Lambda=-0.011 [-0.510; 0.488] -> karar verilmez (karar verilmez)
+  C2 beta_T: 0.828 [-0.738; 2.395] -> karar verilmez (karar verilmez)
+  C2 beta_V: 0.397 [-0.077; 0.871] -> karar verilmez (karar verilmez)
+  C2 beta_D: -0.155 [-0.544; 0.233] -> karar verilmez
+  isaret sinamasi: K_d=15 eksi=10 p=0.1699; disa uzatma noktasi (ana tur, dilime gore): [0, 0, 0]
+-- D (EP 3): direnc olcutlu omur sonu
+  1.25 R0: ulasan 24 sansurlu 16 K=10 ort. x araligi 0.129-0.217 SD kosul 0.0296 SD es hucre 0.0322 oran 0.921 p=0.1129 (yalniz tam kosullar K=5: p=0.0021) tek egri esigi 0.185
+  1.5 R0: ulasan 10 sansurlu 30 K=4 ort. x araligi 0.200-0.309 SD kosul 0.0551 SD es hucre 0.0322 oran 1.713 p=0.0330 (yalniz tam kosullar K=2: p=tanimsiz) tek egri esigi 0.310
+  D1: birincil esik 1.5 -> karar verilmez (karar verilmez)
+

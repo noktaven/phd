@@ -1,0 +1,9 @@
+# Dis kayit: 2026-11-26 10:10:25 +0300
+depo: https://github.com/noktaven/doktorasha (herkese acik; yazarin deposu)
+icerik: ikinci-calisma/KOD_LISTE.sha256 (32-Kirkaldy-cozumleme/cikti/dondurma/LISTE.sha256 ile bayt bayt ayni) ve README.md'ye bir bolum
+commit (liste): 4e5fabd5940ec420baf2d631bfc67eea9f2e4402 2026-11-26T07:10:21Z
+commit (README): 9c58b2df51a8f9376f7a798cfb3bcba4649fbb20 2026-11-26T07:10:23Z
+GitHub'in itme kaydi (pushed_at, UTC): 2026-11-26T07:10:23Z
+GitHub'daki listenin SHA-256'si: a26c666706b9b59b58a598d8ca0f1f3cee47872e2dfb5391fcc8d1c425970ec7
+yereldeki: a26c666706b9b59b58a598d8ca0f1f3cee47872e2dfb5391fcc8d1c425970ec7
+depoda verinin ve calismanin adi gecmez (Kararlar 36); dosya adlari notr

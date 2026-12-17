@@ -1,0 +1,206 @@
+== Veri sahibinin hucre durum tablosu (Cycling Experiment Cell Overview, Parameters sayfasi)
+kayit=228 hucreyle eslesen=228
+neden   28  EOL_cap  EOL_cap / dSoc+ err  EOL_cap/imp  Meas Err (over T)  dQ+ err  dSoc+ err  dSoc+ err/EOL_cap  survivor
+tur                                                                                                                      
+WLTC     1       17                    0            0                  0        0          4                  1        13
+cevrim   0       69                    1            3                  6        8         34                  0        23
+takvim   0        0                    0            0                  0        1          2                  0        45
+
+== (a) Kopya tutarliligi
+Butun hucreler CU0 (SOC50 R_1s): n=228 ortanca=21.24 mOhm, CV=1.97 %, min=19.96 max=22.51
+Butun hucreler C0: ortanca=2.9236 Ah, CV=0.30 %, min=2.8986 max=2.9442
+Kosul ici R0 CV (%): ortanca=1.59 p90=2.81 max=4.08 (kosul 1)
+Kosul ici C0 CV (%): ortanca=0.223 p90=0.455 max=0.598
+Ayni kosul-CU'da 3 kopya varken, ortalama kapasite kaybi dilimine gore kopya saçılımı (R/R0 SD, kayip SD):
+               n_kosul_cu  RR0_sd_ortanca  RR0_sd_p90  kayip_sd_ortanca
+kayip_bin                                                              
+(-0.05, 0.05]         270          0.0139      0.0383            0.0008
+(0.05, 0.1]           348          0.0224      0.0418            0.0018
+(0.1, 0.15]           181          0.0224      0.0418            0.0033
+(0.15, 0.2]           193          0.0275      0.0464            0.0045
+(0.2, 0.25]           172          0.0279      0.0705            0.0038
+(0.25, 0.3]            58          0.0422      0.1159            0.0103
+(0.3, 0.5]             46          0.0930      0.2369            0.0341
+Son ortak CU'da R/R0 araligi en buyuk 8 kosul:
+ parameter_id  cu  RR0_ort  RR0_aralik  kayip_ort  kayip_aralik
+           54  13    2.600       1.495      0.363         0.109
+           63  24    1.796       0.534      0.355         0.161
+           66  27    1.832       0.507      0.358         0.197
+           38  18    1.695       0.502      0.320         0.131
+           68  24    1.925       0.393      0.385         0.170
+           74  14    1.704       0.319      0.299         0.096
+           42  11    1.736       0.308      0.279         0.079
+           22   6    1.365       0.273      0.246         0.110
+Esit kapasite kaybinda (dogrusal ara deger) kosul ici R/R0 SD (en az 2 kopya):
+       n_kosul  sd_ortanca  sd_p90
+kayip                             
+0.05        76      0.0170  0.0348
+0.10        68      0.0199  0.0371
+0.15        61      0.0224  0.0357
+0.20        58      0.0300  0.0465
+0.25        47      0.0283  0.0624
+0.30        41      0.0330  0.0715
+
+== (b) Aykiri hucreler ve olcumler
+R0 (CU0, SOC50, R_1s) saglam z>3.5 olan hucre: []
+C0 saglam z>3.5 olan hucre: []
+Kosul ortancasindan R0 sapmasi >5 % olan hucre: [('P043-2', 6.1), ('P051-1', -5.5)]
+Hucre ici komsu-CU sapmasi (log R_1s): saglam SD=2.24 %; |z|>5 olan olcum: 24 / 3524
+ hucre  cu  d_logR    d_T   RR0  kayip       z
+P036-3   1  -0.233  0.015 1.049  0.074 -10.299
+P036-1   1  -0.224  0.095 1.023  0.071  -9.892
+P060-1   4  -0.218  0.255 1.208  0.160  -9.650
+P019-3   1  -0.216 -0.060 1.000  0.103  -9.544
+P019-1   1  -0.204  0.055 1.028  0.102  -9.020
+P023-2   1  -0.203 -0.060 1.088  0.052  -8.987
+P036-2   1  -0.187  0.055 1.095  0.081  -8.237
+P019-2   1  -0.186  0.060 1.043  0.105  -8.202
+P023-1   1  -0.180  0.085 1.042  0.049  -7.927
+P023-3   1  -0.178 -0.015 1.039  0.051  -7.876
+P035-3   3  -0.174  0.085 1.186  0.148  -7.692
+P032-1   1  -0.164  0.060 1.103  0.140  -7.231
+P032-2   1  -0.163  0.060 1.110  0.149  -7.193
+P032-3   1  -0.161  0.005 1.132  0.133  -7.083
+P028-3   1  -0.155  0.180 1.023  0.042  -6.847
+Akim bayragi (|I-1 A|>0,02 A ya da |I0|>0,01 A) RT olcum: 5; SOC50: 1
+ hucre  cu  soc_nom  I_sapma_max     I0      R_1s
+P021-1  10       50        0.020 -0.001 26.934673
+P022-1   0       90        0.024 -0.001 21.592040
+P046-1  15       90        0.021  0.000 34.072581
+P053-1   7       90        0.021  0.000 31.442786
+P074-1   9       90        0.020 -0.001 30.761523
+R_1s < R_100ms olan RT olcum: 0 (SOC50: 0)
+Yan deney (CU24 tez = cu 23 oncesi 2,5 gun SOC10'da bekletilen) hucreler: ['P002-3', 'P003-3', 'P004-3', 'P006-1', 'P007-3', 'P008-2', 'P010-2', 'P011-3', 'P012-1', 'P014-2', 'P015-3', 'P016-1']
+
+== (c) Kontrol testi sicakligi
+      n  t_pls_ort  t_pls_min  t_pls_max  t_cap_bas_ort
+cu                                                     
+0   228      25.05      24.78      25.36          25.15
+1   228      25.12      24.54      25.44          25.33
+2   225      25.15      24.13      25.62          25.40
+3   204      25.05      24.20      25.96          25.31
+4   195      25.11      24.49      25.97          25.47
+5   180      25.13      24.41      25.80          25.38
+6   171      25.04      24.42      25.49          25.17
+7   163      25.05      24.77      25.41          25.20
+8   152      25.04      24.77      25.48          25.15
+9   157      25.04      24.75      25.52          25.23
+10  150      25.26      24.50      27.82          25.36
+11  143      25.26      24.51      27.86          25.32
+12  135      25.21      24.60      27.29          25.27
+13  132      25.20      24.74      26.62          25.17
+14  130      25.22      24.61      26.66          25.09
+15  121      25.21      24.66      27.41          25.21
+16  111      25.22      24.71      27.19          25.18
+17  110      25.22      24.54      27.71          25.23
+18  108      25.20      24.62      27.06          25.24
+19  106      25.23      24.66      27.18          25.22
+20  105      25.23      24.45      27.69          25.28
+21  100      25.20      24.74      26.30          25.23
+22  100      25.20      24.73      26.20          25.27
+23   92      25.26      24.81      26.50          25.38
+24   90      25.14      24.76      25.87          25.23
+25   88      25.12      24.70      26.05          25.18
+26   87      25.15      24.52      26.90          25.24
+27   85      23.63      21.90      27.31          23.33
+28   84      25.05      23.69      25.69          24.09
+SOC50 RT darbe t_avg: ortanca=25.09 C; |t-25|>1 K olan olcum=178 / 3980; >2 K: 58
+Hucre ici komsu fark regresyonu d(lnR)/dT (|dT|>0,3 K, n=360): -1.98 %/K
+25 C hucreleri: OT(desarj sonrasi)-RT(sarj sonrasi) ln R_1s farki ortanca=0.14 % (gecmis etkisi), n=1191
+40 C hucreleri: (ln R_OT/R_RT - gecmis)/dT ortanca=-1.41 %/K (dT ortanca=15.2 K, n=1108)
+10 C hucreleri: (ln R_OT/R_RT - gecmis)/dT ortanca=-2.26 %/K (dT ortanca=-14.6 K, n=967)
+cu 26: t_avg ortanca=25.07 C, 25 C'den sapma ortanca=0.07 K
+cu 27: t_avg ortanca=22.74 C, 25 C'den sapma ortanca=-2.26 K
+cu 28: t_avg ortanca=25.13 C, 25 C'den sapma ortanca=0.13 K
+cu 26: komsu-CU log R sapmasi ortanca=-1.79 %, komsu dT ortanca=1.00 K, n=85
+cu 27: komsu-CU log R sapmasi ortanca=3.04 %, komsu dT ortanca=-2.02 K, n=84
+
+== (d) Duzenek (slave) ve kanal
+CU0 R0 (butun hucreler yeni, hepsi 25 C'de olculdu) slave'e gore tek yonlu ANOVA: F=1.18 p=0.283; Kruskal p=0.243
+CU0 R0 kanala (0-11) gore ANOVA: F=0.73 p=0.711
+slave basina R0 ortancasi: S1:21.13 (n=12), S2:21.21 (n=12), S3:21.18 (n=12), S4:20.89 (n=12), S5:21.26 (n=12), S6:21.24 (n=12), S7:21.4 (n=12), S8:21.18 (n=12), S9:21.07 (n=12), S10:21.09 (n=12), S11:21.13 (n=12), S12:21.22 (n=12), S13:21.2 (n=12), S14:21.21 (n=12), S15:21.26 (n=12), S16:21.27 (n=12), S17:21.17 (n=12), S18:21.45 (n=12), S19:21.44 (n=12)
+slave x yaslanma sicakligi (hucre sayisi):
+T_yas     0.0   10.0  25.0  40.0
+slave_id                        
+1.0         12     0     0     0
+2.0         12     0     0     0
+3.0         12     0     0     0
+4.0         12     0     0     0
+5.0          9     3     0     0
+6.0          0    12     0     0
+7.0          0    12     0     0
+8.0          0    12     0     0
+9.0          0    12     0     0
+10.0         0     6     6     0
+11.0         0     0    12     0
+12.0         0     0    12     0
+13.0         0     0    12     0
+14.0         0     0    12     0
+15.0         0     0     3     9
+16.0         0     0     0    12
+17.0         0     0     0    12
+18.0         0     0     0    12
+19.0         0     0     0    12
+Kopyalari 3 farkli slave'de olan kosul: 76 / 76; 2 slave: 0; 1 slave: 0
+CU0 R0 kopya numarasina (1/2/3) gore ANOVA p=0.516
+
+== (e) Ilk kontrol testlerinde direnc dususu ve R0 secimi
+R_1s(cu1)/R_1s(cu0): ortanca=0.9876; <1 olan hucre=144/228; <0,98: 88
+R_1s(cu2)/R_1s(cu0): ortanca=1.0214; <1 olan hucre=72/225; <0,98: 36
+R_1s(cu3)/R_1s(cu0): ortanca=1.0502; <1 olan hucre=33/204; <0,98: 10
+R0 = ilk CU yerine ilk 3 CU'nun en kucugu: R0 orani (min3/cu0) ortanca=0.9847, min=0.9229
+Son olcumde R/R0 farki (cu0 tabanli - min3 tabanli): ortanca=-0.0242, p95=0.0000, max=0.0000
+  takvim: R(cu1)/R(cu0) ortanca=0.9824, <1 olan 36/48
+  cevrim: R(cu1)/R(cu0) ortanca=0.9901, <1 olan 82/144
+  WLTC: R(cu1)/R(cu0) ortanca=0.9839, <1 olan 26/36
+CU0 cift olcum (ayni gun, saatler arayla): butun SOC n=267, SOC50 n=9; R_1s son/ilk-1 ortanca=0.71 %, |fark| p95=6.44 %
+
+== (f) Ardisik iki CU arasinda kapasite sicramasi
+Ardisik CU'lar arasinda kayip artisi >5 puan (C0'a gore): 291 aralik, 135 hucre, 49 kosul
+        aralik  hucre  kosul
+tur                         
+WLTC        45     22      8
+cevrim     246    113     41
+Kosul basina (>5 puan sicrama): P17:10, P18:9, P19:6, P20:6, P21:6, P22:4, P23:5, P24:4, P25:6, P26:6, P27:6, P28:6, P29:11, P30:9, P31:6, P32:6, P33:8, P34:5, P35:7, P36:6, P38:5, P39:7, P40:9, P41:6, P42:9, P43:9, P44:5, P46:4, P47:5, P48:4, P51:3, P52:8, P53:4, P54:7, P55:9, P56:8, P57:1, P58:3, P59:5, P60:1, P64:2, P65:3, P66:5, P67:9, P68:6, P70:10, P73:5, P74:5, P76:2
+Kapasite ARTISI >1 puan (geri kazanim/olcum): 1 aralik; cu dagilimi {15: 1}
+CU atlayan hucre-aralik (dcu>1): 18 ; hucreler: ['P017-1', 'P017-2', 'P017-3', 'P021-1', 'P025-2', 'P026-1', 'P026-2', 'P026-3', 'P029-1', 'P029-2', 'P030-2', 'P030-3', 'P034-1', 'P038-2', 'P052-1', 'P055-3', 'P065-2', 'P073-3']
+
+== (g) Kapasite olcumu bitisi ile RT darbe arasindaki gecikme
+          count  mean   std   min   50%    95%    max
+soc_nom                                              
+10       3983.0  1.44  2.18  0.49  0.81   8.73  24.33
+30       3983.0  3.01  2.57  1.31  2.19  11.52  25.97
+50       3980.0  4.77  3.10  2.30  3.74  14.43  35.28
+70       3980.0  6.70  3.97  3.57  5.41  17.58  36.60
+90       3982.0  8.59  4.83  2.49  7.05  20.92  37.98
+SOC50 gecikme >12 h olan olcum: 232 ; cu dagilimi {0: 228, 14: 1, 28: 3}
+
+== (h) Kontrol testleri arasi sure, dinlenme ve geri donen etkiler
+CU'lar arasi gun (ortanca zaman): 1:7.0, 2:20.8, 3:21.1, 4:20.9, 5:21.0, 6:21.0, 7:21.0, 8:21.0, 9:21.0, 10:21.0, 11:21.0, 12:21.2, 13:20.8, 14:21.0, 15:21.0, 16:21.9, 17:20.1, 18:21.0, 19:21.0, 20:21.0, 21:21.0, 22:21.4, 23:21.3, 24:20.7, 25:21.0, 26:21.0, 27:21.0, 28:41.6
+Takvim hucreleri cu23 (tez CU24): log R_1s'nin komsu ortalamadan sapmasi - yan deney n=9 ortanca=2.06 %; digerleri n=36 ortanca=0.72 %
+Yan deney hucreleri cu23 kayip sapmasi (komsuya gore, puan) ortanca=-0.49; diger takvim: -0.00
+takvim: ln R_1s artis hizi (%/gun) cu25-27 ortanca=0.075, cu27-28 ortanca=-0.043, n=45
+cevrim: ln R_1s artis hizi (%/gun) cu25-27 ortanca=0.219, cu27-28 ortanca=-0.004, n=23
+WLTC: ln R_1s artis hizi (%/gun) cu25-27 ortanca=0.225, cu27-28 ortanca=-0.017, n=16
+cevrim: son duzenli islem sonu -> kapasite olcumu baslangici (h): ortanca=8.8, p5=5.8, p95=24.3
+WLTC: son duzenli islem sonu -> kapasite olcumu baslangici (h): ortanca=10.5, p5=8.4, p95=30.6
+
+== (5) Hucre sayilari ve ulasilan kapasite kaybi
+        hucre  kosul  gun_ortanca  gun_max  efc_ortanca  cu_ortanca  cu_min  cu_max  kayip_ge_5  kayip_ge_10  kayip_ge_15  kayip_ge_20  kayip_ge_25  kayip_ge_30  kayip_ge_40
+tur                                                                                                                                                                          
+WLTC       36     12        553.3    596.8       1225.9        28.0       5      29          36           36           36           36           27           23           14
+cevrim    144     48        185.4    594.8        898.3        10.5       2      29         144          143          140          130          113           95           44
+takvim     48     16        594.9    595.0         64.9        29.0      23      29          48           24            7            6            2            0            0
+Toplam hucre 228, toplam CU kapasite olcumu 3999, SOC50 R olcumu 3980
+Bitis nedeni x tur:
+tur                  WLTC  cevrim  takvim
+neden                                    
+28                      1       0       0
+EOL_cap                17      69       0
+EOL_cap / dSoc+ err     0       1       0
+EOL_cap/imp             0       3       0
+Meas Err (over T)       0       6       0
+dQ+ err                 0       8       1
+dSoc+ err               4      34       2
+dSoc+ err/EOL_cap       1       0       0
+survivor               13      23      45

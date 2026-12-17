@@ -1,0 +1,14 @@
+T5 WLTC sınaması: 2026-11-18 00:20:52 | dondurma 2026-11-18 00:20:27 | JSON SHA256 035dfbaf12ee2a2e60632723ddcedb4e0c5e747404cb6bae2f883684edf1288e
+
+bütün WLTC noktaları RMSE (% R): 13.12 | yanlılık: 8.14
+x dilimlerine göre RMSE: {'%10-20': 6.09, '%20-30': 14.24, '<=%10': 3.27, '>%30': 33.88}
+
+== R/R0 = 1.25: kesişme EFC hatası, T5 ve T1 kestiricileri ==
+T5: ölçülen ulaşan 36 | ikisi de 21 | T5 test içinde ulaşmıyor (ölçülen ulaşmışken) 15 | erken alarm 0
+dört kestiricinin de tanımlı olduğu 21 hücrede MAE (EFC): {'ANA_B2': 92.9, 'IKIZ': 78.8, 'TEK_EGRI_fED': 132.3, 'T5_DOGRUDAN': 292.5} | yanlılık: {'ANA_B2': -19.3, 'IKIZ': -28.6, 'TEK_EGRI_fED': -82.5, 'T5_DOGRUDAN': 285.3}
+T5 kendi kümesinde MAE (EFC): 292.5 | gün: 126.9 | %: 62.2
+
+== R/R0 = 1.5: kesişme EFC hatası, T5 ve T1 kestiricileri ==
+T5: ölçülen ulaşan 31 | ikisi de 4 | T5 test içinde ulaşmıyor (ölçülen ulaşmışken) 27 | erken alarm 0
+dört kestiricinin de tanımlı olduğu 4 hücrede MAE (EFC): {'ANA_B2': 194.4, 'IKIZ': 83.4, 'TEK_EGRI_fED': 111.4, 'T5_DOGRUDAN': 406.0} | yanlılık: {'ANA_B2': 194.4, 'IKIZ': -0.7, 'TEK_EGRI_fED': 60.4, 'T5_DOGRUDAN': 406.0}
+T5 kendi kümesinde MAE (EFC): 406.0 | gün: 146.9 | %: 39.0

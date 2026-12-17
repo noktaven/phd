@@ -1,0 +1,58 @@
+== B. ilk cikti (cikti/sonuc) ile teshis2'nin kayit bicimi
+test: tablo 265, teshis2 265; anahtarlar ayni: True; gecis kayitli 216, kayitsiz 49
+  R50_1s_ohm: kayitsiz 49 test [27.50; 32.42] ortanca 28.62 mOhm | gecis kayitli 216 test [1.84; 13.32] ortanca 2.56 mOhm | tanimsiz 0+1 | kumeler ayrik: True
+  R50_10s_ohm: kayitsiz 49 test [32.19; 38.25] ortanca 33.35 mOhm | gecis kayitli 216 test [6.46; 28.62] ortanca 8.20 mOhm | tanimsiz 0+1 | kumeler ayrik: True
+  R50_01s_ohm: kayitsiz 49 test [26.06; 30.65] ortanca 27.12 mOhm | gecis kayitli 216 test [0.45; 7.23] ortanca 0.95 mOhm | tanimsiz 0+1 | kumeler ayrik: True
+  R12_1s_ohm: kayitsiz 49 test [27.43; 32.43] ortanca 28.63 mOhm | gecis kayitli 216 test [1.86; 13.01] ortanca 2.55 mOhm | tanimsiz 0+1 | kumeler ayrik: True
+  sapma dosyasi 2. bolum: 5/B set 2 R50(1 s) 29.9, set 4 2.4; 10 s: 35.0, 7.9 mOhm
+  L=0.10: kosul 13; z ortalamasi < -1,5 olan 9; en kucuk -2.66
+  butun duzeylerde en kucuk kosul ortalamasi z = -2.66
+  GITT sicaklik ortancasi (degC): kayitsiz [22.56; 25.77] ortanca 24.58 | gecis kayitli [19.17; 28.16] ortanca 25.11
+  kusatan darbe k: kayitsiz [11.00; 13.00] ortanca 13.00 | gecis kayitli [6.00; 13.00] ortanca 11.00
+  ardisik iki uzun test arasindaki degisim (mOhm), ayni hucrede:
+    R1: kayit bicimi degisirken (n=29) ortanca -27.33 [-29.77; -25.11] | bicim ayniyken (n=194) ortanca +0.36 [-0.29; +4.80]
+    R10-R1: kayit bicimi degisirken (n=29) ortanca +0.28 [-0.01; +1.33] | bicim ayniyken (n=194) ortanca +0.30 [-0.15; +5.93]
+    R1-R01: kayit bicimi degisirken (n=29) ortanca +0.04 [-0.18; +0.28] | bicim ayniyken (n=194) ortanca +0.06 [-0.16; +2.16]
+  teshis1'deki darbeler, 1 s direnci (mOhm): ilk kural (hemen onceki ornek) / duzeltilmis kural (t0'dan >= 0,05 s onceki son ornek)
+    deney 5 hucre B RPT2 darbe 13: 29.97 / 29.97; fark 0.00; dinlenme ornegi j=-1 (t0-t=0.144 s); R(0,1 s) duzeltilmis 28.58; 0,002 s'lik t0 kaymasinin R(0,1 s)'ye etkisi en cok 0.013 mOhm
+    deney 5 hucre B RPT4 darbe 12: 2.32 / 31.34; fark 29.02; dinlenme ornegi j=-2 (t0-t=0.250 s); R(0,1 s) duzeltilmis 29.90; 0,002 s'lik t0 kaymasinin R(0,1 s)'ye etkisi en cok 0.011 mOhm
+    deney 1 hucre J RPT0 darbe 13: 2.00 / 27.86; fark 25.86; dinlenme ornegi j=-2 (t0-t=0.136 s); R(0,1 s) duzeltilmis 26.38; 0,002 s'lik t0 kaymasinin R(0,1 s)'ye etkisi en cok 0.008 mOhm
+    deney 1 hucre A RPT0 darbe 13: 27.95 / 27.95; fark 0.00; dinlenme ornegi j=-1 (t0-t=0.240 s); R(0,1 s) duzeltilmis 26.44; 0,002 s'lik t0 kaymasinin R(0,1 s)'ye etkisi en cok 0.008 mOhm
+    deney 5 hucre B RPT2 darbe 1: 35.14 / 35.14; fark 0.00; dinlenme ornegi j=-1 (t0-t=0.144 s); R(0,1 s) duzeltilmis 32.66; 0,002 s'lik t0 kaymasinin R(0,1 s)'ye etkisi en cok 0.052 mOhm
+    deney 5 hucre B RPT4 darbe 1: 8.84 / 38.18; fark 29.33; dinlenme ornegi j=-2 (t0-t=0.174 s); R(0,1 s) duzeltilmis 35.16; 0,002 s'lik t0 kaymasinin R(0,1 s)'ye etkisi en cok 0.065 mOhm
+
+== C. gecis kayitli sahte veride (veri/sapma1_sahte_temiz) R50'nin ham CSV'den bagimsiz hesabi
+test 265; duzeltilmis kodun tablosu ile denetcinin 'yeni kural' hesabi, en buyuk goreli fark (R50 1 s, 10 s, 0,1 s, R12): 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00
+ayni tablo ile denetcinin 'ilk kural' hesabi: en buyuk goreli fark 0.90, 0.73, 0.98, 0.90; R50 (1 s) farkli test 216
+  1/A/RPT0: kod 25.998246 / 35.097632 / 20.798597 mOhm; denetci 25.998246 / 35.097632 / 20.798597
+  1/A/RPT4: kod 30.430957 / 39.734967 / 25.541943 mOhm; denetci 30.430957 / 39.734967 / 25.541943
+  1/J/RPT0: kod 23.783005 / 32.107057 / 19.026404 mOhm; denetci 23.783005 / 32.107057 / 19.026404
+  2,2/C/RPT4: kod 25.818759 / 34.657853 / 20.830538 mOhm; denetci 25.818759 / 34.657853 / 20.830538
+  3/E/RPT6: kod 25.976882 / 34.487354 / 21.298339 mOhm; denetci 25.976882 / 34.487354 / 21.298339
+  4/F/RPT2: kod 26.371306 / 35.276342 / 21.385864 mOhm; denetci 26.371306 / 35.276342 / 21.385864
+  5/G/RPT2: kod 24.703506 / 33.020176 / 20.055745 mOhm; denetci 24.703506 / 33.020176 / 20.055745
+
+== D. ek kosul
+teshis4: kosula takilan darbe 1 s 11, 10 s 12, 0,1 s 10; test sayisi [1, 1, 1]; testler [('5', 'A', 4)]
+ilk ciktida 5/A RPT4: k = 11; R50 (1 s, 10 s, 0,1 s) ve R12: ['nan', 'nan', 'nan', 'nan']
+  1s: 11. ve 12. darbe kosula takiliyor: True; takilmayan darbeler: [8, 9, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  10s: 11. ve 12. darbe kosula takiliyor: True; takilmayan darbeler: [8, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  01s: 11. ve 12. darbe kosula takiliyor: True; takilmayan darbeler: [1, 3, 4, 9, 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  S1 (12. darbenin 1 s direnci): 12. darbe 1 s listesinde: True
+  ilk ciktida R50'si tanimsiz testler: [('5', 'A', 4)]; R12'si tanimsiz: [('5', 'A', 4)]
+  5/A hucresinde set: x = 0: 0.000, 2: 0.089, 4: 0.136, 6: 0.172, 8: 0.196, 10: 0.218, 12: 0.244, 14: 0.269
+  (ek kosulsuz cozumlemede set 4'un noktasi bu x'te diziye girer ve onu kusatan duzeylerin aradegerlemesine katilir)
+  teshis3 darbe 11: V(t0) 3.3699; V(0,1 s) 3.3724; V(1 s) 3.3837; V(10 s) 3.3853; ek kosula takilan sureler: 0,1 s, 1 s, 10 s; yalniz dinlenme duzeltmesiyle R(1 s), ilk ciktida ayni hucrenin set 2 R50'sine orani 5.3
+  teshis3 darbe 12: V(t0) 3.3207; V(0,1 s) 3.3338; V(1 s) 3.3399; V(10 s) 3.3229; ek kosula takilan sureler: 0,1 s, 1 s, 10 s; yalniz dinlenme duzeltmesiyle R(1 s), ilk ciktida ayni hucrenin set 2 R50'sine orani 5.3
+  teshis3 darbe 13: V(t0) 3.3001; V(0,1 s) 3.2869; V(1 s) 3.2937; V(10 s) 3.2877; ek kosula takilan sureler: ; yalniz dinlenme duzeltmesiyle R(1 s), ilk ciktida ayni hucrenin set 2 R50'sine orani 5.3
+bozuk sahte veri (veri/sapma1_sahte_bozuk): secilen testlerde R50 (1 s, 10 s, 0,1 s) ve R12; tablo / denetci
+  5/F/RPT4 ek kosullu (saklanan): nan/nan nan/nan 21.7862/21.7862 nan/nan mOhm; neden 'R_tanimsiz'; tuttu: True
+  5/F/RPT4 ek kosulsuz (denetcinin calistirmasi): 19.6076/19.6076 19.6076/19.6076 21.7862/21.7862 19.5820/19.5820 mOhm; neden ''; tuttu: True
+  5/F/RPT2 ek kosullu (saklanan): 25.7279/25.7279 34.4389/34.4389 20.8434/20.8434 25.6644/25.6644 mOhm; neden ''; tuttu: True
+  5/F/RPT2 ek kosulsuz (denetcinin calistirmasi): 25.7279/25.7279 34.4389/34.4389 20.8434/20.8434 25.6644/25.6644 mOhm; neden ''; tuttu: True
+  5/F/RPT6 ek kosullu (saklanan): 27.9438/27.9438 36.9560/36.9560 23.0379/23.0379 27.9522/27.9522 mOhm; neden ''; tuttu: True
+  5/F/RPT6 ek kosulsuz (denetcinin calistirmasi): 27.9438/27.9438 36.9560/36.9560 23.0379/23.0379 27.9522/27.9522 mOhm; neden ''; tuttu: True
+  1/D/RPT2 ek kosullu (saklanan): 25.2583/25.2583 33.4387/33.4387 20.7933/20.7933 25.2681/25.2681 mOhm; neden ''; tuttu: True
+  1/D/RPT2 ek kosulsuz (denetcinin calistirmasi): 25.2583/25.2583 33.4387/33.4387 20.7933/20.7933 25.2681/25.2681 mOhm; neden ''; tuttu: True
+  2,2/C/RPT4 ek kosullu (saklanan): 25.8188/25.8188 34.6579/34.6579 20.8305/20.8305 25.7476/25.7476 mOhm; neden ''; tuttu: True
+  2,2/C/RPT4 ek kosulsuz (denetcinin calistirmasi): 25.8188/25.8188 34.6579/34.6579 20.8305/20.8305 25.7476/25.7476 mOhm; neden ''; tuttu: True

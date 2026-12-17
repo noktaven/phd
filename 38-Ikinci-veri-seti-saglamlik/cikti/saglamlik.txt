@@ -1,0 +1,101 @@
+ADIM 38 (SONRADAN): ikinci veri setinde dis dogrulama (B2) ve tek kosula baglilik (B3). Kural: kural.md
+okuma katmani: test 265, hucre 40; ana olcu: hucre 40, set 0 disi nokta 224, atlanan test 1
+plan ciktisi yeniden uretildi: L=0.20 r=6.814; x>0.20 Q'=5.652; D1 p=0.0208
+
+=== BOLUM 1 (B2): 12. darbenin 0,1 s direnci, bizim hesap / veri setindeki sakli deger ===
+sakli sutun: '0.1s Resistance [Ohms]'; hucre 40; sonlu ve > 0 deger 265
+test 265; cift 264; eslesmeyen: {'bizim_tanimsiz': 1, 'sakli_yok_ya_da_gecersiz': 0}
+R_bizim / R_sakli, hepsi: n=264 ortanca=1.0253 [%2.5 1.0148; %97.5 1.1200] enk=1.0126 enb=1.1995
+   kayit bicimi gecis kayitsiz: n=49 ortanca=1.0182 [%2.5 1.0130; %97.5 1.0377] enk=1.0126 enb=1.0408
+   kayit bicimi gecis kayitli: n=215 ortanca=1.0268 [%2.5 1.0153; %97.5 1.1576] enk=1.0144 enb=1.1995
+   ortancalarin orani (kayitli / kayitsiz) - 1 = +0.0084 -> kayit bicimi farki %3'un icinde
+   sicaklik 10: n=92 ortanca=1.0264 [%2.5 1.0160; %97.5 1.0957] enk=1.0153 enb=1.1049
+   sicaklik 25: n=81 ortanca=1.0244 [%2.5 1.0154; %97.5 1.0844] enk=1.0144 enb=1.0957
+   sicaklik 40: n=91 ortanca=1.0245 [%2.5 1.0141; %97.5 1.1879] enk=1.0126 enb=1.1995
+   deney 1: n=63 ortanca=1.0271 [%2.5 1.0153; %97.5 1.0817] enk=1.0145 enb=1.0957
+   deney 2,2: n=42 ortanca=1.0211 [%2.5 1.0146; %97.5 1.0280] enk=1.0144 enb=1.0282
+   deney 3: n=56 ortanca=1.0201 [%2.5 1.0138; %97.5 1.0506] enk=1.0126 enb=1.0578
+   deney 4: n=40 ortanca=1.0268 [%2.5 1.0157; %97.5 1.1002] enk=1.0150 enb=1.1168
+   deney 5: n=63 ortanca=1.0534 [%2.5 1.0161; %97.5 1.1904] enk=1.0139 enb=1.1995
+dz = z_bizim - z_sakli (set 0 disi, n=224): ortanca +0.0096; |dz - ortanca| %95 yuzdeligi 0.0709; en buyuk |dz| 0.1646; korelasyon 0.9781
+   set 0 kayitsiz -> test kayitsiz: n=19 dz ortanca +0.0076 [%2.5 -0.0039; %97.5 +0.0227]
+   set 0 kayitsiz -> test kayitli: n=149 dz ortanca +0.0126 [%2.5 -0.0006; %97.5 +0.1492]
+   set 0 kayitli -> test kayitli: n=56 dz ortanca +0.0042 [%2.5 -0.0065; %97.5 +0.0149]
+   en buyuk |dz| bes test: deney 5 hucre G set 12 (x=0.191, dz=+0.165); deney 5 hucre H set 12 (x=0.187, dz=+0.162); deney 5 hucre F set 14 (x=0.213, dz=+0.157); deney 5 hucre G set 14 (x=0.214, dz=+0.152); deney 5 hucre H set 14 (x=0.209, dz=+0.148)
+   bozuk testin hucresi (deney 5, hucre A), sakli deger (mOhm), set sirasiyla: set 0: 25.90; set 2: 27.44; set 4: 158.13 (bizimki tanimsiz); set 6: 30.11; set 8: 31.24; set 10: 32.73; set 12: 34.60; set 14: 35.45
+A, L=0.20, sakli direncle (12. darbe, 0,1 s): K=7 N=18 sigma_w=0.0115 sigma_b=0.0408 r=3.562 F=30.084 p=0.0001
+A, L=0.20, bizim 12. darbe 0,1 s direncimizle:    K=7 N=18 sigma_w=0.0140 sigma_b=0.0802 r=5.725 F=92.608 p=0.0001
+   kosul ortalamalari (sakli | bizim): 1/10 0.220 | 0.238; 1/25 0.190 | 0.201; 1/40 0.174 | 0.184; 3/10 0.271 | 0.291; 4/10 0.161 | 0.181; 5/10 0.197 | 0.252; 5/40 0.254 | 0.409
+OKUMA (B2): kismen  [olcutler: |ortanca dz| <= 0.02: True; %95 yuzdelik <= 0.05: False; sakli direncle p < 0.05: True]
+
+=== BOLUM 2 (B3): tek kosula ve tek olcume baglilik (ana olcu, ek kosullu) ===
+tam veri, L=0.20: K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 p=0.0001
+   K1: kosul 1/10 cikarildi: K=6 N=16 sigma_w=0.0152 sigma_b=0.1081 r=7.127 p=0.0001
+   K2: kosul 1/25 cikarildi: K=6 N=15 sigma_w=0.0160 sigma_b=0.1049 r=6.562 p=0.0001
+   K3: kosul 1/40 cikarildi: K=6 N=15 sigma_w=0.0155 sigma_b=0.1010 r=6.515 p=0.0001
+   K4: kosul 3/10 cikarildi: K=6 N=16 sigma_w=0.0104 sigma_b=0.1058 r=10.203 p=0.0001
+   K5: kosul 4/10 cikarildi: K=6 N=16 sigma_w=0.0150 sigma_b=0.1005 r=6.702 p=0.0001
+   K6: kosul 5/10 cikarildi: K=6 N=15 sigma_w=0.0152 sigma_b=0.1082 r=7.138 p=0.0001
+   K7: kosul 5/40 cikarildi: K=6 N=15 sigma_w=0.0139 sigma_b=0.0507 r=3.639 p=0.0001
+   oran araligi K1-K7: 3.64 - 10.20; en buyuk p 0.0001 -> A1 tek kosula bagli degil
+
+-- tam veri (karsilastirma icin): hucre 40; set 0 disi nokta 224
+   A L=0.10: K=13 N=36 sigma_w=0.0355 sigma_b=0.0245 r=0.688 [0.469; 3.086] p=0.2680
+   A L=0.15: K=10 N=26 sigma_w=0.0296 sigma_b=0.0439 r=1.486 [0.836; 5.776] p=0.0016
+   A L=0.20: K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 [2.587; 11.258] p=0.0001
+   A1: gosterildi; A2: gosterilmedi (D=6.206 [-5.155; 17.567], K_S=7)
+   B x<=0.10: n=77 K_s=13 RMSE=4.44% F'=3.69% Q'=1.204 [0.254; 5.707] -> karar yok; es hucre tabani 4.61% (oran 0.96)
+   B 0.10<x<=0.20: n=101 K_s=13 RMSE=7.13% F'=2.83% Q'=2.519 [0.448; 14.150] -> karar yok; es hucre tabani 3.57% (oran 2.00)
+   B x>0.20: n=24 K_s=7 RMSE=11.77% F'=2.08% Q'=5.652 [2.107; 15.163] -> asiyor; es hucre tabani 2.95% (oran 4.00)
+   D 1.25 R0: ulasan 24 K=10 ort. x 0.130-0.217 oran 0.875 p=0.1983
+   D 1.5 R0: ulasan 11 K=4 ort. x 0.188-0.300 oran 1.959 p=0.0208
+   D1: birincil esik 1.5 -> gosterildi
+-- V1: kosul 5/40 C cikarildi: hucre 37; set 0 disi nokta 203
+   A L=0.10: K=12 N=33 sigma_w=0.0372 sigma_b=0.0253 r=0.679 [0.470; 2.937] p=0.2822
+   A L=0.15: K=9 N=23 sigma_w=0.0313 sigma_b=0.0367 r=1.172 [0.754; 4.373] p=0.0116
+   A L=0.20: K=6 N=15 sigma_w=0.0139 sigma_b=0.0507 r=3.639 [1.847; 5.183] p=0.0001
+   A1: gosterildi; A2: gosterilmedi (D=3.037 [-1.647; 7.721], K_S=6)
+   B x<=0.10: n=74 K_s=12 RMSE=4.53% F'=3.77% Q'=1.200 [0.254; 5.671] -> karar yok; es hucre tabani 4.70% (oran 0.96)
+   B 0.10<x<=0.20: n=86 K_s=12 RMSE=5.56% F'=3.06% Q'=1.816 [0.642; 5.136] -> karar yok; es hucre tabani 3.83% (oran 1.45)
+   B x>0.20: n=22 K_s=6 RMSE=8.25% F'=2.09% Q'=3.949 [2.261; 6.898] -> asiyor; es hucre tabani 2.96% (oran 2.79)
+   D 1.25 R0: ulasan 21 K=9 ort. x 0.130-0.217 oran 0.801 p=0.3216
+   D 1.5 R0: ulasan 8 K=3 (p tanimsiz)
+   D1: birincil esik 1.25 -> gosterilmedi
+-- V2: kosul 5/40 C ve 3/10 C cikarildi: hucre 34; set 0 disi nokta 188
+   A L=0.10: K=11 N=30 sigma_w=0.0390 sigma_b=0.0263 r=0.673 [0.474; 3.081] p=0.2885
+   A L=0.15: K=8 N=20 sigma_w=0.0078 sigma_b=0.0278 r=3.556 [1.350; 4.833] p=0.0001
+   A L=0.20: K=5 N=13 sigma_w=0.0080 sigma_b=0.0353 r=4.430 [1.473; 6.778] p=0.0003
+   A1: gosterildi; A2: sinanamadi (D=3.794 [-1.430; 9.018], K_S=5)
+   B x<=0.10: n=70 K_s=11 RMSE=4.63% F'=3.90% Q'=1.189 [0.252; 5.597] -> karar yok; es hucre tabani 4.83% (oran 0.96)
+   B 0.10<x<=0.20: n=78 K_s=11 RMSE=3.77% F'=1.27% Q'=2.972 [1.766; 5.002] -> asiyor; es hucre tabani 1.50% (oran 2.51)
+   B x>0.20: n=20 K_s=5 RMSE=5.29% F'=1.59% Q'=3.316 [1.331; 8.264] -> yalniz betimsel; es hucre tabani 2.14% (oran 2.47)
+   D 1.25 R0: ulasan 18 K=8 ort. x 0.130-0.217 oran 0.772 p=0.3762
+   D 1.5 R0: ulasan 5 K=2 (p tanimsiz)
+   D1: birincil esik 1.25 -> gosterilmedi
+-- V3: aykiri kontrol testi (deney 4, hucre C, set 4) cikarildi: hucre 40; set 0 disi nokta 223
+   A L=0.10: K=13 N=36 sigma_w=0.0132 sigma_b=0.0195 r=1.481 [0.729; 3.086] p=0.0004
+   A L=0.15: K=10 N=26 sigma_w=0.0296 sigma_b=0.0439 r=1.486 [0.836; 5.776] p=0.0016
+   A L=0.20: K=7 N=18 sigma_w=0.0145 sigma_b=0.0989 r=6.814 [2.587; 11.258] p=0.0001
+   A1: gosterildi; A2: gosterilmedi (D=3.485 [-5.732; 12.703], K_S=7)
+   B x<=0.10: n=76 K_s=13 RMSE=2.83% F'=1.18% Q'=2.397 [1.915; 3.002] -> asiyor; es hucre tabani 1.48% (oran 1.92)
+   B 0.10<x<=0.20: n=101 K_s=13 RMSE=7.13% F'=2.87% Q'=2.488 [0.493; 12.559] -> karar yok; es hucre tabani 3.61% (oran 1.97)
+   B x>0.20: n=24 K_s=7 RMSE=11.77% F'=2.08% Q'=5.652 [2.107; 15.163] -> asiyor; es hucre tabani 2.95% (oran 4.00)
+   D 1.25 R0: ulasan 24 K=10 ort. x 0.130-0.233 oran 3.990 p=0.0001
+   D 1.5 R0: ulasan 11 K=4 ort. x 0.188-0.300 oran 1.959 p=0.0208
+   D1: birincil esik 1.5 -> gosterildi
+   (V4: sapan test 6: [('1', 'F', 8), ('2,2', 'C', 8), ('2,2', 'C', 10), ('4', 'A', 8), ('4', 'B', 8), ('5', 'A', 0)]; dusen hucre [('5', 'A')])
+-- V4: sicakligi sapan testler cikarildi: hucre 39; set 0 disi nokta 213
+   A L=0.10: K=13 N=34 sigma_w=0.0359 sigma_b=0.0281 r=0.783 [0.562; 3.207] p=0.2299
+   A L=0.15: K=10 N=25 sigma_w=0.0304 sigma_b=0.0442 r=1.453 [0.818; 5.880] p=0.0020
+   A L=0.20: K=6 N=15 sigma_w=0.0168 sigma_b=0.0991 r=5.916 [1.645; 10.252] p=0.0001
+   A1: gosterildi; A2: gosterilmedi (D=3.066 [-4.680; 10.811], K_S=6)
+   B x<=0.10: n=74 K_s=13 RMSE=4.49% F'=3.76% Q'=1.195 [0.240; 5.936] -> karar yok; es hucre tabani 4.68% (oran 0.96)
+   B 0.10<x<=0.20: n=98 K_s=13 RMSE=7.22% F'=2.89% Q'=2.495 [0.408; 15.240] -> karar yok; es hucre tabani 3.61% (oran 2.00)
+   B x>0.20: n=20 K_s=6 RMSE=12.53% F'=2.35% Q'=5.332 [1.754; 16.210] -> asiyor; es hucre tabani 3.17% (oran 3.95)
+   D 1.25 R0: ulasan 22 K=9 ort. x 0.130-0.217 oran 2.952 p=0.0001
+   D 1.5 R0: ulasan 10 K=4 ort. x 0.188-0.300 oran 1.959 p=0.0208
+   D1: birincil esik 1.5 -> gosterildi
+
+OKUMA (B3): A1 tek kosula bagli degil; x>0.20, V1: Q'=3.95 [2.26; 6.90], K_s=6 -> asiyor -> B tek kosula bagli degil
+   V3: degisen karar: B x<=0.10 karar yok -> asiyor
+   V4: degisen karar: yok

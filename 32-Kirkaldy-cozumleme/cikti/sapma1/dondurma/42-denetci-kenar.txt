@@ -1,0 +1,29 @@
+BEKLENDIGI GIBI | 1. gecis kaydi yok: ilk kodla ayni direnc
+BEKLENDIGI GIBI | 2. bir gecis kaydi: dinlenme gerilimi ve dinlenme akimi (1 mA) kullaniliyor; ilk kod dusuk direnc veriyor | yeni 24.790, ilk 4.000 mOhm
+BEKLENDIGI GIBI | 3. iki gecis kaydi: ikisi de atlaniyor
+BEKLENDIGI GIBI | 4. gecis kaydi akimsiz degil -> 'dinlenme_ornegi'
+BEKLENDIGI GIBI | 5. dinlenme ornegi tam 0,05 s once: 'en az 0,05 s' kuralina gore bu ornek secilmeli | secilen: 0,05 s'deki ornek
+BEKLENDIGI GIBI | 6. 0,049 s onceki ornek atlaniyor, eski dinlenme ornegi (t0 - 10 s) aliniyor
+BEKLENDIGI GIBI | 7. dinlenme orneginde gerilim sonlu degil -> 'gerilim', O4'te sayilmaz
+BEKLENDIGI GIBI | 8. gecis kaydinda gerilim sonlu degil -> etkisi yok
+BEKLENDIGI GIBI | 9. son ornegin zamani t0'dan sonra (eksi adim): eski ornege gidiliyor, direnc 'eksi_adim' | eksi_adim
+BEKLENDIGI GIBI | 10. dinlenme akimi 0: I_d = 0
+BEKLENDIGI GIBI | 11. dinlenme ornegi 0,122 s once: seciliyor
+BEKLENDIGI GIBI | 12. 0,1 s ve 10 s olculeri ayni dinlenme ornegini kullaniyor
+BEKLENDIGI GIBI | 13. sayimlar: gecis kaydi atlanan darbe ve en cok kayit | darbe 9, en cok 2
+BEKLENDIGI GIBI | 14. R50 (13. ve 14. darbe olagan) elle
+BEKLENDIGI GIBI | 15. gecis kayitli dizide darbe sayisi, k, tamlik, darbe ici yuk, SOC, (i)/(ii), eksi adim yeri: ilk kodla ayni
+BEKLENDIGI GIBI | 16. dosya 1. darbeyle basliyor (a = 0) -> 'dinlenme_ornegi', hata yok
+BEKLENDIGI GIBI | 17. 1. darbeden once yalniz gecis kaydi var (0,05 s onceki ornek yok) -> 'dinlenme_ornegi', atlanan sayilmaz
+BEKLENDIGI GIBI | 18. dosyanin ilk iki satiri dinlenme ornegi ve gecis kaydi -> direnc tanimli
+BEKLENDIGI GIBI | 19. esik 0,0021-0,1219 s arasinda (gercek verideki araliklarla kurulmus dizide) 25 darbenin direnci bit bit ayni
+BEKLENDIGI GIBI | 20. ek kosul acik yuklendi (ortam degiskeni yokken)
+BEKLENDIGI GIBI | 21. KIRK_EK_KOSULSUZ=1 ile yuklenen modulde ek kosul kapali
+BEKLENDIGI GIBI | 22. V(t*) = V(t0) (tam esit): 0,1 s ve 1 s 'gerilim_dusmuyor'; 10 s tanimli
+BEKLENDIGI GIBI | 23. ilk saniyede yukselen gerilim: 0,1 s ve 1 s tanimsiz; 10 s tanimli (buyuk direncle) | R(10 s) = 163.9 mOhm
+BEKLENDIGI GIBI | 24. darbenin ilk orneginde gerilim sonlu degil: ek kosulla uc surede 'gerilim_dusmuyor', ek kosulsuz tanimli (kural metninde yazmiyor) | ek kosullu: gerilim_dusmuyor; ek kosulsuz R = 25.59 mOhm
+BEKLENDIGI GIBI | 25. gerilim 1 mikrovolt dusuk: tanimli
+BEKLENDIGI GIBI | 26. ek kosulsuz modulde 2. ve 3. darbe tanimli; obur darbelerde iki modul bit bit ayni
+BEKLENDIGI GIBI | 27. ek kosul O4'un sayimini (v_sonlu_1s), tamligi, SOC'yi ve k'yi degistirmiyor
+
+toplam 27; beklenmeyen 0

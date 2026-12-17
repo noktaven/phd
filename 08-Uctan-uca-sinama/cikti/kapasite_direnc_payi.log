@@ -1,0 +1,209 @@
+G6 E1 başlangıç: 2026-11-18 00:06:55
+
+== 1) CU kapasite boşaltımı (n = 3999 satır, 228 hücre) ==
+i_dischg_cutoff_A değerleri: {-0.15: 3999} | i_dischg_min_A: {-1.0: 3999} | v_min_target_V: {2.5: 3999}
+önceki CU şarjı: kesme {0.15: 3999} | akım {1.0: 3999} | üst gerilim {4.2: 3999}
+tur                            WLTC     cevrim     takvim
+sure_fazlasi_s  count  7.750000e+02  1850.0000  1374.0000
+                mean   4.885980e+03   240.4189   163.4433
+                std    1.293754e+05   408.0190   145.3424
+                min    4.969640e+01    41.2996   107.7060
+                10%    6.084030e+01    96.6452   121.0907
+                50%    1.095128e+02   134.5502   135.6178
+                90%    1.690647e+02   379.9198   170.0605
+                max    3.601622e+06  4891.2932  2360.3512
+ocv_son_mV_ustu count  7.750000e+02  1850.0000  1374.0000
+                mean   1.779379e+02   177.5382   149.9206
+                std    5.420780e+01    69.2698    34.3269
+                min    1.150000e+02   110.4000   113.6000
+                10%    1.376400e+02   122.7000   125.7000
+                50%    1.662000e+02   155.5000   144.1000
+                90%    2.084800e+02   286.1000   158.6000
+                max    6.586000e+02   535.3000   382.9000
+kayip_0A_pay    count  7.750000e+02  1850.0000  1374.0000
+                mean   1.220000e-02     0.0126     0.0102
+                std    4.100000e-03     0.0052     0.0022
+                min    8.600000e-03     0.0084     0.0086
+                10%    9.400000e-03     0.0089     0.0091
+                50%    1.160000e-02     0.0111     0.0097
+                90%    1.460000e-02     0.0188     0.0108
+                max    6.200000e-02     0.0498     0.0287
+soc_est_end     count  7.750000e+02  1850.0000  1374.0000
+                mean   5.826000e-01     0.5844     0.4814
+                std    2.640000e-01     0.2822     0.1175
+                min    3.679000e-01     0.3534     0.3634
+                10%    4.407000e-01     0.3926     0.4022
+                50%    5.326000e-01     0.4982     0.4617
+                90%    6.676000e-01     0.9165     0.5081
+                max    4.464900e+00     2.6706     1.4507
+chg_soc_end     count  7.750000e+02  1850.0000  1374.0000
+                mean   9.935940e+01    99.3195    99.4651
+                std    1.718000e-01     0.2693     0.1115
+                min    9.737380e+01    96.6002    98.3688
+                10%    9.918050e+01    99.0527    99.4202
+                50%    9.939610e+01    99.4094    99.4960
+                90%    9.950530e+01    99.5066    99.5121
+                max    9.953260e+01    99.5322    99.5541
+süre fazlası > 60 s olan satır payı: 0.9652 | > 0 s: 1.0
+
+== 2) SoC[OCV] tablosunun izi: alt uç OCV ortancası 2.6522 V (n=3888) eğim 3.22 %/V -> dV/dQ = 10.621 V/Ah; üst uç OCV ortancası 4.1853 V (n=15395) eğim 42.13 %/V -> dV/dQ = 0.812 V/Ah (C0 ortancası 2.9236 Ah)
+   OCV 2.55 V: eğim 2.52 %/V (n=426) -> dV/dQ 13.586 V/Ah
+   OCV 2.60 V: eğim 1.67 %/V (n=2107) -> dV/dQ 20.494 V/Ah
+   OCV 2.65 V: eğim 2.92 %/V (n=3808) -> dV/dQ 11.723 V/Ah
+   OCV 2.70 V: eğim 3.30 %/V (n=3516) -> dV/dQ 10.371 V/Ah
+   OCV 2.80 V: eğim 6.16 %/V (n=2603) -> dV/dQ 5.556 V/Ah
+   OCV 3.00 V: eğim 1.97 %/V (n=3530) -> dV/dQ 17.346 V/Ah
+   OCV 3.30 V: eğim 33.72 %/V (n=19354) -> dV/dQ 1.014 V/Ah
+   OCV 4.10 V: eğim 268.01 %/V (n=24020) -> dV/dQ 0.128 V/Ah
+   OCV 4.15 V: eğim 56.72 %/V (n=22870) -> dV/dQ 0.603 V/Ah
+   OCV 4.18 V: eğim 41.10 %/V (n=18226) -> dV/dQ 0.832 V/Ah
+   OCV 4.20 V: eğim 54.99 %/V (n=3863) -> dV/dQ 0.622 V/Ah
+
+== 3) uçlarda ΔR (mΩ), eşit x'te; tür başına ortanca [p90] ==
+                      size  median    p90
+soc rd    tur    q                       
+10  R_10s WLTC   0.1    36   -3.12  -1.26
+                 0.2    36    1.98   3.89
+                 0.3    23   10.76  17.33
+          cevrim 0.1   143   -1.66   0.63
+                 0.2   130    4.48   7.77
+                 0.3    97   13.69  21.32
+          takvim 0.1    24   -2.95   0.02
+                 0.2     6    4.56   9.77
+    R_1s  WLTC   0.1    36   -2.83  -1.68
+                 0.2    36    0.28   1.77
+                 0.3    23    6.24  11.48
+          cevrim 0.1   143   -1.98  -0.50
+                 0.2   130    1.83   4.43
+                 0.3    97    7.98  14.82
+          takvim 0.1    24   -2.46  -0.51
+                 0.2     6    3.90   9.38
+50  R_10s WLTC   0.1    36    1.20   2.07
+                 0.2    36    6.34   8.02
+                 0.3    23   14.20  20.00
+          cevrim 0.1   143    1.47   2.85
+                 0.2   130    7.08   9.97
+                 0.3    95   14.69  21.81
+          takvim 0.1    24    1.42   4.90
+                 0.2     6    8.13  13.65
+    R_1s  WLTC   0.1    36    1.25   1.73
+                 0.2    36    5.21   6.56
+                 0.3    23   10.65  15.63
+          cevrim 0.1   143    1.55   2.57
+                 0.2   130    5.81   8.40
+                 0.3    95   11.42  17.86
+          takvim 0.1    24    1.74   4.39
+                 0.2     6    7.45  11.50
+90  R_10s WLTC   0.1    36    2.15   3.12
+                 0.2    36    7.96  12.86
+                 0.3    23   16.92  29.74
+          cevrim 0.1   143    2.63   4.51
+                 0.2   130    9.03  15.89
+                 0.3    95   18.44  32.99
+          takvim 0.1    24    2.43   9.43
+                 0.2     6   12.58  21.92
+    R_1s  WLTC   0.1    36    1.49   2.75
+                 0.2    36    6.13  11.01
+                 0.3    23   11.95  22.72
+          cevrim 0.1   143    2.21   4.03
+                 0.2   130    7.19  13.88
+                 0.3    95   13.54  27.66
+          takvim 0.1    24    2.29   7.15
+                 0.2     6   10.04  17.95
+BOL R (mΩ, ortanca): {(10, 'R_10s'): 38.7, (10, 'R_1s'): 27.44, (50, 'R_10s'): 29.54, (50, 'R_1s'): 21.24, (90, 'R_10s'): 26.83, (90, 'R_1s'): 21.41}
+
+== 5) veriyle sınama (CU boşaltımı; ilk CU'ya göre değişim), tür başına ortanca [p10, p90] ==
+           kayip_0A_pay_d                 ocv_son_d_mV                     chg_ocv_d_mV                 soc_son_d                 soc_ust_d                
+                      0.1     0.5     0.9          0.1       0.5       0.9          0.1     0.5     0.9       0.1     0.5     0.9       0.1     0.5     0.9
+tur    q                                                                                                                                                   
+WLTC   0.1         0.0010  0.0013  0.0016      30.2382   41.0128   46.6432      -0.6865  0.0163  0.5194    0.0971  0.1319  0.1496   -0.0276  0.0016  0.0198
+       0.2         0.0024  0.0028  0.0051      42.0275   56.7922  113.9398      -6.9694 -2.3086 -1.5777    0.1351  0.1823  0.3743   -0.2583 -0.0865 -0.0577
+       0.3         0.0061  0.0071  0.0130      93.0193  128.1473  208.0696     -15.0971 -8.3668 -6.2148    0.2982  0.4103  0.8097   -0.5722 -0.3088 -0.2296
+cevrim 0.1         0.0006  0.0010  0.0017       9.5925   27.7425   43.1441      -2.0883 -0.2839  0.3192    0.0307  0.0892  0.1390   -0.0760 -0.0085  0.0133
+       0.2         0.0025  0.0042  0.0063      34.2145   59.5207  115.9751      -9.0448 -4.1442 -2.2647    0.1102  0.1910  0.3971   -0.3318 -0.1550 -0.0816
+       0.3         0.0063  0.0089  0.0133      91.3703  163.0292  197.8534     -17.1487 -9.0066 -6.7940    0.2927  0.5506  0.7485   -0.6722 -0.3324 -0.2478
+takvim 0.1         0.0009  0.0013  0.0040      29.3536   33.7344   57.3996      -5.3097 -0.5456  0.4000    0.0948  0.1085  0.1843   -0.1980 -0.0266  0.0087
+       0.2         0.0067  0.0092  0.0127     141.2622  158.1242  191.9778     -18.0769 -8.9017 -5.1171    0.4531  0.5071  0.6597   -0.7126 -0.3294 -0.1915
+
+== 6) sıkılaştırma (çevrim koşulları; alt+üst uç, R_10s; tek eğri eğimi) ==
+  x=0.1: δx_R ortanca 0.015 puan (p90 0.028); dz/dx = 1.707; koşul ortalamasındaki yapay z kayması SD 0.00013, aralık 0.00050; σb(z) = 0.02694641873605797 -> oran 0.0046
+  x=0.2: δx_R ortanca 0.059 puan (p90 0.103); dz/dx = 2.006; koşul ortalamasındaki yapay z kayması SD 0.00045, aralık 0.00175; σb(z) = 0.04814150274462319 -> oran 0.0094
+  x=0.3: δx_R ortanca 0.124 puan (p90 0.218); dz/dx = 2.058; koşul ortalamasındaki yapay z kayması SD 0.00100, aralık 0.00382; σb(z) = 0.0889462799735435 -> oran 0.0112
+
+== 6b) sıkılaştırma, veri temelli üst sınır (kayip_0A_pay_d; çevrim) ==
+  x=0.1: δx ortanca 0.098 puan; koşul ortalamasındaki yapay z kayması SD 0.00080 -> σb oranı 0.0298
+  x=0.2: δx ortanca 0.423 puan; koşul ortalamasındaki yapay z kayması SD 0.00289 -> σb oranı 0.0600
+  x=0.3: δx ortanca 0.887 puan; koşul ortalamasındaki yapay z kayması SD 0.00546 -> σb oranı 0.0614
+
+== 6c) x tanımına duyarlılık (çevrim; z = ln R_1s/R0; D1 σ tanımı) ==  eşleşmeyen satır: 0
+  x_olc, x=0.1: koşul 48, ort z 0.0691, σw 0.0220, σb 0.0269, σb/σw 1.224
+  x_olc, x=0.2: koşul 44, ort z 0.2448, σw 0.0262, σb 0.0481, σb/σw 1.840
+  x_olc, x=0.3: koşul 33, ort z 0.4548, σw 0.0248, σb 0.0889, σb/σw 3.592
+  x_0A, x=0.1: koşul 48, ort z 0.0704, σw 0.0220, σb 0.0272, σb/σw 1.237
+  x_0A, x=0.2: koşul 43, ort z 0.2525, σw 0.0267, σb 0.0522, σb/σw 1.958
+  x_0A, x=0.3: koşul 31, ort z 0.4592, σw 0.0256, σb 0.0884, σb/σw 3.459
+
+== 4) δx_R (yüzde puan; kapasite kaybının dirençten gelen kısmı) ==
+   tur   q                           uc  n_hucre  dR_mOhm_ortanca  dR_mOhm_p90  akim_A  dVdQ_V_Ah  dx_puan_ortanca  dx_puan_p90  dx_pay_x_ortanca
+  WLTC 0.1                 alt_CV_0.15A       36          -3.1152      -1.2616    0.15    10.6210          -0.0015      -0.0006           -0.0002
+  WLTC 0.1                 ust_CV_0.15A       36           2.1473       3.1229    0.15     0.8119           0.0136       0.0197            0.0014
+  WLTC 0.1                 alt_CVsiz_1A       36          -3.1152      -1.2616    1.00    10.6210          -0.0100      -0.0041           -0.0010
+  WLTC 0.2                 alt_CV_0.15A       36           1.9765       3.8881    0.15    10.6210           0.0010       0.0019            0.0000
+  WLTC 0.2                 ust_CV_0.15A       36           7.9577      12.8636    0.15     0.8119           0.0503       0.0813            0.0025
+  WLTC 0.2                 alt_CVsiz_1A       36           1.9765       3.8881    1.00    10.6210           0.0064       0.0125            0.0003
+  WLTC 0.3                 alt_CV_0.15A       23          10.7647      17.3259    0.15    10.6210           0.0052       0.0084            0.0002
+  WLTC 0.3                 ust_CV_0.15A       23          16.9226      29.7359    0.15     0.8119           0.1069       0.1879            0.0036
+  WLTC 0.3                 alt_CVsiz_1A       23          10.7647      17.3259    1.00    10.6210           0.0347       0.0558            0.0012
+cevrim 0.1                 alt_CV_0.15A      143          -1.6563       0.6262    0.15    10.6210          -0.0008       0.0003           -0.0001
+cevrim 0.1                 ust_CV_0.15A      143           2.6346       4.5051    0.15     0.8119           0.0166       0.0285            0.0017
+cevrim 0.1                 alt_CVsiz_1A      143          -1.6563       0.6262    1.00    10.6210          -0.0053       0.0020           -0.0005
+cevrim 0.2                 alt_CV_0.15A      130           4.4820       7.7707    0.15    10.6210           0.0022       0.0038            0.0001
+cevrim 0.2                 ust_CV_0.15A      130           9.0260      15.8925    0.15     0.8119           0.0570       0.1004            0.0029
+cevrim 0.2                 alt_CVsiz_1A      130           4.4820       7.7707    1.00    10.6210           0.0144       0.0250            0.0007
+cevrim 0.3                 alt_CV_0.15A       97          13.6950      21.3237    0.15    10.6210           0.0066       0.0103            0.0002
+cevrim 0.3                 ust_CV_0.15A       95          18.4402      32.9930    0.15     0.8119           0.1165       0.2085            0.0039
+cevrim 0.3                 alt_CVsiz_1A       97          13.6950      21.3237    1.00    10.6210           0.0441       0.0687            0.0015
+takvim 0.1                 alt_CV_0.15A       24          -2.9531       0.0210    0.15    10.6210          -0.0014       0.0000           -0.0001
+takvim 0.1                 ust_CV_0.15A       24           2.4313       9.4340    0.15     0.8119           0.0154       0.0596            0.0015
+takvim 0.1                 alt_CVsiz_1A       24          -2.9531       0.0210    1.00    10.6210          -0.0095       0.0001           -0.0010
+takvim 0.2                 alt_CV_0.15A        6           4.5574       9.7740    0.15    10.6210           0.0022       0.0047            0.0001
+takvim 0.2                 ust_CV_0.15A        6          12.5767      21.9229    0.15     0.8119           0.0795       0.1385            0.0040
+takvim 0.2                 alt_CVsiz_1A        6           4.5574       9.7740    1.00    10.6210           0.0147       0.0315            0.0007
+  WLTC 0.1 veri_0A_uzatma_payi_degisimi       36              NaN          NaN     NaN        NaN           0.1284       0.1551            0.0128
+  WLTC 0.1     veri_alt_uc_SOC_degisimi       36              NaN          NaN     NaN        NaN           0.1319       0.1496               NaN
+  WLTC 0.1     veri_ust_uc_SOC_degisimi       36              NaN          NaN     NaN        NaN          -0.0016       0.0276               NaN
+  WLTC 0.2 veri_0A_uzatma_payi_degisimi       36              NaN          NaN     NaN        NaN           0.2783       0.5126            0.0139
+  WLTC 0.2     veri_alt_uc_SOC_degisimi       36              NaN          NaN     NaN        NaN           0.1823       0.3743               NaN
+  WLTC 0.2     veri_ust_uc_SOC_degisimi       36              NaN          NaN     NaN        NaN           0.0865       0.2583               NaN
+  WLTC 0.3 veri_0A_uzatma_payi_degisimi       23              NaN          NaN     NaN        NaN           0.7144       1.3047            0.0238
+  WLTC 0.3     veri_alt_uc_SOC_degisimi       23              NaN          NaN     NaN        NaN           0.4103       0.8097               NaN
+  WLTC 0.3     veri_ust_uc_SOC_degisimi       23              NaN          NaN     NaN        NaN           0.3088       0.5722               NaN
+cevrim 0.1 veri_0A_uzatma_payi_degisimi      143              NaN          NaN     NaN        NaN           0.0975       0.1745            0.0098
+cevrim 0.1     veri_alt_uc_SOC_degisimi      143              NaN          NaN     NaN        NaN           0.0892       0.1390               NaN
+cevrim 0.1     veri_ust_uc_SOC_degisimi      143              NaN          NaN     NaN        NaN           0.0085       0.0760               NaN
+cevrim 0.2 veri_0A_uzatma_payi_degisimi      130              NaN          NaN     NaN        NaN           0.4229       0.6317            0.0211
+cevrim 0.2     veri_alt_uc_SOC_degisimi      130              NaN          NaN     NaN        NaN           0.1910       0.3971               NaN
+cevrim 0.2     veri_ust_uc_SOC_degisimi      130              NaN          NaN     NaN        NaN           0.1550       0.3318               NaN
+cevrim 0.3 veri_0A_uzatma_payi_degisimi      100              NaN          NaN     NaN        NaN           0.8867       1.3278            0.0296
+cevrim 0.3     veri_alt_uc_SOC_degisimi      100              NaN          NaN     NaN        NaN           0.5506       0.7485               NaN
+cevrim 0.3     veri_ust_uc_SOC_degisimi      100              NaN          NaN     NaN        NaN           0.3324       0.6722               NaN
+takvim 0.1 veri_0A_uzatma_payi_degisimi       24              NaN          NaN     NaN        NaN           0.1343       0.3961            0.0134
+takvim 0.1     veri_alt_uc_SOC_degisimi       24              NaN          NaN     NaN        NaN           0.1085       0.1843               NaN
+takvim 0.1     veri_ust_uc_SOC_degisimi       24              NaN          NaN     NaN        NaN           0.0266       0.1980               NaN
+takvim 0.2 veri_0A_uzatma_payi_degisimi        6              NaN          NaN     NaN        NaN           0.9202       1.2673            0.0460
+takvim 0.2     veri_alt_uc_SOC_degisimi        6              NaN          NaN     NaN        NaN           0.5071       0.6597               NaN
+takvim 0.2     veri_ust_uc_SOC_degisimi        6              NaN          NaN     NaN        NaN           0.3294       0.7126               NaN
+cevrim 0.1                 sikilastirma      143              NaN          NaN     NaN        NaN           0.0153       0.0284               NaN
+cevrim 0.2                 sikilastirma      130              NaN          NaN     NaN        NaN           0.0592       0.1028               NaN
+cevrim 0.3                 sikilastirma       95              NaN          NaN     NaN        NaN           0.1238       0.2181               NaN
+cevrim 0.1  sikilastirma_veri_ust_sinir      143              NaN          NaN     NaN        NaN           0.0975       0.1745               NaN
+cevrim 0.2  sikilastirma_veri_ust_sinir      130              NaN          NaN     NaN        NaN           0.4229       0.6317               NaN
+cevrim 0.3  sikilastirma_veri_ust_sinir      100              NaN          NaN     NaN        NaN           0.8867       1.3278               NaN
+cevrim 0.1             sigma_oran_x_olc      143              NaN          NaN     NaN        NaN              NaN          NaN               NaN
+cevrim 0.2             sigma_oran_x_olc      128              NaN          NaN     NaN        NaN              NaN          NaN               NaN
+cevrim 0.3             sigma_oran_x_olc       90              NaN          NaN     NaN        NaN              NaN          NaN               NaN
+cevrim 0.1              sigma_oran_x_0A      143              NaN          NaN     NaN        NaN              NaN          NaN               NaN
+cevrim 0.2              sigma_oran_x_0A      126              NaN          NaN     NaN        NaN              NaN          NaN               NaN
+cevrim 0.3              sigma_oran_x_0A       85              NaN          NaN     NaN        NaN              NaN          NaN               NaN
+
+bitiş: 2026-11-18 00:06:56
